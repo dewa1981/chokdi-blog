@@ -32,7 +32,17 @@ Lihat baris pertama. 1-1 sebenarnya terjadi **1 dari 8,45** pertandingan (11,83%
 
 Cara mengukur margin: ubah semua odds jadi peluang tersirat (1/odds), lalu jumlahkan. Pasar adil berjumlah 100%. Grid 0-0 sampai 4-4 menutup **97,10%** kemungkinan skor; kalau tiap baris diberi margin 20%, total peluang tersiratnya **116,52%**. Dengan margin 15% jadi 111,67%, dengan 25% jadi 121,38%.
 
-Bandingkan dengan pasar lain: Asian handicap 1–3%, 1X2 liga besar 4–5%, over/under 2,5 sekitar 4–6%, BTTS 5–8%, dan **tebak skor 15–25%**. Untuk satu pandangan yang sama — "gol sedikit, tuan rumah menang tipis" — kamu bisa memilih handicap -0,5 dengan ongkos sekitar 3% atau tebak skor 1-0 dengan ongkos 20%: hampir tujuh kali lipat.
+Bandingkan dengan pasar lain — ongkos untuk satu opini yang sama, beda harga:
+
+| Pasar | Overround lazim |
+|---|---|
+| Asian handicap | 1–3% |
+| 1X2 liga besar | 4–5% |
+| Over/Under 2,5 | 4–6% |
+| BTTS (both teams to score) | 5–8% |
+| **Tebak skor** | **15–25%** |
+
+Untuk satu pandangan yang sama — "gol sedikit, tuan rumah menang tipis" — kamu bisa memilih handicap -0,5 dengan ongkos sekitar 3% atau tebak skor 1-0 dengan ongkos 20%: hampir tujuh kali lipat.
 
 ## Tiga jebakan yang paling mahal
 
