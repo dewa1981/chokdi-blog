@@ -5,8 +5,6 @@ draft: false
 tags: ["Sportsbook", "Taruhan", "Matematika"]
 ---
 
-# Tebak Skor: Margin 20 Persen di Balik Odds 7,05
-
 Odds tebak skor selalu terlihat besar — 7,00 untuk 1-1, 12,00 untuk 0-0 — dan justru di situ jebakannya. Pasar *correct score* punya margin bandar paling gemuk di sportsbook: **15–25%**, sementara 1X2 cuma 4–5%. Artikel ini membedah dari mana harga itu datang dan berapa ongkos sebenarnya untuk satu baris "1-1".
 
 ## Harga tebak skor lahir dari dua angka
