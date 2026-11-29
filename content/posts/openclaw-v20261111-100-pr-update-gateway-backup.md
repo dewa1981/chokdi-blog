@@ -1,7 +1,7 @@
 ---
 title: "OpenClaw v2026.11.11 Rilis Hari Ini: 100 PR Nambal Update Gateway, Backup, dan Web UI"
 description: "OpenClaw v2026.11.11 (28 Nov 2026) menambal update Gateway Windows, backup Doctor, dan Web UI setelah 11.10 kena peringatan. Plus hitungan biaya Deep Research yang jarang disebut."
-date: 2026-11-29T09:45:00+07:00
+date: 2026-11-29T09:20:00+07:00
 draft: false
 tags: ["OpenClaw", "AI Agent", "Update", "Deep Research", "Self-Host"]
 ---
