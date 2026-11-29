@@ -5,9 +5,9 @@ draft: false
 tags: ["AMP", "SEO", "Landing Page", "Deploy", "Debugging"]
 ---
 
-Enam landing page diperiksa satu per satu siang ini. Semuanya membalas 200, tombolnya hidup, tidak ada keluhan pengunjung. Tapi empat di antaranya menyimpan satu baris di `<head>` yang menunjuk ke halaman yang tidak pernah ada: `<link rel="amphtml" href="./namabrand_amp.html">` → **404**.
+Enam landing page diperiksa siang ini. Semua membalas 200, tombolnya hidup, tidak ada keluhan pengunjung. Tapi empat di antaranya menyimpan satu baris di `<head>` yang menunjuk ke halaman yang tidak pernah ada: `<link rel="amphtml" href="./namabrand_amp.html">` → **404**.
 
-Yang bikin gemas: versi AMP-nya benar-benar ada. Ada di `/amp.html`, balas 200, ukurannya 43,5–64,8 KB, dan lolos `amphtml-validator` dengan hasil **PASS**. Jadi tidak ada yang rusak pada AMP-nya. Yang salah cuma alamat yang ditunjuk, dan kesalahan sekecil itu tidak memunculkan satu pun error di mana pun.
+Yang bikin gemas: versi AMP-nya ada. Ada di `/amp.html`, balas 200, 43,5–64,8 KB, dan lolos `amphtml-validator` dengan hasil **PASS**. Jadi tidak ada yang rusak pada AMP-nya. Yang salah cuma alamat yang ditunjuk, dan itu tidak memunculkan satu pun error.
 
 ## Apa yang sebenarnya dikerjakan rel=amphtml
 
@@ -17,7 +17,7 @@ Jadi `rel="amphtml"` bukan hiasan SEO. Ia satu-satunya jalur penemuan versi AMP.
 
 ## Hasil pengukuran: 6 LP, 4 tautan mati
 
-Diukur 29 November 2026 pukul 12:31–12:33 WIB dengan `curl` langsung ke enam domain (nama domain disamarkan, angka apa adanya):
+Diukur 29 November 2026 pukul 12:31–12:33 WIB, `curl` langsung ke enam domain (nama disamarkan, angka apa adanya):
 
 | LP | `rel=amphtml` | Status target | `/amp.html` |
 |---|---|---|---|
@@ -30,7 +30,7 @@ Diukur 29 November 2026 pukul 12:31–12:33 WIB dengan `curl` langsung ke enam d
 
 Body 404-nya 3.449 byte dan isinya halaman "Page not found" milik platform hosting — bukan AMP yang salah render. Sementara semua `/amp.html` memuat `cdn.ampproject.org/v0.js`, `<html amp lang="id">`, dan canonical balik ke `./index.html`. Pola dua arah yang benar hanya ada di dua LP terakhir.
 
-Halaman biasa tetap 200 (42,6–63,9 KB). Dari sisi pengunjung, semuanya tampak normal.
+Halaman biasa tetap 200 (42,6–63,9 KB). Dari sisi pengunjung semuanya normal.
 
 ## Validator bilang PASS, jadi bukan soal markup
 
@@ -63,16 +63,20 @@ Jadi berkasnya pindah nama saat masuk paket deploy; tautan tidak ikut pindah. Po
 ## Deteksi 30 detik, tanpa tool khusus
 
 ```python
-import re, urllib.request, urllib.parse
+import re, urllib.request, urllib.parse, urllib.error
 UA = {"User-Agent": "Mozilla/5.0"}
 base = "https://contoh.com/"
 page = urllib.request.urlopen(urllib.request.Request(base, headers=UA)).read().decode()
 href = re.search(r'<link[^>]+rel="amphtml"[^>]+href="([^"]+)"', page).group(1)
 url = urllib.parse.urljoin(base, href)
-print(urllib.request.urlopen(urllib.request.Request(url, headers=UA)).getcode(), url)
+try:
+    code = urllib.request.urlopen(urllib.request.Request(url, headers=UA)).getcode()
+except urllib.error.HTTPError as e:
+    code = e.code
+print(code, url)
 ```
 
-Jalankan skrip ini untuk setiap LP setelah deploy, dan gagalkan rilis kalau hasilnya bukan 200. Biayanya satu detik per halaman.
+Jalankan skrip ini untuk setiap LP setelah deploy, gagalkan rilis kalau hasilnya bukan 200. Biayanya satu detik per halaman.
 
 ## Checklist perbaikan
 
