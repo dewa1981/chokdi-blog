@@ -1,7 +1,7 @@
 ---
 title: "OpenAI Mematikan Agent Builder 30 November: Apa yang Hilang, Apa yang Selamat"
 description: "Agent Builder, dashboard Evals, dan prompt reusable OpenAI resmi ditutup 30 November 2026 setelah pemberitahuan 3 Juni. Ini yang berhenti, yang tetap hidup, dan langkah migrasinya."
-date: 2026-12-01T01:50:00+07:00
+date: 2026-12-01T01:20:00+07:00
 draft: false
 tags: ["OpenAI", "AI Agent", "Agent Builder", "Migrasi", "ChatKit"]
 ---
