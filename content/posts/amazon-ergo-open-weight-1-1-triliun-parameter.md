@@ -1,7 +1,7 @@
 ---
 title: "Amazon Ergo: Model Open-Weight 1,1 Triliun Parameter, 400 Token/Detik — dan Harga yang Bikin Model Tertutup Gugup"
 description: "AWS merilis Amazon Ergo 1 Desember 2026: model open-weight pertama Amazon, MoE 1,1 triliun parameter dengan 55 miliar aktif, konteks 1 juta token, harga $1/$3 per juta token. Ini yang menang, ini yang kalah."
-date: 2026-12-02T09:55:00+07:00
+date: 2026-12-02T09:20:00+07:00
 draft: false
 tags: ["Amazon Ergo", "AWS", "Open Weight", "AI Agent", "LLM", "Bedrock", "Biaya AI"]
 ---
