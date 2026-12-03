@@ -5,7 +5,7 @@ draft: false
 tags: ["Kasino", "Sakong", "Bandar Sakong", "Matematika Taruhan", "House Edge"]
 ---
 
-Sakong kelihatan permainan paling gampang di meja: tiga kartu, jumlahkan, ambil angka terakhirnya. Justru karena sederhana, semua kekeliruan pindah ke satu tempat — **aturan mejanya**. Jadi saya berhenti membaca panduan dan mulai menghitung: **22.100 tangan** dari 52 kartu, lalu **407.170.400 pembagian kartu** bandar-vs-pemain.
+Sakong kelihatan permainan termudah di meja: tiga kartu, jumlahkan, ambil angka terakhirnya. Justru karena sederhana, semua kekeliruan pindah ke satu tempat — **aturan mejanya**. Jadi saya berhenti membaca panduan dan mulai menghitung: **22.100 tangan** dari 52 kartu, lalu **407.170.400 pembagian kartu** bandar-vs-pemain.
 
 ## Tiga halaman panduan, tiga versi aturan
 
