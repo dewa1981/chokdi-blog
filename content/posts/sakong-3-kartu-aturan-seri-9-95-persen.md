@@ -38,11 +38,11 @@ Menang **183.324.160 (45,0239%)**, kalah **183.324.160 (45,0239%)**, seri **40.5
 |---|---|
 | Bandar menang saat seri (aturan umum) | −9,95% |
 | Seri push atau ronde diulang | 0,00% |
-| "3 gambar" dinaikkan di atas semua total | −9,77% |
+| "3 gambar" dinaikkan di atas semua total | −9,79% |
 | Bandar menang seri + triple dibayar 2:1 | −9,72% |
 | Bandar menang seri + triple dibayar 3:1 | −9,48% |
 
-3 gambar di atas total cuma menggeser 0,19 poin, dan bonus triple 3:1 cuma mengembalikan **0,47 poin** dari 9,95 poin yang diambil aturan seri.
+3 gambar di atas total cuma menggeser 0,16 poin, dan bonus triple 3:1 cuma mengembalikan **0,47 poin** dari 9,95 poin yang diambil aturan seri.
 
 ## Triple: 52 tangan, bonusnya nyaris tak terasa
 
