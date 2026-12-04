@@ -1,7 +1,7 @@
 ---
 title: "OpenClaw 2026.12.2: 67 PR di Bawah 24 Jam — Update Aman di Disk Mepet, Gateway Berhenti Nge-hang"
 description: "OpenClaw v2026.12.2 terbit 4 Desember 2026 pukul 03.44 WIB, hanya 22 jam setelah 2026.12.1. Isinya bukan fitur baru, tapi 67 PR perbaikan: update tanpa salinan state penuh, Gateway tidak hang, chat panjang lanjut setelah compaction, plus MiniMax H3 V2 dan Music 3.0."
-date: 2026-12-04T10:05:00+07:00
+date: 2026-12-04T09:21:05+07:00
 draft: false
 tags: ["OpenClaw", "AI Agent", "Update", "Self-Host", "VPS"]
 ---
