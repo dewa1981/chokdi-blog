@@ -10,7 +10,7 @@ Blog ini punya **858 halaman artikel**: 736 di `/posts/` dan 122 di `/news/`. Se
 
 Sampai kami periksa field yang jarang dilihat orang: `og:image` — gambar yang muncul saat tautan dibagikan di WhatsApp, X, Facebook, atau Telegram. Hasilnya **858 halaman memakai satu gambar yang sama**. Bukan mirip: satu URL, satu berkas 23.360 byte.
 
-Setiap kali salah satu dari 858 artikel dibagikan, kartunya kembar — artikel soal sitemap tak bisa dibedakan dari artikel soal cron job.
+Setiap kali salah satu dari 858 artikel dibagikan, kartunya kembar — [artikel soal sitemap](/posts/sitemap-lastmod-tanggal-terbit-bukan-perubahan/) tak bisa dibedakan dari artikel soal cron job.
 
 ## Cara mengukurnya: 7,7 detik, tanpa plugin
 
