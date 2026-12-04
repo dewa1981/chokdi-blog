@@ -1,7 +1,7 @@
 ---
 title: "Bitcoin Anjlok 14% ke US$50.861: Efek AI dan Quantum Bikin Pasar Kripto Panik"
 description: "Bitcoin jatuh hampir 14% pada 3 Desember 2026 ke US$50.861, terendah sejak Agustus 2024. Pemicunya peringatan delapan perusahaan teknologi soal kriptografi post-quantum. Pasar kehilangan US$200 miliar dalam sehari dan US$1,86 miliar posisi dilikuidasi."
-date: 2026-12-04T17:35:00+07:00
+date: 2026-12-04T17:19:34+07:00
 draft: false
 tags: ["Bitcoin", "Crypto", "Quantum", "AI", "Likuidasi"]
 ---
