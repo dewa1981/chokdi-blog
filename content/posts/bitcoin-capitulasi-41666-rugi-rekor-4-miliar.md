@@ -1,7 +1,7 @@
 ---
 title: "Bitcoin Kapitulasi: Sempat US$41.666, Rugi Rekor US$4 Miliar dalam Sehari"
 description: "Bitcoin menyentuh US$41.666 pada 4 Desember 2026, 65% di bawah puncaknya. Glassnode mencatat rugi realisasi US$4 miliar sehari, likuidasi US$3,62 miliar, dan Fear & Greed 4, level terendah sepanjang indeks ini terbit."
-date: 2026-12-05T09:40:00+07:00
+date: 2026-12-05T09:20:00+07:00
 draft: false
 tags: ["Bitcoin", "Crypto", "Kapitulasi", "Likuidasi", "Desember 2026"]
 ---
