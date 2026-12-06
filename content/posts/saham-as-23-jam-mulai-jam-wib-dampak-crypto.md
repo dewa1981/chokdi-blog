@@ -1,6 +1,6 @@
 ---
 title: "Saham AS Mulai Dagang 23 Jam: Jam Mainnya di WIB & Dampaknya ke Crypto"
-date: 2026-12-06T09:45:00+07:00
+date: 2026-12-06T09:30:00+07:00
 draft: false
 tags: ["Crypto", "Saham AS", "Nasdaq", "Trading"]
 ---
