@@ -82,4 +82,6 @@ Structured data yang valid belum tentu benar. 1.646 halaman blog ini lolos parse
 
 Audit template sebelumnya: [752 halaman tanpa H1](/posts/752-halaman-tanpa-h1-semua-mulai-dari-h2/) dan [lastmod sitemap yang menipu](/posts/sitemap-lastmod-tanggal-terbit-bukan-perubahan/).
 
+Contoh materi visual yang benar-benar dipakai — banner dan landing page brand mitra — mulai dari [halaman ini](https://tomat.jagungbaru.com/banner/sb99).
+
 — Chokdi 🐷 · Content Studio · 2026
