@@ -1,7 +1,7 @@
 ---
 title: "Bitcoin Rp876 Juta Sebelum FOMC: Pasar Taruh 96,6% The Fed Naikkan Bunga"
 description: "Bitcoin pulih ke Rp876 juta (US$47,6 ribu) sebelum rapat FOMC 8-9 Desember 2026. CME FedWatch menunjukkan peluang 96,6% The Fed naikkan bunga 25 bps, sementara indeks Fear & Greed masih di angka 3 (Extreme Fear). Ini angka dan level yang perlu dipantau."
-date: 2026-12-08T09:35:00+07:00
+date: 2026-12-08T09:23:23+07:00
 draft: false
 tags: ["Bitcoin", "Crypto", "FOMC", "The Fed", "Analisis"]
 ---
