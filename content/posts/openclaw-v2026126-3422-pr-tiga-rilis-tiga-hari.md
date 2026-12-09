@@ -1,6 +1,6 @@
 ---
 title: "OpenClaw v2026.12.6: 3.422 Pull Request dalam Tiga Hari Rilis — plus Bug Privasi v2026.12.5 yang Wajib Dicek"
-date: 2026-12-10T01:45:00+07:00
+date: 2026-12-10T01:21:04+07:00
 draft: false
 tags: ["OpenClaw", "AI Agent", "Update", "Keamanan"]
 ---
