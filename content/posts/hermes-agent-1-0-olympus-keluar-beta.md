@@ -1,6 +1,6 @@
 ---
 title: "Hermes Agent 1.0.0 'Olympus' Keluar Beta: 22 Ribu Commit, Desktop Baru, 4 Chat Jadi Plugin"
-date: 2026-12-09T09:40:00+07:00
+date: 2026-12-09T09:25:00+07:00
 draft: false
 tags: ["Hermes Agent", "Nous Research", "Open Source", "AI Agent", "Self-Host", "Rilis"]
 ---
