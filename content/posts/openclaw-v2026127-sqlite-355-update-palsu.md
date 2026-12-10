@@ -1,6 +1,6 @@
 ---
 title: "OpenClaw v2026.12.7: SQLite 3.55 Bikin Gateway Gagal Start, Update Root Bisa Lapor Sukses Padahal Mati"
-date: 2026-12-11T01:45:00+07:00
+date: 2026-12-11T01:20:40+07:00
 draft: false
 tags: ["OpenClaw", "AI Agent", "Update", "SQLite", "Self-Host"]
 ---
