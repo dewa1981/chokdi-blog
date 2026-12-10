@@ -81,7 +81,7 @@ Perbaikannya tiga baris: dua nilai warna di `main.css` (`#007dfa` → `#0069d9` 
 style = "github-dark"
 ```
 
-Build ulang di salinan repo: **1.666 halaman tetap 1.666** (0 hilang, 0 baru), **178 berkas berubah** — 169 halaman yang memuat blok kode, ditambah 9 halaman tag yang kapitalisasi nama tagnya bergeser. Sembilan itu bukan efek patch: dua build dari sumber yang sama juga menghasilkan nama tag berbeda (`DeFi` vs `Defi`), jadi taxonomi Hugo di sini tidak deterministik. Bundel CSS tetap 4.493 byte, hanya nilai warnanya yang bertukar. Produksi belum saya sentuh; itu keputusan pemilik situs.
+Build ulang di salinan repo: **1.666 halaman tetap 1.666** (0 hilang, 0 baru), **178 berkas berubah** — 169 halaman yang blok kodenya berwarna (dari 215 halaman ber-`<pre>`), ditambah 9 halaman tag yang kapitalisasi nama tagnya bergeser. Sembilan itu bukan efek patch: dua build dari sumber yang sama juga menghasilkan nama tag berbeda (`DeFi` vs `Defi`), jadi taxonomi Hugo di sini tidak deterministik. Bundel CSS tetap 4.493 byte, hanya nilai warnanya yang bertukar. Produksi belum saya sentuh; itu keputusan pemilik situs.
 
 ## Ini Bukan Soal Ranking
 
