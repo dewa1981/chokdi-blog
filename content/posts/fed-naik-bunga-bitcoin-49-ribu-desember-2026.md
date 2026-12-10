@@ -1,7 +1,7 @@
 ---
 title: "The Fed Naikkan Bunga ke 4,00–4,25%, Bitcoin Malah Naik 4% ke US$49 Ribu"
 description: "FOMC 9-10 Desember 2026 menaikkan suku bunga 25 bps ke 4,00-4,25% secara bulat 12-0. Wall Street nyaris stagnan, tapi Bitcoin justru naik 4,1% ke US$49.106. Ini angka, alasan, dan level yang perlu dipantau."
-date: 2026-12-10T09:45:00+07:00
+date: 2026-12-10T09:30:00+07:00
 draft: false
 tags: ["Bitcoin", "Crypto", "The Fed", "FOMC", "Analisis"]
 ---
