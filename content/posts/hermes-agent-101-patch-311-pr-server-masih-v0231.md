@@ -1,7 +1,7 @@
 ---
 title: "Hermes Agent v1.0.1 Semalam: 311 PR dalam Satu 'Patch' — Server Kami Masih v0.23.1"
 description: "Tag v1.0.1 terlihat seperti patch kecil, isinya 311 PR, 1.481 commit, dan 3.044 file berubah. Ini angka aslinya, cara update per kanal, dan checklist sebelum upgrade produksi."
-date: 2026-12-11T09:40:00+07:00
+date: 2026-12-11T09:20:58+07:00
 draft: false
 tags: ["Hermes Agent", "Nous Research", "Rilis", "AI Agent", "Update", "Self-Host"]
 ---
