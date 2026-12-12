@@ -1,7 +1,7 @@
 ---
 title: "OpenClaw v2026.12.9: Compaction Dirombak Jadi 9 Bagian, Token Gateway Ditutup, 1.745 PR dalam 24 Jam"
 description: "OpenClaw v2026.12.9 rilis 12 Desember 2026 pukul 04.59 WIB, tepat 24 jam setelah v2026.12.8. Berisi 2.752 commit dan 1.745 pull request, compaction sesi diganti checkpoint sembilan bagian, plus tambalan keamanan yang menutup token Gateway dari pengaruh model."
-date: 2026-12-12T10:00:00+07:00
+date: 2026-12-12T09:21:38+07:00
 draft: false
 tags: ["OpenClaw", "AI Agent", "Update", "Keamanan", "Memory"]
 ---
