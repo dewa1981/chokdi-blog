@@ -6,8 +6,6 @@ description: "Simulasi 200.000 fitur Hold and Win: reset respin bikin fitur 53% 
 tags: ["slot", "hold and win", "respin", "rtp", "matematika slot"]
 ---
 
-# Hold and Win: Respin Reset +53% Putaran, Bayaran Cuma +4%
-
 **Ringkasan cepat**
 
 - 200.000 fitur disimulasikan: satu fitur Hold and Win bayar rata-rata **25,11x** taruhan, median **19x**.
