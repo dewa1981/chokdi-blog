@@ -1,7 +1,7 @@
 ---
 title: "Babylon: Staking Bitcoin yang Dijanjikan Yield \"Aman\" Kolaps 92% dalam 17 Hari"
 description: "TVL Babylon jatuh dari US$2,48 miliar ke US$194 juta hanya dalam 17 hari. Kraken menarik sekitar 33.000 BTC, pendiri mengusulkan setop staking. Ini kronologi lengkap dan pelajaran untuk investor crypto Indonesia."
-date: 2026-12-14T01:45:00+07:00
+date: 2026-12-14T01:21:33+07:00
 draft: false
 tags: ["Bitcoin", "Crypto", "Staking", "Babylon", "DeFi", "Desember 2026"]
 ---
