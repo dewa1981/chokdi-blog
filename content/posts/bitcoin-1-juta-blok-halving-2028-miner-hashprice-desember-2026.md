@@ -1,13 +1,13 @@
 ---
 title: "Bitcoin 1 Juta Blok: 19.883 Blok Lagi, Halving 2028 di Depan, Miner Sudah di Titik Nadir"
 description: "Bitcoin hari ini di blok 980.117 — tinggal 19.883 blok lagi menuju blok 1.000.000 (sekitar awal Mei 2027) dan 69.883 blok menuju halving 2028. Sementara itu difficulty turun 7,18%, hashprice di rekor terendah US$22,67 per PH/s, dan 79 EH/s daya komputasi keluar dari jaringan."
-date: 2026-12-14T17:40:00+07:00
+date: 2026-12-14T17:30:00+07:00
 draft: false
 tags: ["Bitcoin", "Mining", "Halving", "Crypto", "Analisis"]
 categories: ["crypto"]
 ---
 
-Senin (14/12) pukul 17.40 WIB, jaringan Bitcoin berada di **blok 980.117** (mempool.space). Artinya tinggal **19.883 blok lagi** sampai tonggak blok ke-**1.000.000** — sekitar **138 hari** atau awal Mei 2027 kalau rata-rata tetap 10 menit per blok. Di belakangnya, **halving kelima** sudah menunggu di blok 1.050.000: **69.883 blok lagi**, sekitar April–Mei 2028.
+Senin (14/12) pukul 17.30 WIB, jaringan Bitcoin berada di **blok 980.117** (mempool.space). Artinya tinggal **19.883 blok lagi** sampai tonggak blok ke-**1.000.000** — sekitar **138 hari** atau awal Mei 2027 kalau rata-rata tetap 10 menit per blok. Di belakangnya, **halving kelima** sudah menunggu di blok 1.050.000: **69.883 blok lagi**, sekitar April–Mei 2028.
 
 Bukan upgrade, bukan fork, bukan aturan konsensus baru. Tapi angkanya bagus untuk berhenti sebentar dan melihat ke mana Bitcoin sebenarnya bergerak — terutama karena di sisi tambang, ceritanya sedang tidak bagus.
 
@@ -53,7 +53,7 @@ Adjustment terakhir tahun ini diperkirakan **sekitar 23 Desember**, dengan estim
 
 Bitcoin hari ini sedang menunjukkan dua wajahnya sekaligus: **protokol yang disiplin** (96% supply sudah tercetak, jadwal halving berjalan tanpa siapa pun mengatur) dan **industri tambang yang sedang sekarat** (hashprice rekor terendah, 79 EH/s keluar, miner rugi tipis-tipis). Blok 1 juta pada awal Mei 2027 nanti adalah tonggak sejarah yang bagus untuk difoto — tapi bukan alasan untuk mengubah portofolio.
 
-Sumber: Bitcoin.com News (13 Des, 12 Des), mempool.space (14 Des, 17.40 WIB), CoinGecko (14 Des).
+Sumber: Bitcoin.com News (13 Des, 12 Des), mempool.space (14 Des, 17.30 WIB), CoinGecko (14 Des).
 
 **Baca juga:** [Kapan Bitcoin Halving Berikutnya? Hitung Mundur ke April 2028](https://chokdi.ano99.com/posts/bitcoin-halving-april-2028/) · [55% Supply Bitcoin di Bawah Harga Beli — Lebih Dalam dari Bear Market 2022](https://chokdi.ano99.com/posts/bitcoin-55-persen-supply-rugi-lebih-dalam-2022/) · [Bitcoin US$61.568 di Bawah Biaya Mining MARA US$62.862: Kenapa Mesin Masih Nyala?](https://chokdi.ano99.com/posts/bitcoin-bawah-biaya-mining-hashrate-rekor-november-2026/)
 
