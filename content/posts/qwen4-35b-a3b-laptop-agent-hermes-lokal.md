@@ -1,6 +1,6 @@
 ---
 title: "Qwen 4 Rilis: Model 35B Apache 2.0 yang Jalan di Laptop, Dipasangkan ke Hermes Agent"
-date: 2026-12-14T09:35:00+07:00
+date: 2026-12-14T08:10:00+07:00
 draft: false
 tags: ["AI", "Qwen", "Hermes Agent", "Local LLM"]
 ---
