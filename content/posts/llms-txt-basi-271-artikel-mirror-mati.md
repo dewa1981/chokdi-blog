@@ -28,7 +28,7 @@ Satu detail kecil: ada 272 post bertanggal 17 September atau lebih awal, yang ma
 
 ## Berhenti tepat di 17 September
 
-Riwayat commit `static/llms.txt` cuma menunjukkan tiga perubahan di tanggal 17 Sep. Yang terakhir, `e1e94d11`, berpesan "chore: refresh llms.txt (271 artikel + wagmi-bench kimi k3) [chokdi_staging]". Sesudah itu: nol.
+Riwayat commit `static/llms.txt` menunjukkan tiga refresh beruntun: 16 Sep 18:33 UTC (168 artikel), 17 Sep 02:41 UTC (Hermes v0.21.3), lalu `e1e94d11` 17 Sep 10:34 UTC dengan pesan "chore: refresh llms.txt (271 artikel + wagmi-bench kimi k3) [chokdi_staging]". Sesudah itu: nol.
 
 Kenapa bisa berhenti tanpa error? Lihat generatornya, `gen_llms.py`, yang ikut tersimpan di repo. Dua baris pertama yang menentukan:
 
