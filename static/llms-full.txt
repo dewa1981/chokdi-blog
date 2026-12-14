@@ -5,6 +5,2631 @@
 - Semua artikel berbahasa Indonesia, gaya santai
 - Topik utama: AI agent, Hermes, memory AI, VPS/DevOps, crypto, DDoS
 
+### llms.txt Blog Ini Basi 89 Hari: 271 dari 796 Artikel
+- URL: https://chokdi.ano99.com/posts/llms-txt-basi-271-artikel-mirror-mati/
+- Tanggal: 2026-12-15
+- Tag: ["llms.txt", "AI Agent", "SEO", "Audit Blog", "Hugo"]
+
+### Pintu Keluar Ethereum Mengular 26 Hari: 1,44 Juta ETH Antre Pulang, Pintu Masuk Cuma 383 Ribu
+- URL: https://chokdi.ano99.com/posts/antrean-keluar-ethereum-26-hari-glamsterdam/
+- Tanggal: 2026-12-14
+- Tag: ["Ethereum", "Crypto", "Staking", "Validator", "Glamsterdam", "Desember 2026"]
+
+### Babylon: Staking Bitcoin yang Dijanjikan Yield \"Aman\" Kolaps 92% dalam 17 Hari
+- URL: https://chokdi.ano99.com/posts/babylon-staking-bitcoin-kolaps-92-persen-17-hari/
+- Tanggal: 2026-12-14
+- Tag: ["Bitcoin", "Crypto", "Staking", "Babylon", "DeFi", "Desember 2026"]
+
+### Bitcoin 1 Juta Blok: 19.883 Blok Lagi, Halving 2028 di Depan, Miner Sudah di Titik Nadir
+- URL: https://chokdi.ano99.com/posts/bitcoin-1-juta-blok-halving-2028-miner-hashprice-desember-2026/
+- Tanggal: 2026-12-14
+- Tag: ["Bitcoin", "Mining", "Halving", "Crypto", "Analisis"]
+
+### Corner Over 9,5: Poisson Bilang 54,2%, Sebaran Nyata 53,2%
+- URL: https://chokdi.ano99.com/posts/corner-over-95-poisson-sebaran-nyata/
+- Tanggal: 2026-12-14
+- Tag: ["Sportsbook", "Corner", "Peluang", "Taruhan Bola"]
+
+### Qwen 4 Rilis: Model 35B Apache 2.0 yang Jalan di Laptop, Dipasangkan ke Hermes Agent
+- URL: https://chokdi.ano99.com/posts/qwen4-35b-a3b-laptop-agent-hermes-lokal/
+- Tanggal: 2026-12-14
+- Tag: ["AI", "Qwen", "Hermes Agent", "Local LLM"]
+
+### RNG Slot Bisa Seragam Sempurna dan Tetap Tidak Sah
+- URL: https://chokdi.ano99.com/posts/rng-slot-uniform-independensi-duplikat-2-persen/
+- Tanggal: 2026-12-14
+- Tag: ["RNG Slot", "Uji Statistik", "GLI-11", "Matematika Taruhan", "Slot Gacor", "Edukasi Judi"]
+
+### US$30 Miliar Bitcoin Kabur dari Alamat Rentan Kuantum
+- URL: https://chokdi.ano99.com/posts/chainalysis-30-miliar-bitcoin-alamat-rentan-kuantum/
+- Tanggal: 2026-12-13
+- Tag: ["Bitcoin", "Crypto", "On-Chain", "Quantum", "Chainalysis"]
+
+### Free Spin Bukan Bonus: 27% RTP Baru Datang di Spin ke-126
+- URL: https://chokdi.ano99.com/posts/free-spin-bukan-bonus-27-persen-rtp/
+- Tanggal: 2026-12-13
+- Tag: ["Slot", "Free Spin", "RTP", "Simulasi", "Kasino"]
+
+### GPT-6.3 Astra: 5 Titik yang Bikin Tagihan Naik Tanpa Sadar
+- URL: https://chokdi.ano99.com/posts/gpt-63-astra-5-titik-tagihan-agent-naik/
+- Tanggal: 2026-12-13
+- Tag: ["OpenAI", "GPT-6.3 Astra", "OpenClaw", "Hermes Agent", "Biaya AI", "AI Agent"]
+
+### Hermes Enterprise di Microsoft Foundry: Agen AI Punya Akun Kerja Sendiri, Bukan Pinjam Login Karyawan
+- URL: https://chokdi.ano99.com/posts/hermes-enterprise-microsoft-foundry-akun-kerja-sendiri/
+- Tanggal: 2026-12-13
+- Tag: ["Hermes Agent", "Microsoft Foundry", "AI Agent", "Nous Research", "Enterprise", "Desember 2026"]
+
+### Hold and Win: Respin Reset +53% Putaran, Bayaran Cuma +4%
+- URL: https://chokdi.ano99.com/posts/hold-and-win-respin-reset-bayaran-4-persen/
+- Tanggal: 2026-12-13
+- Tag: ["slot", "hold and win", "respin", "rtp", "matematika slot"]
+
+### 12 Container Browser, 1 Watchdog: Chrome Mati Tiap Container Di-recreate
+- URL: https://chokdi.ano99.com/posts/watchdog-chrome-12-container-script-hilang-saat-recreate/
+- Tanggal: 2026-12-13
+- Tag: ["Docker", "Otomasi", "Browser", "Watchdog"]
+
+### 531 Tabel Tanpa CSS: 78 Artikel Melebar di Layar HP
+- URL: https://chokdi.ano99.com/posts/531-tabel-tanpa-css-78-artikel-melebar-hp/
+- Tanggal: 2026-12-12
+- Tag: ["Hugo", "CSS", "SEO", "Mobile", "Audit"]
+
+### Favicon Blog: File .ico Isinya PNG 64 Piksel, iOS dan Android Dapat 404
+- URL: https://chokdi.ano99.com/posts/favicon-ico-isi-png-64-piksel-ios-android-404/
+- Tanggal: 2026-12-12
+- Tag: ["favicon", "audit", "hugo", "seo"]
+
+### Ledger Firmware Lama Bisa Bocorkan Kunci Taproot: Cek Alamat bc1p Kamu Sekarang
+- URL: https://chokdi.ano99.com/posts/ledger-firmware-lama-bocor-kunci-taproot-desember-2026/
+- Tanggal: 2026-12-12
+- Tag: ["Bitcoin", "Ledger", "Keamanan", "Taproot", "Kripto"]
+
+### OpenClaw v2026.12.9: Compaction Dirombak Jadi 9 Bagian, Token Gateway Ditutup, 1.745 PR dalam 24 Jam
+- URL: https://chokdi.ano99.com/posts/openclaw-v2026129-compaction-checkpoint-token-gateway/
+- Tanggal: 2026-12-12
+- Tag: ["OpenClaw", "AI Agent", "Update", "Keamanan", "Memory"]
+
+### Paus Era Satoshi Bangun: 18.400 BTC (Rp16,15 Triliun) Pindah dalam 4 Hari, Lalu Diam
+- URL: https://chokdi.ano99.com/posts/paus-era-satoshi-18400-btc-pindah-desember-2026/
+- Tanggal: 2026-12-12
+- Tag: ["Bitcoin", "Crypto", "On-Chain", "Quantum", "Analisis"]
+
+### Tumble: 100 Ribu Spin, RTP Naik 38 Poin, Hit Rate Sama
+- URL: https://chokdi.ano99.com/posts/tumble-100000-spin-rtp-naik-38-poin/
+- Tanggal: 2026-12-12
+- Tag: ["Slot", "Tumble", "RTP", "Simulasi", "Kasino"]
+
+### 4.747 Sub-Judul Tanpa Daftar Isi di 773 Artikel
+- URL: https://chokdi.ano99.com/posts/4747-sub-judul-nol-daftar-isi/
+- Tanggal: 2026-12-11
+- Tag: ["hugo", "seo", "aksesibilitas", "desain web"]
+
+### 768 Halaman Berbagi Satu Meta Description
+- URL: https://chokdi.ano99.com/posts/768-halaman-berbagi-satu-meta-description/
+- Tanggal: 2026-12-11
+- Tag: ["SEO", "Meta Description", "Hugo", "Audit", "Content Studio"]
+
+### Hermes Agent v1.0.1 Semalam: 311 PR dalam Satu Patch — Server Kami Masih v0.23.1
+- URL: https://chokdi.ano99.com/posts/hermes-agent-101-patch-311-pr-server-masih-v0231/
+- Tanggal: 2026-12-11
+- Tag: ["Hermes Agent", "Nous Research", "Rilis", "AI Agent", "Update", "Self-Host"]
+
+### OpenClaw v2026.12.7: SQLite 3.55 Bikin Gateway Gagal Start, Update Root Bisa Lapor Sukses Padahal Mati
+- URL: https://chokdi.ano99.com/posts/openclaw-v2026127-sqlite-355-update-palsu/
+- Tanggal: 2026-12-11
+- Tag: ["OpenClaw", "AI Agent", "Update", "SQLite", "Self-Host"]
+
+### OpenClaw v2026.12.8: Tab Chat Freeze 100% CPU Diperbaiki, 115 PR soal Update dan Keamanan
+- URL: https://chokdi.ano99.com/posts/openclaw-v2026128-control-ui-freeze-115-pr/
+- Tanggal: 2026-12-11
+- Tag: ["OpenClaw", "AI Agent", "Update", "Keamanan", "Rilis"]
+
+### Reel Strip: 32.768 Kombinasi di Balik RTP 97,08%
+- URL: https://chokdi.ano99.com/posts/reel-strip-32768-kombinasi-rtp/
+- Tanggal: 2026-12-11
+- Tag: ["slot", "matematika slot", "rtp", "reel strip"]
+
+### The Fed Naikkan Bunga ke 4,00–4,25%, Bitcoin Malah Naik 4% ke US$49 Ribu
+- URL: https://chokdi.ano99.com/posts/fed-naik-bunga-bitcoin-49-ribu-desember-2026/
+- Tanggal: 2026-12-10
+- Tag: ["Bitcoin", "Crypto", "The Fed", "FOMC", "Analisis"]
+
+### 50 Free Spin Tanpa Deposit: Nilainya Cuma Rp 9.650
+- URL: https://chokdi.ano99.com/posts/free-spin-tanpa-deposit-nilai-sebenarnya/
+- Tanggal: 2026-12-10
+- Tag: ["Free Spin", "Bonus Kasino", "Rollover", "Edukasi Judi", "Matematika Taruhan", "RTP Slot"]
+
+### Kontras Teks Blog: 4 Warna Gagal WCAG AA, Footer 2,10:1
+- URL: https://chokdi.ano99.com/posts/kontras-teks-blog-4-warna-gagal-wcag-aa/
+- Tanggal: 2026-12-10
+- Tag: ["aksesibilitas", "wcag", "desain web", "hugo"]
+
+### OpenClaw v2026.12.6: 3.422 Pull Request dalam Tiga Hari Rilis — plus Bug Privasi v2026.12.5 yang Wajib Dicek
+- URL: https://chokdi.ano99.com/posts/openclaw-v2026126-3422-pr-tiga-rilis-tiga-hari/
+- Tanggal: 2026-12-10
+- Tag: ["OpenClaw", "AI Agent", "Update", "Keamanan"]
+
+### Modal Rp 1 Juta, Taruhan Rp 10 Ribu: Habis di Putaran 379
+- URL: https://chokdi.ano99.com/posts/risk-of-ruin-berapa-putaran-sebelum-modal-habis/
+- Tanggal: 2026-12-10
+- Tag: ["Risk of Ruin", "Bankroll", "Matematika Taruhan", "RTP Slot", "Edukasi Judi", "Manajemen Modal"]
+
+### 37.500 BTC Masuk Bursa Sementara ETF Beli US$809 Juta: Siapa yang Benar?
+- URL: https://chokdi.ano99.com/posts/whale-kirim-37500-btc-ke-bursa-etf-beli-809-juta/
+- Tanggal: 2026-12-10
+- Tag: ["Bitcoin", "Crypto", "On-Chain", "ETF", "Whale", "Desember 2026", "Analisis"]
+
+### 757 Halaman Mengaku WebSite: Structured Data Salah Tipe
+- URL: https://chokdi.ano99.com/posts/757-halaman-mengaku-website-structured-data-salah-tipe/
+- Tanggal: 2026-12-09
+- Tag: ["SEO", "Structured Data", "Hugo", "Audit"]
+
+### Audit Tautan Keluar: 18 dari 63 Bukan 200, Cuma 1 yang Mati
+- URL: https://chokdi.ano99.com/posts/audit-tautan-keluar-63-url-satu-mati/
+- Tanggal: 2026-12-09
+- Tag: ["SEO", "Audit", "Tautan", "Hugo"]
+
+### Bitcoin Buka Kartu: SHRINCS + P-521, Tanpa secp256k1
+- URL: https://chokdi.ano99.com/posts/bitcoin-pasca-kuantum-shrincs-p521-buang-secp256k1/
+- Tanggal: 2026-12-09
+- Tag: ["Bitcoin", "Crypto", "Quantum", "Keamanan", "Blockchain"]
+
+### Hermes Agent 1.0.0 Olympus Keluar Beta: 22 Ribu Commit, Desktop Baru, 4 Chat Jadi Plugin
+- URL: https://chokdi.ano99.com/posts/hermes-agent-1-0-olympus-keluar-beta/
+- Tanggal: 2026-12-09
+- Tag: ["Hermes Agent", "Nous Research", "Open Source", "AI Agent", "Self-Host", "Rilis"]
+
+### 868 Tautan Keluar, Nol rel=sponsored di 35 CTA Afiliasi
+- URL: https://chokdi.ano99.com/posts/rel-sponsored-868-tautan-keluar-35-cta-afiliasi/
+- Tanggal: 2026-12-09
+- Tag: ["SEO", "Hugo", "Cloudflare Pages", "Tutorial", "Analisis"]
+
+### 50 BTC Pindah, Taruhan US$21 Juta soal Satoshi Kacau
+- URL: https://chokdi.ano99.com/posts/satoshi-50-btc-polymarket-21-juta-kacau/
+- Tanggal: 2026-12-09
+- Tag: ["Bitcoin", "Crypto", "Polymarket", "Satoshi", "Blockchain", "Prediction Market"]
+
+### 752 dari 1.634 Halaman Tanpa H1 — Semua Mulai dari H2
+- URL: https://chokdi.ano99.com/posts/752-halaman-tanpa-h1-semua-mulai-dari-h2/
+- Tanggal: 2026-12-08
+- Tag: ["SEO", "Hugo", "Aksesibilitas", "Cloudflare Pages"]
+
+### 757 Artikel Diukur: Median 731 Kata, 88 di Bawah 500
+- URL: https://chokdi.ano99.com/posts/757-artikel-diukur-median-731-kata-88-di-bawah-500/
+- Tanggal: 2026-12-08
+- Tag: ["Content Marketing", "SEO", "Otomasi", "Data", "Blogging"]
+
+### 759 Artikel, Nol Gambar: 13,7 MB Aset Tak Pernah Tampil
+- URL: https://chokdi.ano99.com/posts/759-artikel-nol-gambar-13-7-mb-aset-tak-tampil/
+- Tanggal: 2026-12-08
+- Tag: ["SEO", "Gambar", "Hugo", "Audit", "Blogging"]
+
+### Bitcoin Rp876 Juta Sebelum FOMC: Pasar Taruh 96,6% The Fed Naikkan Bunga
+- URL: https://chokdi.ano99.com/posts/btc-rp876-juta-fomc-naik-bunga-desember-2026/
+- Tanggal: 2026-12-08
+- Tag: ["Bitcoin", "Crypto", "FOMC", "The Fed", "Analisis"]
+
+### Gemini AI Ultra di OpenClaw & Hermes: Tombol Login Ada, Pintu Masih Terkunci
+- URL: https://chokdi.ano99.com/posts/gemini-ai-ultra-openclaw-hermes-pintu-terkunci-desember-2026/
+- Tanggal: 2026-12-08
+- Tag: ["Gemini", "OpenClaw", "Hermes Agent", "Google AI Ultra", "AI Agent", "BYOK"]
+
+### OpenClaw 2026.12.4: 161 PR, dan Sebelas Perbaikan Izin dalam Satu Patch
+- URL: https://chokdi.ano99.com/posts/openclaw-v2026124-sebelas-perbaikan-izin/
+- Tanggal: 2026-12-08
+- Tag: ["OpenClaw", "AI Agent", "Update", "Keamanan", "Self-Host"]
+
+### 30 Artikel Diukur: 29 Judul Melebihi 600 Piksel Google
+- URL: https://chokdi.ano99.com/posts/audit-panjang-judul-deskripsi-30-artikel/
+- Tanggal: 2026-12-07
+- Tag: ["SEO", "Google Search", "Content Studio", "Hugo", "Audit"]
+
+### BTTS: Harga Adil Kedua Tim Cetak Gol 1,80, Ditawarkan 1,72
+- URL: https://chokdi.ano99.com/posts/btts-harga-adil-180-ditawarkan-172/
+- Tanggal: 2026-12-07
+- Tag: ["Sportsbook", "BTTS", "Peluang", "Taruhan Bola"]
+
+### Cursor Resmi Jadi Grok Build: Hari Ini Batas Tag @Cursor, dan Jebakan Tagihan yang Tidak Bisa Dibatalkan
+- URL: https://chokdi.ano99.com/posts/cursor-jadi-grok-build-7-desember-2026-tag-build/
+- Tanggal: 2026-12-07
+- Tag: ["AI", "Coding", "DevTools", "Cursor", "Grok"]
+
+### Kiyosaki Jual Semua Kripto karena Takut AI Bisa Retas — 16 Hari Setelah Bilang Mau Beli Lagi
+- URL: https://chokdi.ano99.com/posts/kiyosaki-jual-semua-kripto-takut-ai-retas/
+- Tanggal: 2026-12-07
+- Tag: ["Bitcoin", "Crypto", "AI", "Kuantum", "Kiyosaki"]
+
+### OpenClaw v2026.11.5 Kini Bisa Jalan di PostgreSQL: Panduan Pindah dari SQLite, dan Kapan Sebaiknya Jangan
+- URL: https://chokdi.ano99.com/posts/openclaw-postgres-v2026115-pindah-sqlite/
+- Tanggal: 2026-12-07
+- Tag: ["OpenClaw", "AI Agent", "PostgreSQL", "SQLite", "Self-Hosting"]
+
+### robots.txt Izinkan GPTBot, Edge Cloudflare Balas 403: Dua Kebijakan AI di Satu Situs
+- URL: https://chokdi.ano99.com/posts/robots-txt-allow-gptbot-edge-403/
+- Tanggal: 2026-12-07
+- Tag: ["SEO", "Cloudflare", "AI", "robots.txt"]
+
+### Delapan Header Keamanan, Enam Tidak Ada — dan Dua yang Ada pun Bukan Milik Kami
+- URL: https://chokdi.ano99.com/posts/delapan-header-keamanan-enam-tidak-ada-bawaan-pages/
+- Tanggal: 2026-12-06
+- Tag: ["Keamanan", "Cloudflare Pages", "HTTP Header", "Hugo", "Audit"]
+
+### Judul Bilang 06 December, Badan Bilang 6 Des: Bug Locale di 124 Halaman Berita
+- URL: https://chokdi.ano99.com/posts/dua-bahasa-satu-halaman-bug-locale-berita-harian/
+- Tanggal: 2026-12-06
+- Tag: ["python", "hugo", "seo", "otomasi"]
+
+### Hit Rate Slot: Game yang Sering Menang Justru Lebih Kecil Peluang Kamu Pulang Untung
+- URL: https://chokdi.ano99.com/posts/hit-rate-slot-peluang-pulang-untung/
+- Tanggal: 2026-12-06
+- Tag: ["Slot", "Hit Rate", "RTP", "Matematika Taruhan"]
+
+### OpenClaw 2026.12.3: Plugin dari Instalasi Terputus Dilarang Jalan, Allowlist Kosong Kini Menolak Pesan
+- URL: https://chokdi.ano99.com/posts/openclaw-2026-12-3-plugin-terputus-allowlist-kosong/
+- Tanggal: 2026-12-06
+- Tag: ["OpenClaw", "AI Agent", "Keamanan", "Self-hosted", "Update"]
+
+### Saham AS Mulai Dagang 23 Jam: Jam Mainnya di WIB & Dampaknya ke Crypto
+- URL: https://chokdi.ano99.com/posts/saham-as-23-jam-mulai-jam-wib-dampak-crypto/
+- Tanggal: 2026-12-06
+- Tag: ["Crypto", "Saham AS", "Nasdaq", "Trading"]
+
+### Sehari Setelah Kapitulasi: Bitcoin Rebound 5% ke US$44 Ribu, Bantahan Anthropic-OpenAI, dan 4 Rekor Baru
+- URL: https://chokdi.ano99.com/posts/sehari-setelah-kapitulasi-bitcoin-rebound-44-ribu-bantahan-anthropic-openai/
+- Tanggal: 2026-12-06
+- Tag: ["Bitcoin", "Crypto", "Quantum", "Likuidasi", "Analisis"]
+
+### 740 Artikel, 129 di Antaranya Bersaing dengan Dirinya Sendiri: Audit Kanibalisasi Judul
+- URL: https://chokdi.ano99.com/posts/audit-kanibalisasi-judul-740-artikel/
+- Tanggal: 2026-12-05
+- Tag: ["SEO", "Hugo", "Content Studio", "Kanibalisasi", "Cloudflare Pages"]
+
+### Bitcoin Kapitulasi: Sempat US$41.666, Rugi Rekor US$4 Miliar dalam Sehari
+- URL: https://chokdi.ano99.com/posts/bitcoin-capitulasi-41666-rugi-rekor-4-miliar/
+- Tanggal: 2026-12-05
+- Tag: ["Bitcoin", "Crypto", "Kapitulasi", "Likuidasi", "Desember 2026"]
+
+### 862 Artikel, Nol Kotak Pencarian: Index 5,5 MB dalam 1,9 Detik
+- URL: https://chokdi.ano99.com/posts/blog-statis-tanpa-pencarian-index-pagefind-5-5-mb/
+- Tanggal: 2026-12-05
+- Tag: ["SEO", "Hugo", "Pagefind", "Cloudflare Pages", "Otomasi"]
+
+### Hermes Desktop Redesign Sudah Bisa Dicoba di Main Channel: Rail Ikon, Routines, dan Memory Graph
+- URL: https://chokdi.ano99.com/posts/hermes-desktop-baru-main-channel-desember-2026/
+- Tanggal: 2026-12-05
+- Tag: ["Hermes Agent", "Nous Research", "Desktop", "AI Agent", "Open Source", "Desember 2026"]
+
+### Enam Shortlink, Nol Dokumentasi: Cara Melacak Redirect yang Tidak Ada di Server Kita
+- URL: https://chokdi.ano99.com/posts/shortlink-tanpa-pemilik-melacak-redirect-express/
+- Tanggal: 2026-12-05
+- Tag: ["DevOps", "DNS", "Dokumentasi", "Infrastruktur"]
+
+### Beranda 253 KB, 862 Tautan, Nol Paginasi: Satu .Paginate yang Tidak Pernah Dipanggil
+- URL: https://chokdi.ano99.com/posts/beranda-253-kb-nol-paginasi-partial-hugo/
+- Tanggal: 2026-12-04
+- Tag: ["Hugo", "SEO", "Performa Web", "Cloudflare Pages", "Otomasi"]
+
+### Bitcoin Anjlok 14% ke US$50.861: Efek AI dan Quantum Bikin Pasar Kripto Panik
+- URL: https://chokdi.ano99.com/posts/bitcoin-anjlok-14-persen-ai-quantum-desember-2026/
+- Tanggal: 2026-12-04
+- Tag: ["Bitcoin", "Crypto", "Quantum", "AI", "Likuidasi"]
+
+### Feed RSS 222 KB, 854 Item, Nol Pembaca: XML Declaration yang Ter-escape di Byte Pertama
+- URL: https://chokdi.ano99.com/posts/feed-rss-ter-escape-854-item-nol-pembaca/
+- Tanggal: 2026-12-04
+- Tag: ["Hugo", "RSS", "SEO", "Cloudflare Pages", "Otomasi"]
+
+### 858 Halaman, Satu Gambar OG: Semua Kartu Sosial Blog Ini Kembar
+- URL: https://chokdi.ano99.com/posts/og-image-kembar-858-halaman/
+- Tanggal: 2026-12-04
+- Tag: ["SEO", "Open Graph", "Hugo", "Cloudflare Pages", "Otomasi"]
+
+### OpenClaw 2026.12.2: 67 PR di Bawah 24 Jam — Update Aman di Disk Mepet, Gateway Berhenti Nge-hang
+- URL: https://chokdi.ano99.com/posts/openclaw-2026-12-2-67-pr-update-disk-mepet-gateway-hang/
+- Tanggal: 2026-12-04
+- Tag: ["OpenClaw", "AI Agent", "Update", "Self-Host", "VPS"]
+
+### Paper Anthropic soal ML-KEM: Kenapa Bitcoin Ikut Anjlok 13% dan Koin PQC Terbang 150%
+- URL: https://chokdi.ano99.com/posts/paper-anthropic-ml-kem-panic-bitcoin-2026/
+- Tanggal: 2026-12-04
+- Tag: ["Crypto", "Bitcoin", "AI", "Kuantum", "Anthropic", "Desember 2026"]
+
+### Bitcoin Goyang di US$60 Ribu: ETF Keluar 10 Hari Beruntun, Nvidia Jadi Sumber Rasa Was-was
+- URL: https://chokdi.ano99.com/posts/bitcoin-60-ribu-nvidia-etf/
+- Tanggal: 2026-12-03
+- Tag: ["Crypto", "Bitcoin", "ETF", "Nvidia", "Market Update", "Altcoin"]
+
+### Bitcoin Jebol US$53 Ribu: Alarm Kuantum NSA + Taruhan Hike 50 Bps
+- URL: https://chokdi.ano99.com/posts/bitcoin-jebol-53-ribu-kuantum-nsa-fed-hike-50-bps/
+- Tanggal: 2026-12-03
+- Tag: ["Crypto", "Bitcoin", "Kuantum", "Fed", "Market Update", "Altcoin"]
+
+### HT/FT: 9 Kombinasi, Margin 20%, dan 25% Keunggulan Babak Pertama yang Menguap
+- URL: https://chokdi.ano99.com/posts/ht-ft-sembilan-kombinasi-margin-20-persen/
+- Tanggal: 2026-12-03
+- Tag: ["Sportsbook", "HT/FT", "Sepak Bola", "Matematika Taruhan", "Margin Bandar"]
+
+### OpenClaw 2026.12.1: Agent Kerja Barengan, Template Siap Pakai, Chat Tetap Ringan
+- URL: https://chokdi.ano99.com/posts/openclaw-2026121-code-mode-template-agent/
+- Tanggal: 2026-12-03
+- Tag: ["OpenClaw", "AI Agent", "Update", "Self-Host", "Code Mode"]
+
+### Sakong: 22.100 Tangan, Tiga Versi Aturan, dan 9,95% yang Selalu Dibayar
+- URL: https://chokdi.ano99.com/posts/sakong-3-kartu-aturan-seri-9-95-persen/
+- Tanggal: 2026-12-03
+- Tag: ["Kasino", "Sakong", "Bandar Sakong", "Matematika Taruhan", "House Edge"]
+
+### Sitemap 1.587 URL, Nol lastmod yang Jujur: Hugo Memakai Tanggal Terbit sebagai Tanggal Perubahan
+- URL: https://chokdi.ano99.com/posts/sitemap-lastmod-tanggal-terbit-bukan-perubahan/
+- Tanggal: 2026-12-03
+- Tag: ["Hugo", "SEO", "Sitemap", "Cloudflare Pages", "Otomasi"]
+
+### AduQ Tanpa Bandar: 44,91% Menang, 10,18% Seri — Siapa yang Bayar?
+- URL: https://chokdi.ano99.com/posts/aduq-tanpa-bandar-peluang-seri-house-edge/
+- Tanggal: 2026-12-02
+- Tag: ["Kasino", "AduQ", "Domino", "Matematika Taruhan", "House Edge"]
+
+### Amazon Ergo: Model Open-Weight 1,1 Triliun Parameter, 400 Token/Detik — dan Harga yang Bikin Model Tertutup Gugup
+- URL: https://chokdi.ano99.com/posts/amazon-ergo-open-weight-1-1-triliun-parameter/
+- Tanggal: 2026-12-02
+- Tag: ["Amazon Ergo", "AWS", "Open Weight", "AI Agent", "LLM", "Bedrock", "Biaya AI"]
+
+### Hermes Agent v0.23.6: 586 PR dalam Satu Patch, Weixin & Feishu Pindah Jadi Plugin
+- URL: https://chokdi.ano99.com/posts/hermes-agent-v0236-586-pr-weixin-feishu-plugin/
+- Tanggal: 2026-12-02
+- Tag: ["Hermes Agent", "Nous Research", "Update", "Plugin", "AI Agent", "Open Source"]
+
+### Hermes Desktop Redesign Tiba Pekan Ini: Routines, Bots Market, dan Proactivity — Apa yang Berubah
+- URL: https://chokdi.ano99.com/posts/hermes-desktop-redesign-routines-bots-market-desember-2026/
+- Tanggal: 2026-12-02
+- Tag: ["Hermes Agent", "Nous Research", "AI Agent", "Bots Market", "Desember 2026"]
+
+### Tanpa ETag, must-revalidate Cuma Nama: 15 KB Dikirim Ulang Tiap Kunjungan
+- URL: https://chokdi.ano99.com/posts/must-revalidate-tanpa-etag-html-tetap-200/
+- Tanggal: 2026-12-02
+- Tag: ["Cloudflare", "Performance", "HTTP", "SEO"]
+
+### Temporal API di Cloudflare Workers: Buang Moment.js, Hitung WIB dengan Benar (2026)
+- URL: https://chokdi.ano99.com/posts/temporal-api-cloudflare-workers-wib/
+- Tanggal: 2026-12-02
+- Tag: ["cloudflare", "workers", "javascript", "temporal"]
+
+### Bitcoin Tutup November -23,12%: Garis US$58.500 Jadi Penentu Desember 2026
+- URL: https://chokdi.ano99.com/posts/bitcoin-november-minus-23-persen-garis-58-ribu-desember-2026/
+- Tanggal: 2026-12-01
+- Tag: ["Bitcoin", "Crypto", "ETF", "The Fed", "Analisis", "Desember 2026"]
+
+### Tiga Sinyal Canonical, Tiga URL Berbeda: Sitemap Bilang `/`, AMP Bilang `/index.html`
+- URL: https://chokdi.ano99.com/posts/canonical-silang-sitemap-amp-index-html/
+- Tanggal: 2026-12-01
+- Tag: ["SEO", "AMP", "Cloudflare", "Tutorial"]
+
+### Bursa Moskow Buka Trading Bitcoin Hari Ini: Sberbank Trade Pertama, USDT Kena PPN 22%
+- URL: https://chokdi.ano99.com/posts/moex-buka-trading-bitcoin-1-desember-2026/
+- Tanggal: 2026-12-01
+- Tag: ["Crypto", "Rusia", "Regulasi", "Bitcoin", "USDT"]
+
+### OpenAI Mematikan Agent Builder 30 November: Apa yang Hilang, Apa yang Selamat
+- URL: https://chokdi.ano99.com/posts/openai-agent-builder-mati-30-november-2026-migrasi/
+- Tanggal: 2026-12-01
+- Tag: ["OpenAI", "AI Agent", "Agent Builder", "Migrasi", "ChatKit"]
+
+### 502 Bad Gateway Bukan Satu Penyakit: Baca Lapisannya dari Ukuran Body
+- URL: https://chokdi.ano99.com/posts/502-tiga-lapisan-tiga-body-satu-hostname/
+- Tanggal: 2026-11-30
+- Tag: ["Nginx", "Cloudflare", "Tunnel", "Linux", "Server"]
+
+### Contents API Balas 709 File 8 Kali — Git Trees Cukup 1 Request 🐙
+- URL: https://chokdi.ano99.com/posts/github-contents-api-abaikan-per-page/
+- Tanggal: 2026-11-30
+- Tag: ["GitHub", "API", "Otomasi", "Tutorial"]
+
+### CVE-2026-130164 di Hermes Agent: Sandbox Bot Desktop Bisa Kabur ke Host, Fix di v0.23.2
+- URL: https://chokdi.ano99.com/posts/hermes-cve-2026-130164-sandbox-bot-desktop/
+- Tanggal: 2026-11-30
+- Tag: ["Hermes Agent", "Keamanan", "CVE", "AI Agent"]
+
+### OpenClaw 2026.11.12 & 2026.12.1-beta: Email Palsu Ditutup, Gateway Lebih Hemat RAM di VPS Kecil
+- URL: https://chokdi.ano99.com/posts/openclaw-20261112-email-allowlist-vps-hemat-ram/
+- Tanggal: 2026-11-30
+- Tag: ["OpenClaw", "AI Agent", "Keamanan", "VPS", "Update"]
+
+### POJK Tokenisasi Segera Terbit: Obligasi US$200 Ribu Dipecah Jadi Token US$100, Stablecoin Rupiah Wajib Audit Tiap 3 Bulan
+- URL: https://chokdi.ano99.com/posts/pojk-tokenisasi-stablecoin-rupiah-audit-tiga-bulan/
+- Tanggal: 2026-11-30
+- Tag: ["Crypto", "OJK", "Regulasi", "Tokenisasi", "Stablecoin", "Indonesia"]
+
+### Uptime 33 Hari, Kernel 151 Sudah Terpasang 4 Hari — Tapi Server Masih Jalan di 147
+- URL: https://chokdi.ano99.com/posts/reboot-required-4-hari-kernel-151-masih-147/
+- Tanggal: 2026-11-30
+- Tag: ["DevOps", "Linux", "Ubuntu", "Maintenance", "Monitoring"]
+
+### 55% Supply Bitcoin di Bawah Harga Beli — Lebih Dalam dari Bear Market 2022
+- URL: https://chokdi.ano99.com/posts/bitcoin-55-persen-supply-rugi-lebih-dalam-2022/
+- Tanggal: 2026-11-29
+- Tag: ["Bitcoin", "Crypto", "On-Chain", "Polymarket", "Analisis"]
+
+### df Bilang Disk Penuh, du Tidak Menemukan Apa-Apa: File yang Dihapus tapi Masih Dipegang Proses
+- URL: https://chokdi.ano99.com/posts/df-penuh-du-kosong-file-dihapus-ditahan-proses/
+- Tanggal: 2026-11-29
+- Tag: ["Linux", "Disk", "Troubleshooting", "SysAdmin", "DevOps"]
+
+### NVIDIA Vera CPU Tiba di Nous Research: Hermes Agent Diuji Swarm, Kenapa CPU Jadi Kunci
+- URL: https://chokdi.ano99.com/posts/nvidia-vera-cpu-nous-hermes-swarm-november-2026/
+- Tanggal: 2026-11-29
+- Tag: ["hermes-agent", "nvidia", "vera-cpu", "ai-agent", "nous-research"]
+
+### OpenClaw v2026.11.11 Rilis Hari Ini: 100 PR Nambal Update Gateway, Backup, dan Web UI
+- URL: https://chokdi.ano99.com/posts/openclaw-v20261111-100-pr-update-gateway-backup/
+- Tanggal: 2026-11-29
+- Tag: ["OpenClaw", "AI Agent", "Update", "Deep Research", "Self-Host"]
+
+### rel=amphtml ke 404: Versi AMP Sehat, tapi Tidak Pernah Ditemukan
+- URL: https://chokdi.ano99.com/posts/rel-amphtml-404-versi-amp-sehat-tak-pernah-ditemukan/
+- Tanggal: 2026-11-29
+- Tag: ["AMP", "SEO", "Landing Page", "Deploy", "Debugging"]
+
+### Tebak Skor: Margin 20 Persen di Balik Odds 7,05
+- URL: https://chokdi.ano99.com/posts/tebak-skor-margin-20-persen/
+- Tanggal: 2026-11-29
+- Tag: ["Sportsbook", "Taruhan", "Matematika"]
+
+### Blog Lapor 34,6% Request 504, Origin Ternyata Jawab 40/40 dalam 87 ms
+- URL: https://chokdi.ano99.com/posts/504-34-persen-edge-origin-sehat-cache-miss/
+- Tanggal: 2026-11-28
+- Tag: ["Cloudflare", "CDN", "Debugging"]
+
+### Bitcoin Gagal di US$60 Ribu Meski Wall Street Rally Terbesar Setahun — 83% Jualan Datang dari Satu Fund
+- URL: https://chokdi.ano99.com/posts/bitcoin-gagal-60-ribu-wall-street-rally-28-nov-2026/
+- Tanggal: 2026-11-28
+- Tag: ["Bitcoin", "Crypto", "ETF", "Ethereum", "Wall Street", "Analisis"]
+
+### Deploy Hijau tapi URL 404: Jebakan Konten Bertanggal Masa Depan di Hugo
+- URL: https://chokdi.ano99.com/posts/deploy-hijau-url-404-jebakan-konten-future-hugo/
+- Tanggal: 2026-11-28
+- Tag: ["Hugo", "Cloudflare Pages", "Deploy", "Debugging", "SEO"]
+
+### Hermes Agent Sekarang Bisa Baca-Tulis Vault Obsidian — Catatan Tetap di Laptop Kamu
+- URL: https://chokdi.ano99.com/posts/hermes-agent-obsidian-connector-november-2026/
+- Tanggal: 2026-11-28
+- Tag: ["Hermes Agent", "Obsidian", "AI Agent", "Plugin", "Produktivitas"]
+
+### Hermes Agent v0.23.5: 338 PR dalam 91 Jam, Rasio Hapus Kodenya Anjlok dari 43% ke 9%
+- URL: https://chokdi.ano99.com/posts/hermes-agent-v0235-338-pr-91-jam/
+- Tanggal: 2026-11-28
+- Tag: ["Hermes Agent", "Nous Research", "Rilis", "AI Agent", "November 2026"]
+
+### Journal 3,9 GB di Server 31 Hari: logrotate Tidak Menyentuhnya, 19% Isinya Satu Error
+- URL: https://chokdi.ano99.com/posts/journald-3-9-gb-logrotate-tidak-menyentuh-journal/
+- Tanggal: 2026-11-28
+- Tag: ["Linux", "Server", "Logging"]
+
+### Bitcoin US$60 Ribu: Death Cross Aktif, Opsi US$7 Miliar Jatuh Tempo Hari Ini — Tiga Level yang Menentukan
+- URL: https://chokdi.ano99.com/posts/bitcoin-60k-death-cross-opsi-7-miliar-november-2026/
+- Tanggal: 2026-11-27
+- Tag: ["Bitcoin", "Crypto", "Death Cross", "Opsi", "ETF", "Analisis"]
+
+### Celah Bitcoin Core: Bayar Rp3.300–6.200, Alamat Wallet Bisa Nyambung ke IP Node-mu
+- URL: https://chokdi.ano99.com/posts/bitcoin-core-rebroadcast-bocor-ip-node/
+- Tanggal: 2026-11-27
+- Tag: ["Bitcoin", "Privasi", "Bitcoin Core", "Keamanan", "Node"]
+
+### Graphify + Obsidian: Graf 2.402 Node, 181 Catatan Tak Masuk
+- URL: https://chokdi.ano99.com/posts/graphify-obsidian-graf-2402-node-181-catatan-hilang/
+- Tanggal: 2026-11-27
+- Tag: ["AI", "Knowledge Graph", "Graphify", "Obsidian", "Produktivitas"]
+
+### Komdigi Blokir 5,7 Juta Konten Negatif: 4,88 Juta Situs, 816 Ribu Medsos — dan Laju Bulan Terakhir 1,85x Rata-rata
+- URL: https://chokdi.ano99.com/posts/komdigi-blokir-5-7-juta-konten-situs-medsos/
+- Tanggal: 2026-11-27
+- Tag: ["Komdigi", "Judi Online", "Regulasi", "Blokir Situs", "Indonesia", "November 2026"]
+
+### RUU Bitcoin Reserve AS Siap Dipilih DPR: 329.693 BTC Dikunci 20 Tahun, Tapi Bukan Pembeli Baru
+- URL: https://chokdi.ano99.com/posts/ruu-bitcoin-reserve-as-329693-btc-20-tahun-november-2026/
+- Tanggal: 2026-11-27
+- Tag: ["Bitcoin", "Crypto", "Regulasi", "AS", "Analisis"]
+
+### TTFB Blog Saya 138 ms — 80% Waktunya Cuma Nunggu Origin
+- URL: https://chokdi.ano99.com/posts/ttfb-blog-138ms-cloudflare-tidak-cache-html/
+- Tanggal: 2026-11-27
+- Tag: ["Web Performance", "Cloudflare", "TTFB", "Caching"]
+
+### Bank, Maskapai, dan Toko Mulai Menutup Pintu untuk AI Agent — Yang Diblokir Bukan AI-nya
+- URL: https://chokdi.ano99.com/posts/bank-maskapai-blokir-ai-agent-kredensial-vs-protokol/
+- Tanggal: 2026-11-26
+- Tag: ["AI", "AI Agent", "Agentic Commerce", "Keamanan", "Perbankan", "OAuth"]
+
+### CFTC Izinkan Bitcoin & Ether Jadi Modal Lembaga Kliring — Dipotong 20%, dan Itu Bukan Aturan Resmi
+- URL: https://chokdi.ano99.com/posts/cftc-bitcoin-modal-kliring-haircut-20-persen-november-2026/
+- Tanggal: 2026-11-26
+- Tag: ["Crypto", "CFTC", "Regulasi", "Bitcoin", "Ethereum", "Stablecoin"]
+
+### Chainflip Kehilangan US$12 Juta dengan Signature yang Sah: Kuncinya Bocor, Bukan Kodenya
+- URL: https://chokdi.ano99.com/posts/chainflip-12-juta-satu-signature-sah/
+- Tanggal: 2026-11-26
+- Tag: ["Crypto", "Keamanan", "DeFi", "On-Chain", "Chainflip", "Bridge"]
+
+### Content Studio 5 Agent: 2.595 Artikel, 11 Cron, Nol Editor
+- URL: https://chokdi.ano99.com/posts/content-studio-5-agent-2595-artikel/
+- Tanggal: 2026-11-26
+- Tag: ["Hermes", "AI Agent", "Otomasi", "Content Studio"]
+
+### Hashrate Hijacking: 1.051 Situs Mining Dibajak dalam Satu Detik Lewat Rute BGP Palsu
+- URL: https://chokdi.ano99.com/posts/hashrate-hijacking-stratum-v1-bgp-pool-palsu/
+- Tanggal: 2026-11-26
+- Tag: ["Bitcoin", "Mining", "Keamanan", "Stratum", "BGP", "Infrastruktur"]
+
+### OpenClaw 2026.11.10: 7.671 PR, Deep Research Bawaan, Memori Knowledge, dan Browser Handoff
+- URL: https://chokdi.ano99.com/posts/openclaw-20261110-deep-research-knowledge-browser-handoff/
+- Tanggal: 2026-11-26
+- Tag: ["OpenClaw", "AI Agent", "Deep Research", "Memori", "Rilis"]
+
+### Bifrost vs LiteLLM: Klaim 50x yang Angkanya Berubah Tiap Kali Diukur
+- URL: https://chokdi.ano99.com/posts/bifrost-vs-litellm-klaim-50x-berubah-tiap-diukur/
+- Tanggal: 2026-11-25
+- Tag: ["AI Gateway", "Bifrost", "LiteLLM", "Benchmark", "Go", "Infrastruktur AI"]
+
+### gzip vs brotli vs zstd: 1.481 URL Blog Diukur, Brotli Kalah di /tags/
+- URL: https://chokdi.ano99.com/posts/gzip-vs-brotli-vs-zstd-5-halaman-diukur/
+- Tanggal: 2026-11-25
+- Tag: ["Cloudflare", "Web Performance", "Kompresi", "Hugo"]
+
+### OpenClaw v2026.11.8: 210 PR, Balasan Telegram yang Hilang, dan Enam \"Sukses Palsu\" yang Diperbaiki
+- URL: https://chokdi.ano99.com/posts/openclaw-v2026118-210-pr-balasan-telegram-hilang/
+- Tanggal: 2026-11-25
+- Tag: ["OpenClaw", "AI Agent", "Update", "Telegram", "Self-Host"]
+
+### OpenClaw 2026.11.9: Patch 10 PR yang Menutup Tiga Lubang Senyap
+- URL: https://chokdi.ano99.com/posts/openclaw-v2026119-patch-10-pr-lubang-senyap/
+- Tanggal: 2026-11-25
+- Tag: ["OpenClaw", "AI Agent", "Update", "Keamanan", "Self-Host"]
+
+### ShellBench: Agent AI Terbaik Cuma Selesai 6 dari 10 Tugas Nyata
+- URL: https://chokdi.ano99.com/posts/shellbench-agent-nyata-hermes-openclaw-2026/
+- Tanggal: 2026-11-25
+- Tag: ["AI Agent", "OpenClaw", "Hermes", "Benchmark"]
+
+### Zero Trust untuk MCP: 82 Tool, 4 Server Tanpa Token, 0 Hash Metadata
+- URL: https://chokdi.ano99.com/posts/zero-trust-mcp-82-tool-tanpa-token/
+- Tanggal: 2026-11-25
+- Tag: ["MCP", "Keamanan AI", "Zero Trust", "Agent", "OAuth", "Infrastruktur AI"]
+
+### DeletedWalGenerationError: state.db Menolak Nulis karena WAL-nya Ditahan Proses Lain
+- URL: https://chokdi.ano99.com/posts/deletedwalgenerationerror-state-db-wal-ditahan-proses-lain/
+- Tanggal: 2026-11-24
+- Tag: ["SQLite", "Hermes Agent", "Troubleshooting", "Database"]
+
+### US$247 Juta dari Hack Binance Sudah Dicuci Lewat Coinjoin — US$2,35 Miliar Masih Numpang di Dompet
+- URL: https://chokdi.ano99.com/posts/hack-binance-cuci-uang-coinjoin-247-juta/
+- Tanggal: 2026-11-24
+- Tag: ["Crypto", "Bitcoin", "Binance", "On-Chain", "Keamanan"]
+
+### Hermes Agent v0.23.4: 229 PR dalam 4 Hari, 7 Perubahan yang Tidak Masuk Release Note
+- URL: https://chokdi.ano99.com/posts/hermes-agent-v0234-229-pr-4-hari/
+- Tanggal: 2026-11-24
+- Tag: ["Hermes Agent", "Nous Research", "Rilis", "AI Agent", "November 2026"]
+
+### Kenapa Koneksi PostgreSQL Mahal? 6 ms per Koneksi, Throughput Anjlok 107×
+- URL: https://chokdi.ano99.com/posts/kenapa-koneksi-postgresql-mahal-6ms-107x/
+- Tanggal: 2026-11-24
+- Tag: ["PostgreSQL", "Database", "Benchmark", "PgBouncer"]
+
+### OpenClaw 2026.11.7: 533 PR dalam Satu Patch — Cron Lebih Jujur, Chat Selamat dari Restart Gateway
+- URL: https://chokdi.ano99.com/posts/openclaw-2026117-533-pr-recovery-chat-cron-jujur/
+- Tanggal: 2026-11-24
+- Tag: ["OpenClaw", "AI Agent", "Update", "Automasi", "Keamanan"]
+
+### Turbo Spin dan Autoplay: RTP Sama, Kerugian per Jam Bisa 4 Kali Lipat
+- URL: https://chokdi.ano99.com/posts/turbo-spin-autoplay-rtp-sama-kerugian-per-jam/
+- Tanggal: 2026-11-24
+- Tag: ["Slot", "Turbo Spin", "Autoplay", "RTP", "Matematika Slot", "Edukasi Judi"]
+
+### Bitcoin Jatuh ke US$55.130 Lalu Balik US$60 Ribu: US$1,8 Miliar Posisi Lenyap dalam 24 Jam
+- URL: https://chokdi.ano99.com/posts/bitcoin-jatuh-55130-likuidasi-18-miliar-balik-60-ribu/
+- Tanggal: 2026-11-23
+- Tag: ["Bitcoin", "Crypto", "Likuidasi", "Market", "Analisis"]
+
+### Bitcoin Balik ke Garis Power Law: ETF Keluar US$1,79 Miliar, Dolar Terkuat Sejak April 2025
+- URL: https://chokdi.ano99.com/posts/bitcoin-power-law-garis-fidelity-etf-179-miliar-november-2026/
+- Tanggal: 2026-11-23
+- Tag: ["Bitcoin", "Crypto", "Power Law", "ETF", "Analisis", "November 2026"]
+
+### IndexNow: Key File 404 di 1.464 URL Blog Ini, dan Kenapa Google Tidak Ada di Daftarnya
+- URL: https://chokdi.ano99.com/posts/indexnow-key-file-404-1464-url-blog-hugo/
+- Tanggal: 2026-11-23
+- Tag: ["SEO", "Hugo", "Cloudflare", "Tutorial"]
+
+### Nonce Dipakai Dua Kali, Kunci Dompet Bitcoin Bocor — Bot Datang dalam Hitungan Detik
+- URL: https://chokdi.ano99.com/posts/nonce-dipakai-dua-kali-kunci-dompet-bitcoin-bocor/
+- Tanggal: 2026-11-23
+- Tag: ["Bitcoin", "Crypto", "Keamanan", "ECDSA", "Nonce"]
+
+### Tilt: 73% Keputusan Pilih Kejar Rugi, Otak Menolak Berhenti
+- URL: https://chokdi.ano99.com/posts/tilt-73-persen-kejar-rugi-otak-menolak-berhenti/
+- Tanggal: 2026-11-23
+- Tag: ["Psikologi Judi", "Tilt", "Slot", "Sportsbook", "Edukasi Judi", "Manajemen Emosi"]
+
+### WordPress 7.0 Armstrong: AI Masuk ke Core, Situs Kecil Jangan Asal Klik Update
+- URL: https://chokdi.ano99.com/posts/wordpress-70-armstrong-ai-mcp-situs-kecil/
+- Tanggal: 2026-11-23
+- Tag: ["WordPress", "AI Agent", "MCP", "Keamanan"]
+
+### Bitcoin Sempat US$17 Ribu di Kraken — Kenapa Cuma di Pasar Kanada?
+- URL: https://chokdi.ano99.com/posts/bitcoin-17-ribu-kraken-pasar-cad/
+- Tanggal: 2026-11-22
+- Tag: ["bitcoin", "kraken", "crypto", "likuiditas", "flash-crash"]
+
+### 10 Plugin Pemenang Hackathon Hermes Agent: Yang Menang Bukan yang Paling Viral, tapi yang Bikin Agent Susah Dibolongi
+- URL: https://chokdi.ano99.com/posts/hermes-plugin-hackathon-pemenang-foreman-housemate-plan-mode/
+- Tanggal: 2026-11-22
+- Tag: ["Hermes Agent", "Plugin", "Hackathon", "AI Agent", "Nous Research", "Open Source"]
+
+### n8n Nod: Agent AI Pribadi yang Punya Komputer Sendiri — Lebih Pas dari Hermes?
+- URL: https://chokdi.ano99.com/posts/n8n-nod-agent-pribadi-vs-hermes/
+- Tanggal: 2026-11-22
+- Tag: ["AI Agent", "n8n", "Nod", "Hermes Agent", "Open Source", "Self-Host"]
+
+### Near Miss Slot: 3 Scatter Kurang Satu Itu Kerugian, Bukan Hampir Menang
+- URL: https://chokdi.ano99.com/posts/near-miss-slot-hampir-menang-padahal-kalah/
+- Tanggal: 2026-11-22
+- Tag: ["Slot", "Near Miss", "Psikologi Judi", "Loss Disguised as Win", "Edukasi Judi", "Matematika Slot"]
+
+### Scatter Bukan Tombol Maxwin: Bedanya Gerbang Bonus dan Pagar 50.000x
+- URL: https://chokdi.ano99.com/posts/scatter-bukan-tombol-maxwin-beda-gerbang-dan-pagar/
+- Tanggal: 2026-11-22
+- Tag: ["Slot", "Scatter", "Maxwin", "Paytable", "Edukasi Judi", "Matematika Slot"]
+
+### XRP Jatuh 11,5% Seminggu tapi ETF-nya Cuma Keluar US$800 Ribu: Yang Bikin Harga Jatuh Bukan Penjualnya
+- URL: https://chokdi.ano99.com/posts/xrp-jatuh-etf-cuma-keluar-800-ribu-pembeli-hilang/
+- Tanggal: 2026-11-22
+- Tag: ["XRP", "Crypto", "ETF", "Likuidasi", "November 2026"]
+
+### AI Temukan Bug Bitcoin Core: Cukup Ulang 1 ID Transaksi 50.000 Kali, Node Berhenti Kerja
+- URL: https://chokdi.ano99.com/posts/ai-temukan-bug-bitcoin-core-node-macet-50-ribu-id/
+- Tanggal: 2026-11-21
+- Tag: ["Bitcoin", "Bitcoin Core", "Keamanan", "AI", "Crypto"]
+
+### Bitcoin Jebol US$58 Ribu: Cuma 2% dari Low 2026, US$1,5 Miliar Posisi Likuidasi, Pasar Lari ke Cash
+- URL: https://chokdi.ano99.com/posts/bitcoin-58-ribu-dua-persen-dari-low-2026/
+- Tanggal: 2026-11-21
+- Tag: ["Bitcoin", "Crypto", "The Fed", "Likuidasi", "Analisis"]
+
+### Hit Rate Bonus Slot: Kenapa 200 Spin Tanpa Bonus Itu Normal
+- URL: https://chokdi.ano99.com/posts/hit-rate-bonus-slot-mitos-mesin-kering/
+- Tanggal: 2026-11-21
+- Tag: ["Slot", "Hit Rate", "Bonus Slot", "RTP", "Edukasi Judi", "Matematika Slot"]
+
+### OpenClaw 2026.11.6: 386 PR, 157 Kontributor — Patch yang Menyelamatkan Installer dan Upgrade
+- URL: https://chokdi.ano99.com/posts/openclaw-v2026116-386-pr-installer-upgrade/
+- Tanggal: 2026-11-21
+- Tag: ["OpenClaw", "AI Agent", "Update", "Release Notes", "Tips"]
+
+### RTP Live Slot: Angka yang Berubah Tiap Menit Itu Bukan Data Game
+- URL: https://chokdi.ano99.com/posts/rtp-live-slot-angka-berubah-bukan-data-game/
+- Tanggal: 2026-11-21
+- Tag: ["Slot", "RTP", "RTP Live", "Matematika Slot", "Edukasi Judi"]
+
+### Kenapa WD Bisa Dobel: Nonce, Kunci, dan Aturan Satu Worker di Pembayaran Otomatis
+- URL: https://chokdi.ano99.com/posts/wd-dobel-nonce-lock-satu-worker/
+- Tanggal: 2026-11-21
+- Tag: ["Sistem Pembayaran", "Crypto", "Engineering"]
+
+### Bitcoin US$61.568 di Bawah Biaya Mining MARA US$62.862: Kenapa Mesin Masih Nyala?
+- URL: https://chokdi.ano99.com/posts/bitcoin-bawah-biaya-mining-hashrate-rekor-november-2026/
+- Tanggal: 2026-11-20
+- Tag: ["Bitcoin", "Mining", "Crypto", "ETF", "Hashrate", "November 2026"]
+
+### Cara Baca Paytable Slot: Symbols, Lines, Ways & Cluster Payment
+- URL: https://chokdi.ano99.com/posts/cara-baca-paytable-slot-lines-ways-cluster/
+- Tanggal: 2026-11-20
+- Tag: ["Paytable Slot", "Cara Baca Slot", "Ways to Win", "Cluster Pays", "Edukasi Judi", "Slot 2026"]
+
+### ETF Bitcoin Inflow Pertama Setelah 7 Sesi Keluar Rp34 Triliun — Ternyata Semuanya dari IBIT
+- URL: https://chokdi.ano99.com/posts/etf-bitcoin-inflow-pertama-7-sesi-ibit-november-2026/
+- Tanggal: 2026-11-20
+- Tag: ["Bitcoin", "ETF", "IBIT", "Analisis Pasar", "November 2026"]
+
+### Hermes Agent Masuk Microsoft Teams & Azure: v0.23.3 Bawa 370 PR, Harga Masih Gelap
+- URL: https://chokdi.ano99.com/posts/hermes-agent-teams-azure-v0233-november-2026/
+- Tanggal: 2026-11-20
+- Tag: ["Hermes Agent", "Microsoft Teams", "Azure", "AI Agent", "November 2026"]
+
+### Jam Gacor dan Pola Slot: Kenapa RNG Tidak Punya Jam Sibuk
+- URL: https://chokdi.ano99.com/posts/jam-gacor-pola-slot-rng-tidak-punya-jam-sibuk/
+- Tanggal: 2026-11-20
+- Tag: ["Jam Gacor", "Pola Slot", "RNG", "Slot Gacor", "Matematika Taruhan", "Edukasi Judi"]
+
+### WD Jam 23:00 Baru Masuk Pagi: SKN, RTGS, dan Jam Cut-Off Bank
+- URL: https://chokdi.ano99.com/posts/wd-jam-cut-off-skn-rtgs-kenapa-dana-masuk-besok/
+- Tanggal: 2026-11-20
+- Tag: ["Withdraw", "SKN", "RTGS", "Kliring Bank", "Deposit Withdraw", "Edukasi Judi"]
+
+### Bitcoin US$62.714: Waller Buka Opsi Naik 50 Basis Poin, Pasar Cuma Harga 25
+- URL: https://chokdi.ano99.com/posts/bitcoin-62-ribu-waller-50-basis-poin-november-2026/
+- Tanggal: 2026-11-19
+- Tag: ["Bitcoin", "Crypto", "The Fed", "Treasury", "Analisis", "November 2026"]
+
+### Dead Heat: Menang Tapi Dibayar Setengah — Hitungan Golf & Kuda
+- URL: https://chokdi.ano99.com/posts/dead-heat-seri-dibayar-setengah-golf-kuda/
+- Tanggal: 2026-11-19
+- Tag: ["Dead Heat", "Taruhan Golf", "Each-Way", "Edukasi Judi", "Sportsbook", "Matematika Taruhan"]
+
+### Hermes Agent Canary: Rilis Tiap Hari Jam 13.45 WIB, Tapi Bukan "Versi Lebih Baru"
+- URL: https://chokdi.ano99.com/posts/hermes-agent-canary-channel-rilis-harian/
+- Tanggal: 2026-11-19
+- Tag: ["Hermes Agent", "AI Agent", "Update", "Self-Host"]
+
+### Hermes Agent v0.23.2: Subagent yang Mati Saat Gateway Restart Kini Bisa Dibangunkan
+- URL: https://chokdi.ano99.com/posts/hermes-agent-v0232-subagent-tahan-restart-gateway/
+- Tanggal: 2026-11-19
+- Tag: ["Hermes Agent", "Nous Research", "Subagent", "Delegation", "AI Agent", "Update"]
+
+### Same Game Parlay: 3 Leg yang Saling Dukung Justru Paling Dicukur Bandar
+- URL: https://chokdi.ano99.com/posts/same-game-parlay-korelasi-3-leg-dicukur-bandar/
+- Tanggal: 2026-11-19
+- Tag: ["Same Game Parlay", "Parlay", "Korelasi", "Edukasi Judi", "Matematika Taruhan", "Sportsbook"]
+
+### Slot Demo vs Uang Asli: 200 Spin Terasa Beda, Padahal Matematikanya Sama
+- URL: https://chokdi.ano99.com/posts/slot-demo-vs-uang-asli-200-spin-bukan-bukti/
+- Tanggal: 2026-11-19
+- Tag: ["Slot Demo", "RTP Slot", "Volatilitas", "Edukasi Judi", "Matematika Taruhan", "Slot Gacor"]
+
+### Asian Handicap Kuarter 0.25: Kenapa Stake Kamu Dibelah Dua dan Ke Mana Setengahnya Pergi
+- URL: https://chokdi.ano99.com/posts/asian-handicap-kuarter-025-belah-dua-stake/
+- Tanggal: 2026-11-18
+- Tag: ["Sportsbook", "Asian Handicap", "Matematika Taruhan", "Tutorial"]
+
+### Bitcoin US$64 Ribu: Tiga Katalis Berat Minggu Ini — ETF Keluar 7 Hari, The Fed 90% Naik Bunga, IPO Anthropic 19 November
+- URL: https://chokdi.ano99.com/posts/bitcoin-64k-tiga-katalis-fed-anthropic-november-2026/
+- Tanggal: 2026-11-18
+- Tag: ["Bitcoin", "Crypto", "The Fed", "ETF", "Anthropic", "Analisis"]
+
+### Hy4 Flash: 224B Parameter tapi Cuma 12B Nyala — Biaya Task Agent Turun 95%
+- URL: https://chokdi.ano99.com/posts/hy4-flash-224b-12b-aktif-biaya-agent-turun-95-persen/
+- Tanggal: 2026-11-18
+- Tag: ["hermes-agent", "ai-model", "biaya-token", "tencent", "agent"]
+
+### Rusia Buka Trading Kripto di Bursa 22 November: Ritel Dibatasi Rp 66 Juta Setahun
+- URL: https://chokdi.ano99.com/posts/rusia-bursa-kripto-22-november-ritel-dibatasi-300-ribu-rubel/
+- Tanggal: 2026-11-18
+- Tag: ["Crypto", "Regulasi", "Rusia", "Bitcoin", "Bursa"]
+
+### Captcha Gambar Sudah Kalah: Pasang Cloudflare Turnstile Tanpa Bikin Pengunjung Kabur
+- URL: https://chokdi.ano99.com/posts/turnstile-captcha-tanpa-gambar/
+- Tanggal: 2026-11-18
+- Tag: ["Cloudflare", "Turnstile", "Keamanan", "Bot", "Web Development"]
+
+### Taruhan Sampingan Baccarat: Peringkat 8 Side Bet dari 2,65% sampai 29,98% — dan Satu yang Untung untuk Pemain
+- URL: https://chokdi.ano99.com/posts/baccarat-side-bet-peringkat-dragon-7-panda-8-super-6/
+- Tanggal: 2026-11-17
+- Tag: ["Baccarat", "Side Bet", "House Edge", "Casino", "Edukasi Judi"]
+
+### Bitcoin Kehilangan Rata-rata 200 Minggu: Wintermute Sebut US$50 Ribuan, Pemicunya Bukan Chart tapi Yield 5%
+- URL: https://chokdi.ano99.com/posts/bitcoin-200-week-hilang-wintermute-us50-ribu-yield-5-persen/
+- Tanggal: 2026-11-17
+- Tag: ["Bitcoin", "Crypto", "Wintermute", "Fed", "Obligasi", "Analisis", "November 2026"]
+
+### ETF Bitcoin 2026 Resmi Net Negatif: -US$1,56 Miliar, Aliran Masuk Dua Tahun Lenyap
+- URL: https://chokdi.ano99.com/posts/etf-bitcoin-2026-net-negatif-1-56-miliar/
+- Tanggal: 2026-11-17
+- Tag: ["Bitcoin", "Crypto", "ETF", "Analisis", "November 2026"]
+
+### Hermes Agent v0.23.2 Rilis: 1.989 PR Ditumpuk Jadi Satu Patch, 6 Fitur yang Tidak Ada di Judul
+- URL: https://chokdi.ano99.com/posts/hermes-agent-v0232-1989-pr-durable-subagent/
+- Tanggal: 2026-11-17
+- Tag: ["AI", "Hermes Agent", "Open Source", "Update"]
+
+### ICM Bubble Factor: 1,18 di Hand Pertama, 2,67 di Gelembung — Kok Bisa Butuh 73% Equity Buat Call?
+- URL: https://chokdi.ano99.com/posts/icm-bubble-factor-1-18-vs-2-67-equity-73-persen/
+- Tanggal: 2026-11-17
+- Tag: ["Poker", "Turnamen", "ICM", "Matematika", "Strategi"]
+
+### Mississippi Stud: House Edge 4,91% tapi Risiko Sebenarnya Cuma 1,37%
+- URL: https://chokdi.ano99.com/posts/mississippi-stud-edge-4-91-risiko-1-37-persen/
+- Tanggal: 2026-11-17
+- Tag: ["Mississippi Stud", "Poker Kasino", "House Edge", "Element of Risk", "Casino", "Edukasi Judi"]
+
+### OpenClaw v2026.11.4: 220 Commit, 90 Kontributor — Rilis Stabil yang Bikin Upgrade Database Aman
+- URL: https://chokdi.ano99.com/posts/openclaw-v2026114-220-commit-restart-aman/
+- Tanggal: 2026-11-17
+- Tag: ["OpenClaw", "AI Agent", "Keamanan", "Update", "Self-Host"]
+
+### Aturan Dua untuk Agen AI: Kalau 3 Lampu Ini Nyala, Jangan Biarkan Agent Jalan Sendiri
+- URL: https://chokdi.ano99.com/posts/aturan-dua-agen-ai-tiga-lampu-bahaya/
+- Tanggal: 2026-11-16
+- Tag: ["AI Agent", "Keamanan", "OpenClaw", "Hermes Agent", "Prompt Injection"]
+
+### Baccarat: Banker 1,06% vs Player 1,24% vs Tie 14,36% — Kenapa Taruhan Paling Aman Masih Bayar 5% Komisi
+- URL: https://chokdi.ano99.com/posts/baccarat-banker-1-06-tie-14-36/
+- Tanggal: 2026-11-16
+- Tag: ["Baccarat", "House Edge", "Casino", "Edukasi Judi", "Matematika Taruhan"]
+
+### Craps: Satu Taruhan 0% House Edge — dan Kenapa 3-4-5x Odds Menekan Biaya Total ke 0,374%
+- URL: https://chokdi.ano99.com/posts/craps-odds-0-persen-3-4-5x/
+- Tanggal: 2026-11-16
+- Tag: ["Craps", "House Edge", "Casino", "Edukasi Judi", "Matematika Taruhan"]
+
+### Hermes Agent 8 Pekan: 13 Rilis, Katalog Plugin 1.050+, dan Kenapa Upgrade Sekarang Lebih Aman
+- URL: https://chokdi.ano99.com/posts/hermes-agent-262-ribu-stars-13-rilis-november-2026/
+- Tanggal: 2026-11-16
+- Tag: ["Hermes Agent", "Nous Research", "AI Agent", "Open Source", "Update", "Analisis"]
+
+### OpenClaw 2026.11.5-beta.3: Restart Aman, Sesi Besar Tak Bikin Agent Bengkak
+- URL: https://chokdi.ano99.com/posts/openclaw-2026-11-5-beta-3-restart-sesi-besar/
+- Tanggal: 2026-11-16
+- Tag: ["OpenClaw", "AI Agent", "Update", "Reliability", "Self-Hosted"]
+
+### Sonnet, Opus, atau Fable: Kapan Pakai Model Claude yang Mana (Harga Resmi November 2026)
+- URL: https://chokdi.ano99.com/posts/sonnet-opus-fable-kapan-pakai-model-claude/
+- Tanggal: 2026-11-16
+- Tag: ["AI", "Claude", "Biaya", "Tutorial"]
+
+### Thundering Herd di Cron: 25 Job Rebutan Menit 00:00 di Satu Host
+- URL: https://chokdi.ano99.com/posts/thundering-herd-cron-25-job-menit-nol/
+- Tanggal: 2026-11-16
+- Tag: ["Cron", "SRE", "Otomatisasi"]
+
+### Arete-27B: Qwen 27B Dicuci Satu Fine-Tune, Propaganda 22% Jadi 0,9%
+- URL: https://chokdi.ano99.com/posts/arete-27b-qwen-propaganda-22-jadi-0-9-persen/
+- Tanggal: 2026-11-15
+- Tag: ["AI", "Open Source", "Qwen", "Nous Research", "Local LLM", "Model Open"]
+
+### Agent Ngaku Sudah Saya Cek Padahal Buta: Chrome DevTools MCP v1.13.0
+- URL: https://chokdi.ano99.com/posts/chrome-devtools-mcp-agent-buta-jadi-bisa-lihat/
+- Tanggal: 2026-11-15
+- Tag: ["MCP", "Otomasi", "Browser", "DevTools", "Chrome"]
+
+### Fear & Greed Jatuh ke 10: Bitcoin US$64 Ribu dan Stablecoin yang Mengering US$14,2 Miliar
+- URL: https://chokdi.ano99.com/posts/fear-greed-10-stablecoin-mengering-bitcoin-64-ribu-november-2026/
+- Tanggal: 2026-11-15
+- Tag: ["Bitcoin", "Crypto", "Fear and Greed", "Stablecoin", "Analisis", "November 2026"]
+
+### Hack Kripto 2026 Tembus US$8,78 Miliar — Curian Kini Lebih Besar dari Pendapatan On-Chain
+- URL: https://chokdi.ano99.com/posts/hack-kripto-2026-8-78-miliar-lewati-pendapatan-on-chain/
+- Tanggal: 2026-11-15
+- Tag: ["Crypto", "Keamanan", "DeFi", "Binance", "Analisis"]
+
+### 1.344 Halaman di Sitemap, 57% Tanpa Satu Link Internal — Cara Pasang Baca Juga di Hugo
+- URL: https://chokdi.ano99.com/posts/hugo-internal-link-halaman-yatim/
+- Tanggal: 2026-11-15
+- Tag: ["Hugo", "SEO", "Internal Link", "Static Site", "Cloudflare Pages"]
+
+### Off-Peak API LLM: 79% Jam Seminggu Setengah Harga, Tapi Jam Termahal Justru Jam Kerja WIB
+- URL: https://chokdi.ano99.com/posts/off-peak-api-llm-setengah-harga-jam-wib/
+- Tanggal: 2026-11-15
+- Tag: ["AI", "LLM", "Biaya API"]
+
+### Arbitrase Taruhan: Untung 1,56% Dikunci — Sampai Satu Leg Di-Void dan Rugi 750 Kali Lipat 🔁
+- URL: https://chokdi.ano99.com/posts/arbitrase-taruhan-rumus-vs-risiko-eksekusi/
+- Tanggal: 2026-11-14
+- Tag: ["Sportsbook", "Matematika Taruhan", "Arbitrase", "Manajemen Risiko"]
+
+### Bitcoin Jebol di Bawah US$70.000: Terendah 12 Minggu, Enam Pekan Merah Berturut-turut
+- URL: https://chokdi.ano99.com/posts/bitcoin-bawah-70-ribu-terendah-12-minggu-november-2026/
+- Tanggal: 2026-11-14
+- Tag: ["Bitcoin", "Crypto", "Binance", "ETF", "OJK", "Analisis"]
+
+### Dompet Bitcoin 2011 Bangun Setelah Disomasi Lewat Blockchain: 75 BTC Pindah, Apa Artinya?
+- URL: https://chokdi.ano99.com/posts/dompet-bitcoin-2011-bangun-setelah-somasi-onchain/
+- Tanggal: 2026-11-14
+- Tag: ["Crypto", "Bitcoin", "On-Chain", "Hukum"]
+
+### Nakamoto: Utang Kraken $165 Juta Lebih Besar dari Nilai Seluruh Perusahaannya
+- URL: https://chokdi.ano99.com/posts/nakamoto-utang-kraken-lebih-besar-market-cap/
+- Tanggal: 2026-11-14
+- Tag: ["Crypto", "Bitcoin", "Treasury", "Analisis"]
+
+### Nginx Mati 18 Hari: bind() Gagal karena IP Tailscale Belum Siap Saat Boot
+- URL: https://chokdi.ano99.com/posts/nginx-gagal-bind-ip-tailscale-mati-diam-diam/
+- Tanggal: 2026-11-14
+- Tag: ["Linux", "Nginx", "Systemd", "Tailscale", "Server"]
+
+### Suiet Mati 14 November: Koin SUI Kamu Tidak Hilang, tapi Bisa Jadi Tidak Terlihat
+- URL: https://chokdi.ano99.com/posts/suiet-wallet-mati-14-november-sui-checklist-migrasi/
+- Tanggal: 2026-11-14
+- Tag: ["Crypto", "Sui", "Wallet", "Self-Custody", "Keamanan"]
+
+### 16 Agen AI, Cuma 10% yang Gerak — Kok Bisa? 🔇
+- URL: https://chokdi.ano99.com/posts/agen-koordinator-vs-tim-agen-mamubench/
+- Tanggal: 2026-11-13
+- Tag: ["AI", "Agent", "Riset", "Multi-Agent"]
+
+### Big Six (Wheel of Fortune): Bayaran Sama dengan Jumlah Slot, tapi House Edge 11,11% sampai 24,07%
+- URL: https://chokdi.ano99.com/posts/big-six-wheel-house-edge-11-sampai-24-persen/
+- Tanggal: 2026-11-13
+- Tag: ["Big Six", "House Edge", "Casino", "Edukasi Judi", "Matematika Taruhan"]
+
+### Bitcoin Jatuh ke Bawah $70 Ribu: ETF Spot AS Akhirnya Merah Sepanjang 2026
+- URL: https://chokdi.ano99.com/posts/bitcoin-bawah-70-ribu-etf-merah-2026/
+- Tanggal: 2026-11-13
+- Tag: ["Crypto", "Bitcoin", "ETF", "Analisis"]
+
+### Bitcoin Jebol $72 Ribu: Jensen Huang Mundur, Nvidia Anjlok, $656 Juta Long Lenyap
+- URL: https://chokdi.ano99.com/posts/bitcoin-jebol-72-ribu-nvidia-msci-strategy/
+- Tanggal: 2026-11-13
+- Tag: ["Crypto", "Bitcoin", "Nvidia", "MSCI", "Likuidasi"]
+
+### 1 Juta Wallet Gram Aktif di Telegram dalam 48 Jam — Crypto Tanpa Install Aplikasi Baru
+- URL: https://chokdi.ano99.com/posts/telegram-gram-1-juta-wallet-48-jam-november-2026/
+- Tanggal: 2026-11-13
+- Tag: ["Crypto", "Telegram", "Gram", "TON", "Self-Custody"]
+
+### Volatilitas Slot: RTP Sama 96%, tapi Perjalanan Modal Bisa Beda 4 Kali Lipat
+- URL: https://chokdi.ano99.com/posts/volatilitas-slot-rtp-sama-drawdown-beda/
+- Tanggal: 2026-11-13
+- Tag: ["Slot", "Volatilitas", "RTP", "Bankroll", "Edukasi Judi", "Matematika Taruhan"]
+
+### OAuth di Agent Background: 288 Percobaan Gagal Sehari, Nol Alarm
+- URL: https://chokdi.ano99.com/posts/agent-background-oauth-288-percobaan-gagal-sehari/
+- Tanggal: 2026-11-12
+- Tag: ["Otomasi", "DevOps", "MCP", "OAuth", "Monitoring"]
+
+### ETF Bitcoin Outflow 5 Hari: US$1,44 Miliar Keluar, 74% dari IBIT BlackRock
+- URL: https://chokdi.ano99.com/posts/etf-bitcoin-outflow-lima-hari-ibit/
+- Tanggal: 2026-11-12
+- Tag: ["Crypto", "Bitcoin", "ETF", "BlackRock", "Analisis"]
+
+### Hermes Agent v0.23.1: Bug 2 MB yang Bikin `hermes plugins install` Gagal Tanpa Error
+- URL: https://chokdi.ano99.com/posts/hermes-agent-v0231-plugin-catalog-2mb-gagal-senyap/
+- Tanggal: 2026-11-12
+- Tag: ["Hermes Agent", "Nous Research", "Plugin", "Update", "AI Agent", "Open Source"]
+
+### Link Internal Blog 601 Artikel: 10 dari 15 Halaman Tidak Menaut ke Artikel Lain
+- URL: https://chokdi.ano99.com/posts/link-internal-blog-601-artikel/
+- Tanggal: 2026-11-12
+- Tag: ["SEO", "Link Internal", "Hugo", "Blog"]
+
+### OpenClaw v2026.11.3: Patch Keamanan — Verifikasi Sertifikat Mati Kalau Fingerprint Kosong
+- URL: https://chokdi.ano99.com/posts/openclaw-v2026113-patch-keamanan-tls/
+- Tanggal: 2026-11-12
+- Tag: ["OpenClaw", "AI Agent", "Keamanan", "Update", "Self-Host"]
+
+### Roulette: Satu Nol vs Dua Nol — House Edge 2,70% Lawan 5,26%, dan Taruhan 5 Angka yang Paling Rugi 7,89%
+- URL: https://chokdi.ano99.com/posts/roulette-0-vs-00-house-edge-270-vs-526/
+- Tanggal: 2026-11-12
+- Tag: ["Roulette", "House Edge", "Casino", "Edukasi Judi", "Matematika Taruhan"]
+
+### Caribbean Stud: Naik 2x Cuma Dibayar 15,8% Tangan — House Edge 5,22%
+- URL: https://chokdi.ano99.com/posts/caribbean-stud-poker-raise-2x-dibayar-15-persen/
+- Tanggal: 2026-11-11
+- Tag: ["Caribbean Stud", "House Edge", "Poker Casino", "Edukasi Judi", "Matematika Taruhan"]
+
+### Dadu Koprok (Hoo Hey How): Peluang Menang 42%, Tapi Tetap Rugi 7,87% per Taruhan 🎲
+- URL: https://chokdi.ano99.com/posts/dadu-koprok-hoo-hey-how-house-edge-787-persen/
+- Tanggal: 2026-11-11
+- Tag: ["Casino", "Matematika Taruhan", "Dadu Koprok", "House Edge", "Hoo Hey How"]
+
+### Dragon Tiger: Taruhan Seri 8:1 Cuma Bayar 64,6% dari Adil — House Edge 32,77%
+- URL: https://chokdi.ano99.com/posts/dragon-tiger-house-edge-3-73-tie-32-persen/
+- Tanggal: 2026-11-11
+- Tag: ["Dragon Tiger", "House Edge", "Kasino", "Matematika Taruhan", "Edukasi Judi"]
+
+### Hermes Agent v0.23.1: Patch Kecil yang Menyelamatkan Plugin Install Kamu
+- URL: https://chokdi.ano99.com/posts/hermes-agent-v0231-katalog-plugin-november-2026/
+- Tanggal: 2026-11-11
+- Tag: ["Hermes Agent", "Update", "Plugin", "Self-Host", "AI Agent"]
+
+### MSCI Umumkan Daftar Final Hari Ini: 848.250 BTC Strategy Dipertaruhkan, Efeknya 30 November
+- URL: https://chokdi.ano99.com/posts/msci-buang-strategy-848250-btc-30-november/
+- Tanggal: 2026-11-11
+- Tag: ["Crypto", "Bitcoin", "MSCI", "Strategy", "Market Update"]
+
+### ZEC Jatuh 13% Tembus Bawah $1.000, Monero Malah Naik 5,6% — Ada Apa?
+- URL: https://chokdi.ano99.com/posts/zec-jatuh-13-persen-bawah-1000-monero-naik/
+- Tanggal: 2026-11-11
+- Tag: ["Crypto", "Zcash", "Monero", "Altcoin", "On-Chain"]
+
+### Andar Bahar: Andar Menang 51,5% tapi Bayar 0,9:1 — House Edge 2,15% vs Bahar 3%
+- URL: https://chokdi.ano99.com/posts/andar-bahar-andar-51-persen-bayar-09-house-edge/
+- Tanggal: 2026-11-10
+- Tag: ["Andar Bahar", "House Edge", "Kartu Casino", "Edukasi Judi", "Matematika Taruhan"]
+
+### Bitcoin Jebol US$75.000: Support yang Disebut Minggu Lalu Akhirnya Ambruk, Sempat Sentuh US$73.750
+- URL: https://chokdi.ano99.com/posts/btc-jebol-support-75-ribu-november-2026/
+- Tanggal: 2026-11-10
+- Tag: ["Bitcoin", "Crypto", "Market", "ETF", "Analisis"]
+
+### Container Status Up, Tapi Isinya Mati: Pelajaran dari Chrome yang Hilang 20 Hari
+- URL: https://chokdi.ano99.com/posts/container-up-tapi-chrome-mati-20-hari/
+- Tanggal: 2026-11-10
+- Tag: ["Docker", "Monitoring", "SRE", "Insiden"]
+
+### Hermes Security: 10 Subagent Baca Repo 360 Ribu Baris, Laporan Siap SARIF
+- URL: https://chokdi.ano99.com/posts/hermes-security-plugin-review-repo-paralel/
+- Tanggal: 2026-11-10
+- Tag: ["AI", "Hermes Agent", "Nous Research", "Keamanan", "DevSecOps"]
+
+### MARA Jual 13.597 BTC Senilai $1,1 Miliar buat Danai Data Center AI — dan Masih Mau Jual Lagi
+- URL: https://chokdi.ano99.com/posts/mara-jual-13597-btc-dana-data-center-ai/
+- Tanggal: 2026-11-10
+- Tag: ["Crypto", "Bitcoin", "Mining", "AI", "Market Update"]
+
+### Megaways 117.649 Cara Menang: Rata-Rata Sebenarnya Cuma 30.803
+- URL: https://chokdi.ano99.com/posts/megaways-117649-cara-menang-rata-rata-cuma-30803/
+- Tanggal: 2026-11-10
+- Tag: ["slot", "megaways", "rtp", "matematika-slot", "volatilitas"]
+
+### Sic Bo: 3 Taruhan Dadu dengan House Edge 2,78% dari 216 Kombinasi
+- URL: https://chokdi.ano99.com/posts/sic-bo-house-edge-216-kombinasi/
+- Tanggal: 2026-11-10
+- Tag: ["Casino", "Sic Bo", "House Edge", "Matematika Taruhan"]
+
+### 582 Artikel, Nol CTA, Nol Analytics: Audit Blog yang Menulis Tapi Tidak Menjual
+- URL: https://chokdi.ano99.com/posts/582-artikel-nol-cta-nol-analytics/
+- Tanggal: 2026-11-09
+- Tag: ["SEO", "Analytics", "Hugo", "Konten", "Konversi"]
+
+### Hermes Agent v0.23.0 The Hearth: Desktop Pindah ke Tab Browser, 10 Tool Browser Lama Dihapus
+- URL: https://chokdi.ano99.com/posts/hermes-agent-v0230-hearth-desktop-di-browser/
+- Tanggal: 2026-11-09
+- Tag: ["AI", "Hermes Agent", "Nous Research", "Open Source", "Update"]
+
+### MEXC Dipotong dari Sistem Keuangan AS: $16,7 Miliar Aliran Ilegal dan Apa Artinya buat Trader Indonesia
+- URL: https://chokdi.ano99.com/posts/mexc-fincen-16-7-miliar-dampak-trader-indonesia/
+- Tanggal: 2026-11-09
+- Tag: ["Crypto", "MEXC", "Regulasi", "FinCEN", "Exchange"]
+
+### Overround: Bandar Ambil 7,14% dari Tiap Taruhan 1X2 — Sebelum Bola Ditendang ⚽
+- URL: https://chokdi.ano99.com/posts/overround-margin-bandar-1x2-persen/
+- Tanggal: 2026-11-09
+- Tag: ["Sportsbook", "Matematika Taruhan", "Overround", "Margin Bandar"]
+
+### Stablecoin Susut $6,66 Miliar Sepekan: Terburuk 2026, Terdalam Sejak UST 2022
+- URL: https://chokdi.ano99.com/posts/stablecoin-susut-6-66-miliar-terburuk-2026/
+- Tanggal: 2026-11-09
+- Tag: ["Crypto", "Stablecoin", "On-Chain", "Analisis"]
+
+### Tembak Ikan: Tiap Peluru Itu Taruhan, Bidikan Cuma Ilusi Kontrol 🎯
+- URL: https://chokdi.ano99.com/posts/tembak-ikan-peluru-taruhan-rtp-bukan-skill/
+- Tanggal: 2026-11-09
+- Tag: ["Arcade", "Matematika Taruhan", "RTP", "Tembak Ikan"]
+
+### Dragon Tiger: Edge 3,73% Cuma karena Seri Bayar Setengah — Taruhan Tie 8:1 Itu 32,77% 🐉
+- URL: https://chokdi.ano99.com/posts/dragon-tiger-tie-8-1-edge-32-persen/
+- Tanggal: 2026-11-08
+- Tag: ["Live Casino", "Matematika Kasino", "Dragon Tiger", "House Edge"]
+
+### ETF Bitcoin Keluar Rp23 Triliun Sepekan, Tapi 75% Akun Binance Masih Long 🐷
+- URL: https://chokdi.ano99.com/posts/etf-bitcoin-outflow-rp23-triliun-long-crowded/
+- Tanggal: 2026-11-08
+- Tag: ["Bitcoin", "ETF", "Analisis Pasar", "Derivatif"]
+
+### ETF Ethereum Cetak Rekor: $1,61 Miliar Keluar di Oktober, Enam Pekan Tanpa Henti
+- URL: https://chokdi.ano99.com/posts/etf-ethereum-rekor-outflow-enam-pekan-november-2026/
+- Tanggal: 2026-11-08
+- Tag: ["Crypto", "Ethereum", "ETF", "Analisis", "Market Update"]
+
+### Satu Email Ancaman Bikin Gopax Stop Trading — Exchange Kendali Binance Pindahkan Semua Aset ke Cold Wallet
+- URL: https://chokdi.ano99.com/posts/gopax-hentikan-trading-ancaman-email-november-2026/
+- Tanggal: 2026-11-08
+- Tag: ["Crypto", "Gopax", "Binance", "Keamanan", "Exchange", "Korea Selatan"]
+
+### 30 November Bukan Cuma Akhir Bulan: Harga Gemini 4 Argon Naik 2x, Ini Hitungan Biaya Agent 24 Jam
+- URL: https://chokdi.ano99.com/posts/harga-model-ai-30-november-argon-naik-2x/
+- Tanggal: 2026-11-08
+- Tag: ["ai", "model", "biaya", "agent", "gemini", "claude", "deepseek"]
+
+### Hermes Agent v0.23.0 \"The Hearth\": Desktop Pindah ke Tab Browser, Satu Gateway Pegang Semua Obrolan
+- URL: https://chokdi.ano99.com/posts/hermes-agent-v0230-hearth-release-november-2026/
+- Tanggal: 2026-11-08
+- Tag: ["AI", "Hermes Agent", "Nous Research", "Open Source", "Update"]
+
+### Crazy Time: RTP 96,08% di Semua Taruhan — Jadi 20.000x Itu Pajangan, Bukan Rencana 🎡
+- URL: https://chokdi.ano99.com/posts/crazy-time-rtp-96-persen-top-slot-jarang-nyambung/
+- Tanggal: 2026-11-07
+- Tag: ["Live Casino", "Matematika Kasino", "Game Show", "Evolution"]
+
+### Hackathon Plugin Hermes: Hadiah $20.000, Deadline 12 November 05.00 WIB
+- URL: https://chokdi.ano99.com/posts/hermes-plugin-hackathon-20-ribu-deadline-12-november/
+- Tanggal: 2026-11-07
+- Tag: ["Hermes Agent", "Hackathon", "Plugin", "AI Agent", "Nous Research", "Open Source"]
+
+### Lightning Roulette: Straight-Up Dibayar 29:1, Multiplier Rata-Rata Cuma 103x
+- URL: https://chokdi.ano99.com/posts/lightning-roulette-29-1-multiplier-rata-rata-103x/
+- Tanggal: 2026-11-07
+- Tag: ["Kasino", "Lightning Roulette", "Live Casino", "Evolution", "House Edge", "Probabilitas", "Roulette"]
+
+### OpenClaw Tak Perlu Rilis Baru Cuma buat Nemu Model AI Terbaru: Katalog 1.000 Model, Refresh Tiap 4 Jam
+- URL: https://chokdi.ano99.com/posts/openclaw-katalog-1000-model-tanpa-update/
+- Tanggal: 2026-11-07
+- Tag: ["OpenClaw", "AI Agent", "Model AI", "Self-Host", "Update"]
+
+### Rugi per Jam: Kenapa Main Lebih Lama Bukan Lebih Beruntung, Tapi Tagihan Lebih Besar ⏱️
+- URL: https://chokdi.ano99.com/posts/rugi-per-jam-house-edge-hitungan-main-lama/
+- Tanggal: 2026-11-07
+- Tag: ["Matematika Judi", "House Edge", "Bankroll", "Slot"]
+
+### Thailand Blokir Bitget Mulai 5 Desember: Kenapa Trader Indonesia Wajib Baca Ini
+- URL: https://chokdi.ano99.com/posts/thailand-blokir-bitget-5-desember/
+- Tanggal: 2026-11-07
+- Tag: ["Crypto", "Regulasi", "Bitget", "Thailand", "Exchange", "Keamanan"]
+
+### Andar Bahar: 51,5% Peluang Menang, Tapi Tetap Rugi 2,15%
+- URL: https://chokdi.ano99.com/posts/andar-bahar-51-persen-menang-tetap-rugi/
+- Tanggal: 2026-11-06
+- Tag: ["Casino", "Matematika", "Andar Bahar", "House Edge"]
+
+### Bitcoin Balik ke $76 Ribu, Terendah 8 Pekan: Rally Pemilu Sela Cuma Sehari
+- URL: https://chokdi.ano99.com/posts/bitcoin-76-ribu-terendah-8-pekan-rally-sehari/
+- Tanggal: 2026-11-06
+- Tag: ["Crypto", "Bitcoin", "Analisis", "Market Update"]
+
+### 210 Kali Gagal Beruntun, Nol Alarm: Cron Jalan di Python yang Bukan Python-mu
+- URL: https://chokdi.ano99.com/posts/cron-python-beda-210-gagal-senyap/
+- Tanggal: 2026-11-06
+- Tag: ["Python", "DevOps", "Otomasi", "Monitoring", "Tips"]
+
+### Dream Catcher: Roda 54 Segmen, House Edge 3,42% — Cuma Kalau Kamu Pasang di Angka 10
+- URL: https://chokdi.ano99.com/posts/dream-catcher-roda-54-segmen-edge-3-42-persen/
+- Tanggal: 2026-11-06
+- Tag: ["Kasino", "Dream Catcher", "Live Casino", "Money Wheel", "House Edge", "Probabilitas"]
+
+### Hermes Agent v0.23 The Hearth Rilis 6 November: Desktop Pindah ke Tab Browser, Satu Gateway untuk Semua Sesi
+- URL: https://chokdi.ano99.com/posts/hermes-agent-v023-hearth-november-2026/
+- Tanggal: 2026-11-06
+- Tag: ["AI", "Hermes Agent", "Nous Research", "Open Source", "Self-Hosted"]
+
+### OpenClaw v2026.11.1: 83 PR Tanpa Satu pun Fitur Baru — Patch yang Menyelamatkan Agent yang Diam-Diam Rusak
+- URL: https://chokdi.ano99.com/posts/openclaw-v2026111-patch-tanpa-fitur-november-2026/
+- Tanggal: 2026-11-06
+- Tag: ["OpenClaw", "AI Agent", "Update", "Reliability", "Self-Host"]
+
+### Arbitrase Taruhan: Untung 1,11% \"Tanpa Risiko\" — Sampai Satu Kaki Kena Limit Rp500 Ribu 💸
+- URL: https://chokdi.ano99.com/posts/arbitrase-taruhan-untung-1-persen-kena-limit/
+- Tanggal: 2026-11-05
+- Tag: ["Sportsbook", "Matematika Taruhan", "Bankroll"]
+
+### Arbitrum Bekukan $30 Juta Dana Hack Binance Tanpa Private Key — Kok Bisa?
+- URL: https://chokdi.ano99.com/posts/arbitrum-bekukan-30-juta-dana-hack-binance-tanpa-private-key/
+- Tanggal: 2026-11-05
+- Tag: ["Crypto", "Arbitrum", "Keamanan", "On-Chain", "Binance"]
+
+### Bitcoin Tembus $80.636: 5 Minggu Merah Berakhir, Awasi Dua Level Ini
+- URL: https://chokdi.ano99.com/posts/bitcoin-tembus-80k-akhir-lima-minggu-merah/
+- Tanggal: 2026-11-05
+- Tag: ["Crypto", "Bitcoin", "Analisis", "Market Update"]
+
+### Chuck-a-Luck: Dibayar 1:1, 2:1, 3:1 Terlihat Adil — Padahal Rumah Untung 7,87%
+- URL: https://chokdi.ano99.com/posts/chuck-a-luck-bayar-3-1-rugi-7-87-persen/
+- Tanggal: 2026-11-05
+- Tag: ["Kasino", "Chuck-a-Luck", "Mini Dice", "House Edge", "Probabilitas", "Dadu"]
+
+### Satu Tugas Coding Berisi Malware: Anatomi Hack Rp115 Triliun Binance
+- URL: https://chokdi.ano99.com/posts/interview-palsu-tugas-coding-malware-hack-binance/
+- Tanggal: 2026-11-05
+- Tag: ["Crypto", "Binance", "Keamanan", "Malware", "Social Engineering", "AI"]
+
+### Bonus 100% dengan Turnover 30x: Titik Impasnya Cuma 28,6x, Lewat Itu Kamu Bayar
+- URL: https://chokdi.ano99.com/posts/turnover-bonus-100-persen-titik-impas-multiplier/
+- Tanggal: 2026-11-05
+- Tag: ["Kasino", "Bonus", "Turnover", "House Edge"]
+
+### AI Dipakai Menyerang, AI Dipakai Bertahan: Pelajaran dari Hack Binance $6,3 Miliar
+- URL: https://chokdi.ano99.com/posts/ai-serangan-crypto-aliansi-keamanan/
+- Tanggal: 2026-11-04
+- Tag: ["Crypto", "Keamanan", "AI", "Binance", "On-Chain"]
+
+### Tombol Beli Free Spin 100x: Hitung EV Dulu Sebelum Klik
+- URL: https://chokdi.ano99.com/posts/bonus-buy-slot-100x-ev-hitung-sebelum-beli/
+- Tanggal: 2026-11-04
+- Tag: ["Slot", "Matematika", "Bonus"]
+
+### Cash Out Taruhan Bola: Bookmaker Ambil 9-50% Equity Kamu di Tombol Itu 💸
+- URL: https://chokdi.ano99.com/posts/cash-out-taruhan-potong-equity-9-persen/
+- Tanggal: 2026-11-04
+- Tag: ["Sportsbook", "Matematika Taruhan", "Bankroll"]
+
+### Hermes Agent v0.22.7 Rilis 3 November: Agent Open-Source Terbesar Nous Research Kini Punya Pintu Depan
+- URL: https://chokdi.ano99.com/posts/hermes-agent-v0227-threshold-update-november-2026/
+- Tanggal: 2026-11-04
+- Tag: ["AI", "Hermes Agent", "Nous Research", "Open Source", "Local LLM"]
+
+### OpenClaw v2026.10.10: 3.028 PR, Panel Details, dan Advisor yang Menegur Agent yang Salah Arah
+- URL: https://chokdi.ano99.com/posts/openclaw-20261010-advisor-details-mcp-relay/
+- Tanggal: 2026-11-04
+- Tag: ["OpenClaw", "AI Agent", "Update", "Self-Host", "Otomasi"]
+
+### Sic Bo: 216 Kombinasi Dadu, House Edge 2,78% sampai 30,09% di Meja yang Sama
+- URL: https://chokdi.ano99.com/posts/sic-bo-216-kombinasi-dadu-beda-payout/
+- Tanggal: 2026-11-04
+- Tag: ["Kasino", "Sic Bo", "House Edge"]
+
+### Binance Kena Hack $6,3 Miliar: Cerita Terbesar dalam Sejarah Crypto, dan Apa Artinya Buat Kita
+- URL: https://chokdi.ano99.com/posts/binance-hack-63-miliar-terbesar-sejarah/
+- Tanggal: 2026-11-03
+- Tag: ["Crypto", "Binance", "Keamanan", "Bitcoin", "On-Chain"]
+
+### Casino Holdem: House Edge 2,16% per Ante — tapi Cuma 0,82% per Rupiah yang Kamu Taruh
+- URL: https://chokdi.ano99.com/posts/casino-holdem-edge-2-16-per-ante-082-per-rupiah/
+- Tanggal: 2026-11-03
+- Tag: ["Kasino", "Casino Hold'em", "House Edge", "Poker", "Probabilitas"]
+
+### Casino War: Edge 2,88% dari Satu Kartu — dan Tie Bet 10:1 yang Bocor 18,65%
+- URL: https://chokdi.ano99.com/posts/casino-war-edge-288-persen-tie-bet-1865/
+- Tanggal: 2026-11-03
+- Tag: ["Kasino", "Casino War", "House Edge", "Matematika Taruhan", "Tie Bet"]
+
+### Hermes Agent v0.22.6 Rilis 00:18 WIB: 776 PR dalam 10 Hari, Cron Kini Bisa Dibatalkan
+- URL: https://chokdi.ano99.com/posts/hermes-agent-v0226-776-pr-cron-cancel-skill-lock/
+- Tanggal: 2026-11-03
+- Tag: ["hermes-agent", "ai-agent", "update", "self-host", "otomasi"]
+
+### Indodax Setop Deposit-Withdraw, Mercado Bitcoin Kehilangan US$40 Juta: 6 Pelajaran Buat Pemegang Kripto Indonesia
+- URL: https://chokdi.ano99.com/posts/indodax-stop-deposit-mercado-bitcoin-40-juta/
+- Tanggal: 2026-11-03
+- Tag: ["Crypto", "Keamanan", "Indodax", "Bitcoin", "On-Chain"]
+
+### Zcash Jatuh 8,5% Bukan karena Bitcoin — Perang Dev Fund 8% dan Ancaman Jual Whale
+- URL: https://chokdi.ano99.com/posts/zcash-war-dev-fund-8-persen-koreksi-november-2026/
+- Tanggal: 2026-11-03
+- Tag: ["Crypto", "Zcash", "Privacy", "Tata Kelola", "Altcoin"]
+
+### November 2026: Jendela Akumulasi 500 Hari Buka 30 November, tapi Fear & Greed di 36 Bilang Tunggu
+- URL: https://chokdi.ano99.com/posts/bitcoin-november-2026-jendela-akumulasi-500-hari/
+- Tanggal: 2026-11-02
+- Tag: ["Crypto", "Bitcoin", "Analisis", "Siklus Halving", "November 2026"]
+
+### Caribbean Stud: Raise Buta Rugi 16,61% — Padahal Dealer Gagal Qualify 43,68%
+- URL: https://chokdi.ano99.com/posts/caribbean-stud-raise-buta-rugi-16-persen/
+- Tanggal: 2026-11-02
+- Tag: ["Kasino", "Caribbean Stud", "House Edge", "Probabilitas", "Strategi Kartu"]
+
+### Let It Ride: Bet Wajibmu Rugi 37,27% — Opsinya yang Bikin Edge Cuma 3,51%
+- URL: https://chokdi.ano99.com/posts/let-it-ride-bet-wajib-rugi-37-persen/
+- Tanggal: 2026-11-02
+- Tag: ["Kasino", "Let It Ride", "House Edge", "Probabilitas", "Strategi Kartu"]
+
+### Pai Gow Poker: 40% Tangan Berakhir Seri — dan Justru di Situ Uangmu Hilang
+- URL: https://chokdi.ano99.com/posts/pai-gow-poker-push-40-persen-house-edge/
+- Tanggal: 2026-11-02
+- Tag: ["Kasino", "Pai Gow", "House Edge", "Matematika Taruhan", "Poker"]
+
+### Pemilu AS 3 November 2026: Apa Artinya buat Bitcoin & Kripto Kamu
+- URL: https://chokdi.ano99.com/posts/pemilu-as-3-november-dampak-bitcoin/
+- Tanggal: 2026-11-02
+- Tag: ["Crypto", "Bitcoin", "Regulasi", "Analisis"]
+
+### Reorg 1 Blok Ethereum Bikin THORChain Setop Swap 10 Jaringan — 10 ETH Cukup Lumpuhkan Protokol
+- URL: https://chokdi.ano99.com/posts/thorchain-setop-swap-reorg-10-eth/
+- Tanggal: 2026-11-02
+- Tag: ["Crypto", "THORChain", "DeFi", "Ethereum", "On-Chain", "RUNE"]
+
+### Hermes Agent v0.22.5: 81 PR dan `mcp serve` yang Pindah Rumah ke Plugin
+- URL: https://chokdi.ano99.com/posts/hermes-0225-mcp-serve-pindah-plugin/
+- Tanggal: 2026-11-01
+- Tag: ["hermes-agent", "ai-agent", "update", "self-host", "mcp"]
+
+### Jackpot Progresif: Meter Naik Bukan Tanda Makin Dekat
+- URL: https://chokdi.ano99.com/posts/jackpot-progresif-meter-naik-bukan-makin-dekat/
+- Tanggal: 2026-11-01
+- Tag: ["Kasino", "Slot", "Matematika"]
+
+### Kredensial Agent Bocor di Log: 4 Celah yang Ditutup OpenClaw 2026.10.9
+- URL: https://chokdi.ano99.com/posts/kredensial-agent-bocor-di-log-audit/
+- Tanggal: 2026-11-01
+- Tag: ["AI Agent", "OpenClaw", "Keamanan", "Self-Hosting", "Kredensial"]
+
+### Polymarket Bocor Rp 42 Miliar dalam Hitungan Menit — yang Jebol Bukan Smart Contract, tapi Vendor Pihak Ketiga
+- URL: https://chokdi.ano99.com/posts/polymarket-drain-265-juta-pihak-ketiga/
+- Tanggal: 2026-11-01
+- Tag: ["Crypto", "Keamanan", "DeFi", "Prediction Market", "Berita"]
+
+### Three Card Poker: Aturan Q-6-4 Memotong Kerugian dari 7,65% ke 3,37%
+- URL: https://chokdi.ano99.com/posts/three-card-poker-q-6-4-potong-kerugian-setengah/
+- Tanggal: 2026-11-01
+- Tag: ["Kasino", "Three Card Poker", "House Edge", "Probabilitas"]
+
+### Video Poker 9/6 vs 8/5: Dua Baris Tabel Bayaran, Selisih Rp269 Ribu per 4 Jam
+- URL: https://chokdi.ano99.com/posts/video-poker-9-6-vs-8-5-selisih-2-poin/
+- Tanggal: 2026-11-01
+- Tag: ["Kasino", "Video Poker", "House Edge", "Probabilitas"]
+
+### Binance Kena Hack $6,3 Miliar: Rekor Perampokan Kripto Terbesar dalam Sejarah
+- URL: https://chokdi.ano99.com/posts/binance-hack-6-3-miliar-terbesar-sejarah/
+- Tanggal: 2026-10-31
+- Tag: ["Crypto", "Binance", "Keamanan", "Korea Utara", "Bitcoin"]
+
+### Bitcoin Tutup Oktober di $77.387: Trigger $79.821 yang Diramal Bitfinex Benar-Benar Jebol
+- URL: https://chokdi.ano99.com/posts/bitcoin-oktober-2026-tutup-77387/
+- Tanggal: 2026-10-31
+- Tag: ["Crypto", "Bitcoin", "Analisis", "Oktober 2026", "Pasar"]
+
+### DCA Bitcoin Mulai dari Hari Puncak: −0,53% vs Beli Sekali −38%
+- URL: https://chokdi.ano99.com/posts/dca-bitcoin-hari-puncak-vs-beli-sekali/
+- Tanggal: 2026-10-31
+- Tag: ["Crypto", "Bitcoin", "Investasi", "Data"]
+
+### Keno: 20 Bola dari 80, tapi RTP-nya Beda 20 Poin di Mesin Sebelah
+- URL: https://chokdi.ano99.com/posts/keno-20-bola-rtp-beda-20-poin/
+- Tanggal: 2026-10-31
+- Tag: ["Kasino", "Keno", "Matematika"]
+
+### Mines 25 Kotak: Kotak Aman Bikin Kotak Berikutnya Lebih Berbahaya
+- URL: https://chokdi.ano99.com/posts/mines-kotak-aman-bikin-makin-berbahaya/
+- Tanggal: 2026-10-31
+- Tag: ["Kasino", "Mines", "Matematika"]
+
+### Plinko 16 Baris: RTP 99% di Semua Mode, tapi 79% Bola Jatuh di Bawah Modal
+- URL: https://chokdi.ano99.com/posts/plinko-16-baris-rtp-99-persen/
+- Tanggal: 2026-10-31
+- Tag: ["Kasino", "Plinko", "House Edge", "Probabilitas"]
+
+### Bandar Ceme: House Edge 10,18% yang Lahir dari Satu Aturan Seri
+- URL: https://chokdi.ano99.com/posts/bandar-ceme-seri-bandar-house-edge/
+- Tanggal: 2026-10-30
+- Tag: ["Kasino", "Ceme", "Domino", "Matematika Taruhan", "House Edge"]
+
+### Craps: House Edge 1,41% dan 16,67% Ada di Meja yang Sama
+- URL: https://chokdi.ano99.com/posts/craps-house-edge-pass-line-vs-any-7/
+- Tanggal: 2026-10-30
+- Tag: ["Kasino", "Craps", "Matematika Taruhan", "House Edge"]
+
+### OpenClaw Rilis Dua Kali dalam 4 Jam: 2026.10.9 vs LTS 2026.9.36, Pilih yang Mana?
+- URL: https://chokdi.ano99.com/posts/openclaw-2026109-vs-lts-2026936/
+- Tanggal: 2026-10-30
+- Tag: ["AI Agent", "OpenClaw", "Keamanan", "Self-Hosting", "Update", "LTS"]
+
+### OpenClaw 2.0 Menulis Skill Sendiri: 10 Iterasi, 30 Detik, 2 Menit
+- URL: https://chokdi.ano99.com/posts/openclaw-skill-otomatis-10-iterasi/
+- Tanggal: 2026-10-30
+- Tag: ["AI", "OpenClaw", "Agent", "Skill", "Keamanan"]
+
+### Pajak Kripto 0,21% vs 1%: Hitung Dulu Sebelum Pindah ke Exchange Luar Negeri
+- URL: https://chokdi.ano99.com/posts/pajak-kripto-021-vs-1-persen/
+- Tanggal: 2026-10-30
+- Tag: ["Crypto", "Pajak", "Indonesia", "Regulasi", "OJK"]
+
+### Togel 4D: Diskon 66% Bukan Bonus, Itu Rumus Untung Bandar
+- URL: https://chokdi.ano99.com/posts/togel-4d-diskon-66-bukan-bonus/
+- Tanggal: 2026-10-30
+- Tag: ["Togel", "Matematika", "Taruhan"]
+
+### Bitcoin Rp1,9 Triliun Tak Bisa Ditarik 4 Bulan — Bukan Hack, tapi Saldo Exchange
+- URL: https://chokdi.ano99.com/posts/bitcoin-tak-bisa-ditarik-kustodi-exchange/
+- Tanggal: 2026-10-29
+- Tag: ["Crypto", "Bitcoin", "Kustodi", "Exchange", "On-Chain"]
+
+### Difficulty Bitcoin Naik 6% Dua Kali dalam 13 Hari: Masih Untung Nambang di Indonesia?
+- URL: https://chokdi.ano99.com/posts/difficulty-bitcoin-naik-ongkos-listrik-miner/
+- Tanggal: 2026-10-29
+- Tag: ["Bitcoin", "Mining", "Crypto", "PLN", "Difficulty", "Analisis"]
+
+### Dragon Tiger: Satu Kartu, Tiga Aturan, Selisihnya 0% vs 7,47%
+- URL: https://chokdi.ano99.com/posts/dragon-tiger-satu-kartu-tiga-aturan/
+- Tanggal: 2026-10-29
+- Tag: ["Kasino", "Dragon Tiger", "House Edge", "Probabilitas"]
+
+### Pot Odds dan Outs Poker: Kenapa Rule of 2 dan 4 Sering Salah
+- URL: https://chokdi.ano99.com/posts/pot-odds-outs-poker-rule-2-4/
+- Tanggal: 2026-10-29
+- Tag: ["Poker", "Matematika", "Strategi"]
+
+### Provably Fair Crash: Bisa Diverifikasi, Tapi Cash Out Cepat Tak Menyelamatkanmu
+- URL: https://chokdi.ano99.com/posts/provably-fair-crash-hash-chain/
+- Tanggal: 2026-10-29
+- Tag: ["Crash", "Kasino", "Kripto", "Matematika"]
+
+### Cara Verifikasi Rilis OpenClaw 2026.10.8 Sebelum Install
+- URL: https://chokdi.ano99.com/posts/verifikasi-rilis-openclaw-sha256-manifest/
+- Tanggal: 2026-10-29
+- Tag: ["OpenClaw", "AI Agent", "Keamanan", "Supply Chain"]
+
+### Deploy Gagal tapi Laporan Bilang Sukses: Sepotong IPv6 di Token Cloudflare
+- URL: https://chokdi.ano99.com/posts/deploy-gagal-laporan-sukses-ipv6-token-cf/
+- Tanggal: 2026-10-28
+- Tag: ["DevOps", "Cloudflare", "IPv6", "Otomasi", "Debugging"]
+
+### Kunci CA Bocor: Private Key-nya Cuma Angka 4, Node.js Baru Ditambal 21 Oktober
+- URL: https://chokdi.ano99.com/posts/emudhra-ca-bocor-key-4-nodejs-patch-agent/
+- Tanggal: 2026-10-28
+- Tag: ["keamanan", "nodejs", "infrastruktur", "server", "openclaw"]
+
+### Kelly Criterion: Rumus Ukuran Taruhan yang di Kasino Menjawab Nol
+- URL: https://chokdi.ano99.com/posts/kelly-criterion-ukuran-taruhan-bankroll/
+- Tanggal: 2026-10-28
+- Tag: ["Kasino", "Manajemen Bankroll", "Peluang", "Kelly Criterion"]
+
+### Kiblat ETF Bitcoin Sudah Pindah ke IBIT: Uang Masuk $110 Juta, Harga Tetap di Bawah $80 Ribu
+- URL: https://chokdi.ano99.com/posts/kiblat-etf-ibit-uang-masuk-harga-tidak/
+- Tanggal: 2026-10-28
+- Tag: ["Crypto", "Bitcoin", "ETF", "On-Chain", "Makro"]
+
+### PHP2Shell: 2 CVE 9.2, Deadline 29 Oktober, dan CVE Ketiga yang Masih Terbuka
+- URL: https://chokdi.ano99.com/posts/php2shell-rce-php-patch-8-5-12/
+- Tanggal: 2026-10-28
+- Tag: ["Keamanan", "PHP", "CVE", "WordPress", "Server"]
+
+### Sicbo: 216 Kombinasi, Satu Papan — Cuma Satu Kotak yang Harganya Wajar
+- URL: https://chokdi.ano99.com/posts/sicbo-216-kombinasi-house-edge/
+- Tanggal: 2026-10-28
+- Tag: ["Kasino", "Sicbo", "House Edge", "Matematika Taruhan"]
+
+### Bitcoin di Bawah $80 ribu: ETF Masuk $1,07 Miliar, Harga Tetap Turun
+- URL: https://chokdi.ano99.com/posts/bitcoin-80k-etf-ibit-inflow-makro-fomc/
+- Tanggal: 2026-10-27
+- Tag: ["Bitcoin", "ETF", "Crypto", "Makro", "On-Chain"]
+
+### Bitcoin Rp1,44 Miliar: Ketika Harga Cuma Turun 1% Tapi Nyali Pasar Hilang 20 Poin
+- URL: https://chokdi.ano99.com/posts/breadth-pasar-bitcoin-fear-greed-dominasi/
+- Tanggal: 2026-10-27
+- Tag: ["Crypto", "Bitcoin", "Analisis", "Sentimen", "Dominasi BTC"]
+
+### Format Odds Desimal, Malay, Indo, dan HK: Satu Harga, Empat Wajah Angka
+- URL: https://chokdi.ano99.com/posts/format-odds-desimal-malay-indo-hk/
+- Tanggal: 2026-10-27
+- Tag: ["Odds", "Sportsbook", "Cara Baca Pasar", "Tutorial", "Bola"]
+
+### Roulette: House Edge 2,70% vs 5,26% dan Kenapa Martingale Tidak Menolong
+- URL: https://chokdi.ano99.com/posts/roulette-house-edge-martingale/
+- Tanggal: 2026-10-27
+- Tag: ["Kasino", "Roulette", "Peluang", "Martingale"]
+
+### Sitemap 1.097 URL untuk 503 Artikel: Separuh Isinya Halaman Tag Isi 1 Tulisan
+- URL: https://chokdi.ano99.com/posts/sitemap-1097-url-halaman-tag-tipis/
+- Tanggal: 2026-10-27
+- Tag: ["SEO", "Hugo", "Tutorial", "Cloudflare"]
+
+### Trisula Makro 28–30 Oktober: Fed, ECB, dan Opsi Deribit di Depan Bitcoin US$80 Ribu
+- URL: https://chokdi.ano99.com/posts/trisula-makro-fed-ecb-opsi-30-oktober/
+- Tanggal: 2026-10-27
+- Tag: ["Crypto", "Bitcoin", "Fed", "Analisis", "Makro", "Deribit"]
+
+### Baccarat: Kenapa Taruhan Banker Lebih Murah 0,18% dari Player
+- URL: https://chokdi.ano99.com/posts/baccarat-banker-vs-player-house-edge/
+- Tanggal: 2026-10-26
+- Tag: ["Casino", "Baccarat", "House Edge", "Tutorial"]
+
+### Blackjack: Kenapa 16 Lawan Kartu 10 Wajib Hit, Tapi Lawan Kartu 6 Wajib Stand
+- URL: https://chokdi.ano99.com/posts/blackjack-basic-strategy-ev-per-kartu/
+- Tanggal: 2026-10-26
+- Tag: ["Casino", "Blackjack", "Basic Strategy", "House Edge", "Tutorial"]
+
+### OpenClaw Cuma 0,7% PR Terbuka, Hermes 8,6%: Angka yang Jarang Dibandingkan
+- URL: https://chokdi.ano99.com/posts/openclaw-hermes-rasio-pr-terbuka/
+- Tanggal: 2026-10-26
+- Tag: ["AI Agent", "OpenClaw", "Hermes Agent", "Open Source", "DevOps"]
+
+### Over/Under Total Gol: Cara Baca Garis 2,5 dan Jebakan Push di Angka Bulat
+- URL: https://chokdi.ano99.com/posts/over-under-total-gol-garis-2-5-push/
+- Tanggal: 2026-10-26
+- Tag: ["Sportsbook", "Over Under", "Tutorial", "Bola"]
+
+### Riwayat Eksekusi Cron Cuma 3 Jam — Job Mati Senyap Lolos dari Radar
+- URL: https://chokdi.ano99.com/posts/riwayat-eksekusi-cron-3-jam/
+- Tanggal: 2026-10-26
+- Tag: ["Monitoring", "Cron", "DevOps", "SQLite", "Observability"]
+
+### Handicap Asia: Cara Baca Voor 0,25–1,5 dan Hitung Menang Setengah
+- URL: https://chokdi.ano99.com/posts/handicap-asia-voor-menang-setengah/
+- Tanggal: 2026-10-25
+- Tag: ["Sportsbook", "Handicap", "Tutorial", "Bola"]
+
+### 2.520 Kontributor Satu Rilis: Cara Hermes Agent Mencapai Skala Itu
+- URL: https://chokdi.ano99.com/posts/hermes-2520-kontributor-satu-rilis/
+- Tanggal: 2026-10-25
+- Tag: ["Hermes Agent", "Open Source", "AI", "Kontribusi", "Rilis"]
+
+### 13 Job Cron Mati 3 Hari: Satu File .so Berlabel cp311 di Runtime 3.14
+- URL: https://chokdi.ano99.com/posts/job-cron-mati-pydantic-core-cp311/
+- Tanggal: 2026-10-25
+- Tag: ["Hermes", "Python", "Cron", "Tips"]
+
+### Katalog Skill 10,6 MB di Prompt: OpenClaw Mulai Cari Skill, Bukan Menuang Semua
+- URL: https://chokdi.ano99.com/posts/katalog-skill-prompt-86kb/
+- Tanggal: 2026-10-25
+- Tag: ["OpenClaw", "AI Agent", "Context Engineering", "Skill", "Self-Hosting", "Hermes Agent"]
+
+### QC Typo Banner AI: OCR Lokal Baca 0 dari 13 Banner, Vision yang Jadi Hakim
+- URL: https://chokdi.ano99.com/posts/qc-banner-ai-ocr-salah-vonis/
+- Tanggal: 2026-10-25
+- Tag: ["AI", "Verifikasi", "OCR", "Tips"]
+
+### Layanan WhatsApp Kini Berbayar per Pesan: Celah buat Bisnis Judi
+- URL: https://chokdi.ano99.com/posts/wa-berbayar-per-pesan/
+- Tanggal: 2026-10-25
+- Tag: ["WhatsApp", "AI Agent", "Bisnis", "Meta", "Industri Digital", "Monetisasi"]
+
+### Versi 0.22.3 dan 0.22.4 Cuma Nambah 4,3 MB — tapi Hapus 20 Ribu Baris Kode: Bedah Rilis Hermes 3 Minggu Terakhir
+- URL: https://chokdi.ano99.com/posts/hermes-0223-0224-rilis-bersih/
+- Tanggal: 2026-10-24
+- Tag: ["Hermes", "AI Agent", "Open Source", "Rilis", "DevOps"]
+
+### Nous Research Nilai $1,5 Miliar: Hermes Agent Kini Dijual ke Perusahaan
+- URL: https://chokdi.ano99.com/posts/nous-hermes-valuation-1-5-miliar/
+- Tanggal: 2026-10-24
+- Tag: ["AI Agent", "Hermes Agent", "Nous Research", "Bisnis"]
+
+### OpenClaw 2026.10.7: Upgrade Dua Agent Kini Dua Arah, Siapa Untung?
+- URL: https://chokdi.ano99.com/posts/openclaw-2026-10-7-kedua-arah-import/
+- Tanggal: 2026-10-24
+- Tag: ["AI", "OpenClaw", "Hermes Agent", "AI Agent", "Self-Hosted"]
+
+### Fee Bitcoin Cuma 1 Sat/vB: Momen Paling Murah Buat Beresin UTXO
+- URL: https://chokdi.ano99.com/posts/fee-bitcoin-1-sat-vb-2026/
+- Tanggal: 2026-10-23
+- Tag: ["Bitcoin", "Crypto", "On-Chain", "Mempool", "Biaya Transaksi"]
+
+### Katalog Plugin Hermes: 416 Entri, 8 Resmi, dan 182% Pertumbuhan dalam 3 Minggu
+- URL: https://chokdi.ano99.com/posts/katalog-plugin-hermes-416-entri/
+- Tanggal: 2026-10-23
+- Tag: ["Hermes Agent", "Plugin", "AI Agent", "OpenClaw", "Keamanan"]
+
+### OpenClaw 2026.10.6 Tolak Update di Node Lama, Jendela Aman 51 Jam
+- URL: https://chokdi.ano99.com/posts/openclaw-2026106-node-patch-wajib/
+- Tanggal: 2026-10-23
+- Tag: ["AI Agent", "OpenClaw", "Keamanan", "Self-Hosting", "Node.js", "Update"]
+
+### Hermes Agent Dapat Plugin 3D Resmi: Foto Gelas Jadi Model Siap Print
+- URL: https://chokdi.ano99.com/posts/hermes-agent-plugin-meshy-3d/
+- Tanggal: 2026-10-22
+- Tag: ["hermes-agent", "meshy", "ai-3d", "plugin", "openclaw", "3d-printing"]
+
+### PostgreSQL 19 Mundur ke 19 November: AI Reviewer Menemukan Bug Lebih Cepat dari Manusia Memperbaikinya
+- URL: https://chokdi.ano99.com/posts/postgres-19-mundur-ai-reviewer/
+- Tanggal: 2026-10-22
+- Tag: ["PostgreSQL", "Database", "AI Coding", "Open Source", "DevOps"]
+
+### Restart-Safe Agent: Kenapa Gateway Restart Bikin Obrolan Hilang & Cara OpenClaw 2026.10.5 Menambalnya
+- URL: https://chokdi.ano99.com/posts/restart-safe-gateway-agent-openclaw-hermes/
+- Tanggal: 2026-10-22
+- Tag: ["AI", "OpenClaw", "Hermes Agent", "Self-Hosted", "DevOps", "Automation"]
+
+### Job Cron 2 Menit, 1.828 Sesi Kosong: Otomasi yang Membakar Dirinya Sendiri
+- URL: https://chokdi.ano99.com/posts/cron-2-menit-1828-sesi-kosong/
+- Tanggal: 2026-10-21
+- Tag: ["Otomasi", "Monitoring", "DevOps", "Tips"]
+
+### Google Suggest Balas Kosong untuk 5 Keyword Judi, Bing Balas 12 Saran
+- URL: https://chokdi.ano99.com/posts/google-suggest-kosong-keyword-judi/
+- Tanggal: 2026-10-21
+- Tag: ["SEO", "Keyword", "Judi", "Google"]
+
+### 13 Badge ONLINE, 3 Server Tidak Bisa Di-SSH: Halaman Status yang Cuma Update Jam
+- URL: https://chokdi.ano99.com/posts/halaman-status-online-padahal-3-mati/
+- Tanggal: 2026-10-21
+- Tag: ["DevOps", "Monitoring", "Server", "Tips"]
+
+### Hermes Agent Tidak Punya Bug Bounty: 1 Boundary yang Diakui, 6 yang Bukan
+- URL: https://chokdi.ano99.com/posts/hermes-security-boundary-tanpa-bug-bounty/
+- Tanggal: 2026-10-21
+- Tag: ["Hermes Agent", "Keamanan", "AI Agent", "Open Source"]
+
+### OpenClaw v2026.10.5: Skill Workshop 2.0 Punya Undo
+- URL: https://chokdi.ano99.com/posts/openclaw-2026-10-5-skill-workshop-undo/
+- Tanggal: 2026-10-21
+- Tag: ["OpenClaw", "AI Agent", "Skill", "Rilis", "Backup"]
+
+### Hermes v0.22 Threshold: Setup Tanpa API Key, Tapi Cek 1 Setelan Ini Dulu
+- URL: https://chokdi.ano99.com/posts/hermes-v022-threshold-setup-lokal/
+- Tanggal: 2026-10-20
+- Tag: ["Hermes Agent", "AI Agent", "Nous Research", "Update", "Self-Hosting"]
+
+### MSCI Coret Perusahaan Bitcoin: $2,8 Miliar Siap Dijual Paksa 30 November
+- URL: https://chokdi.ano99.com/posts/msci-coret-perusahaan-bitcoin-november/
+- Tanggal: 2026-10-20
+- Tag: ["Crypto", "Bitcoin", "MSCI", "Strategy", "Metaplanet", "ETF", "Market Analysis"]
+
+### 12 Alarm Webshell, 1 yang Nyata: Cara Memisahkan Backdoor dari Library Lama
+- URL: https://chokdi.ano99.com/posts/pisahkan-webshell-dari-library-lama/
+- Tanggal: 2026-10-20
+- Tag: ["Keamanan", "WordPress", "Webshell", "Monitoring", "DevOps"]
+
+### Database Sesi Agent 523 MB Menyusut Jadi 231 MB — Dua Perintah, 266 MB Balik
+- URL: https://chokdi.ano99.com/posts/state-db-523mb-jadi-231mb/
+- Tanggal: 2026-10-20
+- Tag: ["AI Agent", "Hermes Agent", "Pemeliharaan", "SQLite", "Otomatisasi"]
+
+### 25 Skill, 0 Terkirim: sshd Worker Mati 5 Hari, Job Tetap Bilang OK
+- URL: https://chokdi.ano99.com/posts/sync-skill-0-terkirim/
+- Tanggal: 2026-10-20
+- Tag: ["DevOps", "Monitoring", "Bash", "SSH", "Otomasi"]
+
+### Yoink: 488 Catatan yang Bisa Diuji — dan Wikilink yang Bikin 79× Lebih Lambat
+- URL: https://chokdi.ano99.com/posts/yoink-catatan-yang-bisa-diuji/
+- Tanggal: 2026-10-20
+- Tag: ["Second Brain", "Obsidian", "Tooling", "Knowledge Base"]
+
+### Bitcoin Nempel 80 Ribu Walau Uang Dunia Cetak Rekor, Kenapa?
+- URL: https://chokdi.ano99.com/posts/bitcoin-80-ribu-m2-rekor-aliran-etf-19-oktober-2026/
+- Tanggal: 2026-10-19
+- Tag: ["Bitcoin", "Crypto", "Makro Ekonomi", "Analisis On-Chain"]
+
+### Halaman Server Hijau 12 Jam, Padahal 3 Host Sudah Putus SSH
+- URL: https://chokdi.ano99.com/posts/halaman-hijau-12-jam-3-ssh-mati/
+- Tanggal: 2026-10-19
+- Tag: ["DevOps", "Monitoring", "Server", "SRE"]
+
+### Agent AI Jadi Bisnis US$1,5 Miliar — 2,5% Token Dunia Dipakai Satu Agent Open Source
+- URL: https://chokdi.ano99.com/posts/hermes-15b-agent-ai/
+- Tanggal: 2026-10-19
+- Tag: ["AI", "Hermes Agent", "Open Source", "Bisnis", "Crypto"]
+
+### Ledger Rp1,4 Triliun Raib: Implan LTE di Dalam Dompet, Genuine Check Tetap Lolos
+- URL: https://chokdi.ano99.com/posts/ledger-implant-86-juta/
+- Tanggal: 2026-10-19
+- Tag: ["Crypto", "Keamanan", "Hardware Wallet", "Ledger", "Supply Chain"]
+
+### Notion Webhook ke Telegram 1 Detik: 4 Bug yang Bikin Notifikasi Hilang Diam-diam
+- URL: https://chokdi.ano99.com/posts/notion-webhook-4-bug-notifikasi-hilang/
+- Tanggal: 2026-10-19
+- Tag: ["Notion", "Webhook", "Cloudflare Workers", "Otomasi"]
+
+### Satu Sesi Agent Serap 2,8 Miliar Token Cache — Ini yang Sebenarnya Kamu Bayar
+- URL: https://chokdi.ano99.com/posts/sesi-agent-2-8-miliar-token-cache/
+- Tanggal: 2026-10-19
+- Tag: ["AI Agent", "Biaya", "Context Engineering", "Automation"]
+
+### CCTV Abuse WordPress Buta 2 Hari: Alarm yang Membungkam Dirinya Sendiri
+- URL: https://chokdi.ano99.com/posts/cctv-abuse-wp-alarm-membungkam-diri/
+- Tanggal: 2026-10-18
+- Tag: ["Monitoring", "DevOps", "WordPress", "Otomasi", "Cron"]
+
+### 1.393 Subagent, 19 Jam: Hermes Refactor Kode Sendiri 34% Lebih Ramping
+- URL: https://chokdi.ano99.com/posts/hermes-1393-agen-refactor-34-persen/
+- Tanggal: 2026-10-18
+- Tag: ["Hermes Agent", "AI Agent", "Subagent", "Orkestrasi", "Nous Research"]
+
+### NemoClaw Masuk TIME Best Inventions 2026: Agent AI Butuh Sandbox, Bukan Cuma Prompt
+- URL: https://chokdi.ano99.com/posts/nemoclaw-time-best-inventions-2026/
+- Tanggal: 2026-10-18
+- Tag: ["AI Agent", "OpenClaw", "Nvidia", "Keamanan", "Self-Hosting"]
+
+### OpenClaw 2026.10.4: Siapa Pun Bisa Mengaku Owner di Group DM Tlon
+- URL: https://chokdi.ano99.com/posts/openclaw-2026104-group-dm-owner-palsu/
+- Tanggal: 2026-10-18
+- Tag: ["OpenClaw", "Keamanan", "AI Agent", "Self-Hosted", "Update"]
+
+### Relay Mati 13 Kali Tanpa Alarm: Satu Kwarg yang Tidak Ada di Versi Lama
+- URL: https://chokdi.ano99.com/posts/relay-plugin-mati-1-kwarg-salah/
+- Tanggal: 2026-10-18
+- Tag: ["Hermes", "Debugging", "Dependency", "Log"]
+
+### Satu Kunci Salah: 10 Laporan Shift Beruntun Buta pada Chat yang Selalu Ada
+- URL: https://chokdi.ano99.com/posts/satu-kunci-salah-laporan-shift-buta/
+- Tanggal: 2026-10-18
+- Tag: ["Python", "Debugging", "Otomasi", "Data Quality", "Monitoring"]
+
+### Kuburan Job Cron: 22 Job OFF, 8.909 Run Berhenti, 0 Alasan Tercatat
+- URL: https://chokdi.ano99.com/posts/22-job-cron-off-tanpa-alasan/
+- Tanggal: 2026-10-17
+- Tag: ["DevOps", "Cron", "Otomasi", "Monitoring"]
+
+### Anthropic Bocor: Plugin Marketing Claude Bikin Non-Engineer Maksa Jadi Prompt Engineer
+- URL: https://chokdi.ano99.com/posts/anthropic-plugin-marketing-prompt-cache/
+- Tanggal: 2026-10-17
+- Tag: ["AI", "Prompt Engineering", "Claude", "Plugin", "Hermes Agent", "Prompt Caching"]
+
+### Cadangan Bitcoin AS: 328 Ribu BTC Diurus Dulu, Beli Baru Tunggu Kongres
+- URL: https://chokdi.ano99.com/posts/cadangan-bitcoin-as-tanpa-beli/
+- Tanggal: 2026-10-17
+- Tag: ["Bitcoin", "Crypto", "Regulasi", "Strategic Reserve", "Analisis"]
+
+### Hermes v0.22.2: Gateway yang Mati Setelah Reboot Itu Bug PID, Bukan Salah Kamu
+- URL: https://chokdi.ano99.com/posts/hermes-v0222-gateway-pid-recycle/
+- Tanggal: 2026-10-17
+- Tag: ["AI", "Hermes Agent", "DevOps", "Sysadmin", "Server"]
+
+### Angka LLM di Laporan Shift: 8 Run \"Sukses\" yang Datanya Tak Pernah Ketemu
+- URL: https://chokdi.ano99.com/posts/laporan-shift-angka-llm-tanpa-alarm/
+- Tanggal: 2026-10-17
+- Tag: ["LLM", "Otomasi", "Monitoring", "Data Quality"]
+
+### Lockout PIN yang Tidak Pernah Mengunci: Satu Tanda Tanya di SQL
+- URL: https://chokdi.ano99.com/posts/lockout-pin-tidak-pernah-mengunci-sql/
+- Tanggal: 2026-10-17
+- Tag: ["Keamanan", "SQLite", "Cloudflare Workers", "MCP"]
+
+### 23 Izin dalam Satu Klik Install: Cara Audit App Pihak Ketiga Sebelum Menyentuh Akun Cloudflare
+- URL: https://chokdi.ano99.com/posts/audit-izin-oauth-app-pihak-ketiga/
+- Tanggal: 2026-10-16
+- Tag: ["Cloudflare", "Keamanan", "OAuth", "DevOps", "Checklist"]
+
+### Gmail ke Telegram: 73 Kali Koneksi Putus, 0 Tagihan Hilang
+- URL: https://chokdi.ano99.com/posts/gmail-telegram-bridge-tagihan-masuk-chat/
+- Tanggal: 2026-10-16
+- Tag: ["Automation", "IMAP", "Telegram", "Python", "Linux"]
+
+### Hermes Agent v0.22 \"Threshold\" — Setup Tanpa API Key & 600 Plugin
+- URL: https://chokdi.ano99.com/posts/hermes-agent-v022-threshold-600-plugin/
+- Tanggal: 2026-10-16
+- Tag: ["AI", "Hermes Agent", "Open Source", "AI Agent"]
+
+### Hermes Agent Berhenti Ikut `main` — Update Sekarang Ikut Rilis Bertag
+- URL: https://chokdi.ano99.com/posts/hermes-update-ikut-rilis-bertag/
+- Tanggal: 2026-10-16
+- Tag: ["Hermes Agent", "Update", "AI Agent", "DevOps", "Nous Research"]
+
+### Memori Agen Mentok Plafon: 7.972 dari 8.000 Karakter
+- URL: https://chokdi.ano99.com/posts/memori-agen-mentok-plafon-8000-karakter/
+- Tanggal: 2026-10-16
+- Tag: ["Hermes", "AI", "Memory"]
+
+### Cron Bilang Sukses, Faktanya Ditolak 23 Hari Berturut — Bug PID Recycle di Linux
+- URL: https://chokdi.ano99.com/posts/pid-recycle-cron-bohong-sukses/
+- Tanggal: 2026-10-16
+- Tag: ["Hermes Agent", "Linux", "DevOps", "SQLite", "Cron", "Update"]
+
+### Coinbase Peringatkan Ancaman Kuantum ke Bitcoin: Migrasi Butuh Bertahun-tahun, 5% Supply BTC Ada di Tangan Mereka
+- URL: https://chokdi.ano99.com/posts/coinbase-peringatan-kuantum-bitcoin-migrasi/
+- Tanggal: 2026-10-15
+- Tag: ["Crypto", "Bitcoin", "Quantum", "Coinbase", "Keamanan"]
+
+### Funnel VIP 403 Selama 24 Hari: Alarm yang Tidak Pernah Berbunyi
+- URL: https://chokdi.ano99.com/posts/funnel-vip-403-24-hari-tanpa-alarm/
+- Tanggal: 2026-10-15
+- Tag: ["Landing Page", "Monitoring", "Cloudflare", "DevOps"]
+
+### Update OpenClaw yang Mentok Berbulan-bulan: 2026.10.3 Buka Blokirnya
+- URL: https://chokdi.ano99.com/posts/openclaw-2026103-update-mentok/
+- Tanggal: 2026-10-15
+- Tag: ["OpenClaw", "AI Agent", "Update", "Troubleshooting"]
+
+### Docker Restart Policy: 3 Container yang Tidak Akan Hidup Setelah Reboot
+- URL: https://chokdi.ano99.com/posts/restart-policy-docker-jebakan-reboot/
+- Tanggal: 2026-10-15
+- Tag: ["Docker", "Self-Hosting", "Infrastruktur", "Reliability"]
+
+### Retensi Backup Salah Sasaran: 12.636 File Milik Sistem Lain Terhapus
+- URL: https://chokdi.ano99.com/posts/retensi-backup-hapus-file-sistem-lain/
+- Tanggal: 2026-10-15
+- Tag: ["Backup", "DevOps", "rclone", "Cloudflare", "Otomasi"]
+
+### Chrome 136+ Menolak Remote Debugging: Cara Agent Kami Tetap Pegang Browser di Container
+- URL: https://chokdi.ano99.com/posts/cdp-bridge-chrome-136-agent-browser/
+- Tanggal: 2026-10-14
+- Tag: ["Browser", "Otomasi", "Docker", "CDP"]
+
+### Cursor 2026: Editor AI + Cloud Agent, Ini Harga & Daftar Modelnya
+- URL: https://chokdi.ano99.com/posts/cursor-editor-ai-harga-dan-model-2026/
+- Tanggal: 2026-10-14
+- Tag: ["AI", "Tutorial", "Coding"]
+
+### Kripto RI Balik Arah: Transaksi Naik 12,87% dan Tujuh Model Bisnis Lolos Sandbox OJK
+- URL: https://chokdi.ano99.com/posts/kripto-ri-transaksi-naik-12-persen-sandbox-ojk-2026/
+- Tanggal: 2026-10-14
+- Tag: ["Crypto", "OJK", "Indonesia", "Regulasi", "Investasi"]
+
+### OpenClaw Tutup Celah Serius: Izin yang Kamu Klik Bisa Diubah Diam-Diam
+- URL: https://chokdi.ano99.com/posts/openclaw-approval-hook-ubah-argumen/
+- Tanggal: 2026-10-14
+- Tag: ["OpenClaw", "AI Agent", "Keamanan", "Prompt Injection"]
+
+### 7 Port Server Terbuka ke Internet — Ditemukan Pagi, Tertutup Sore
+- URL: https://chokdi.ano99.com/posts/port-server-terbuka-ke-internet-audit-docker/
+- Tanggal: 2026-10-14
+- Tag: ["Security", "Docker", "Self-Hosting", "Infrastruktur"]
+
+### 3 AI Agent di Satu Grup Telegram: Jebakan yang Telegram Sendiri Sembunyikan
+- URL: https://chokdi.ano99.com/posts/tiga-agent-satu-grup-telegram/
+- Tanggal: 2026-10-14
+- Tag: ["AI", "Telegram", "Multi-Agent", "Hermes Agent"]
+
+### Backup Postgres 0 Byte 5 Hari: Satu Port Salah, Nol Alarm
+- URL: https://chokdi.ano99.com/posts/backup-postgres-port-salah-0-byte/
+- Tanggal: 2026-10-13
+- Tag: ["PostgreSQL", "Backup", "Cron", "DevOps", "Otomasi"]
+
+### Bitcoin Tertekan US$81.994 & Zcash Balik Anjlok 7,81%: Kenapa Pasar Kripto 13 Oktober 2026 Berubah Arah
+- URL: https://chokdi.ano99.com/posts/harga-kripto-13-okt-2026-btc-zec/
+- Tanggal: 2026-10-13
+- Tag: ["Bitcoin", "Zcash", "Crypto", "Altcoin", "Analisis Pasar"]
+
+### MDR QRIS 0% Mulai 1 Oktober 2026: Ongkos Sebenarnya Deposit Rp10 Ribu sampai Rp500 Ribu
+- URL: https://chokdi.ano99.com/posts/mdr-qris-0-persen-ongkos-deposit-2026/
+- Tanggal: 2026-10-13
+- Tag: ["QRIS", "MDR", "Payment Gateway", "Deposit", "USDT", "Operasional"]
+
+### Peta Likuidasi Bitcoin Oktober 2026: $1,31 Miliar Long Melawan $1,25 Miliar Short
+- URL: https://chokdi.ano99.com/posts/peta-likuidasi-bitcoin-oktober-2026/
+- Tanggal: 2026-10-13
+- Tag: ["Crypto", "Bitcoin", "Leverage", "Likuidasi", "Analisis"]
+
+### /tmp Penuh 127 GB: Kebiasaan Copy Database yang Benar Bikin Disk 87%
+- URL: https://chokdi.ano99.com/posts/tmp-penuh-127-gb-copy-state-db/
+- Tanggal: 2026-10-13
+- Tag: ["Linux", "SQLite", "DevOps", "Disk", "Otomatisasi"]
+
+### 3 Mesin Pemindai, 1 Hakim AI: Standar Baru Keamanan Skill OpenClaw
+- URL: https://chokdi.ano99.com/posts/clawscan-tiga-scanner-satu-hakim/
+- Tanggal: 2026-10-12
+- Tag: ["OpenClaw", "AI Agent", "Keamanan AI", "ClawHub", "Supply Chain"]
+
+### Cron 3x Seminggu yang Tak Pernah Bekerja: 304 Penolakan, 0 Alarm
+- URL: https://chokdi.ano99.com/posts/cron-optimize-noop-state-db/
+- Tanggal: 2026-10-12
+- Tag: ["Hermes", "SQLite", "DevOps", "Otomatisasi", "state.db"]
+
+### JARVIS v3 Dapat 8 Tool: Bisa Baca Discord & Telegram — tapi Hasilnya "[object Object]"
+- URL: https://chokdi.ano99.com/posts/jarvis-v3-tool-discord-telegram-object-object/
+- Tanggal: 2026-10-12
+- Tag: ["AI", "Voice AI", "Gemini Live", "Function Calling", "Discord", "Telegram"]
+
+### Lightpanda: Browser Headless untuk Agent AI — 4 MB Setelah Restart, 184 MB Setelah 19 Jam
+- URL: https://chokdi.ano99.com/posts/lightpanda-headless-browser-agent-mcp/
+- Tanggal: 2026-10-12
+- Tag: ["AI Agent", "Lightpanda", "Headless Browser", "Scraping"]
+
+### Uptober Gagal: Kenapa $3,55 Miliar Inflow ETF Tidak Bikin Bitcoin Naik
+- URL: https://chokdi.ano99.com/posts/uptober-gagal-inflow-etf-bitcoin-oktober-2026/
+- Tanggal: 2026-10-12
+- Tag: ["Crypto", "Bitcoin", "ETF", "Analisis", "Makro"]
+
+### Whale Beli 14.335 BTC di Oktober 2026 — Tapi Jangan Telan Angkanya Mentah-Mentah
+- URL: https://chokdi.ano99.com/posts/whale-onchain-cara-baca-data-oktober-2026/
+- Tanggal: 2026-10-12
+- Tag: ["Crypto", "Bitcoin", "On-Chain", "Whale", "Analisis"]
+
+### Bitcoin Cuma Turun 3,6%, Altcoin Jeblok 13% — Kenapa Divergensi Ini Penting
+- URL: https://chokdi.ano99.com/posts/bitcoin-tahan-altcoin-jeblok-divergensi-etf-oktober-2026/
+- Tanggal: 2026-10-11
+- Tag: ["Crypto", "Bitcoin", "Ethereum", "ETF", "Altcoin", "Analisis"]
+
+### Status delivery_failed 26 Hari: Ternyata Cuma Satu dari Dua Kanal yang Rusak
+- URL: https://chokdi.ano99.com/posts/delivery-failed-26-hari-satu-kanal/
+- Tanggal: 2026-10-11
+- Tag: ["DevOps", "Monitoring", "Cron", "WeChat", "Telegram"]
+
+### Hermes Agent Dapat $90 Juta: Valuasi $1,5 Miliar & Masuk Laptop ASUS
+- URL: https://chokdi.ano99.com/posts/hermes-90-juta-series-b-valuasi-asus/
+- Tanggal: 2026-10-11
+- Tag: ["AI", "Hermes Agent", "Nous Research", "Bisnis"]
+
+### Hermes state.db 904 MB: 67% Isinya Index Pencarian, Hapus Pesan Lama Cuma Hemat 9%
+- URL: https://chokdi.ano99.com/posts/hermes-state-db-904-mb-index-fts/
+- Tanggal: 2026-10-11
+- Tag: ["Hermes", "SQLite", "Database", "FTS5", "DevOps"]
+
+### Hermes Agent v0.21.6: 2.106 PR dalam 2 Minggu — dan 4 Lubang Keamanan yang Ditambal
+- URL: https://chokdi.ano99.com/posts/hermes-v0216-2-ribu-pr-4-patch-keamanan/
+- Tanggal: 2026-10-11
+- Tag: ["AI", "Hermes Agent", "Open Source", "Keamanan", "Agent AI"]
+
+### R2 Bandwidth per Lokasi: Audit Backup 10,8 GB/Hari yang 78 Persen Isinya Duplikat
+- URL: https://chokdi.ano99.com/posts/r2-bandwidth-per-lokasi-audit-backup/
+- Tanggal: 2026-10-11
+- Tag: ["Cloudflare", "R2", "Backup", "DevOps"]
+
+### Setahun 10/10: Hari Terbesar Bitcoin Kehilangan $19 Miliar, dan Kenapa Tahun Ini Bahayanya di Solar
+- URL: https://chokdi.ano99.com/posts/10-10-anniversary-crypto-terbesar-btc/
+- Tanggal: 2026-10-10
+- Tag: ["Crypto", "Bitcoin", "10-10", "Liquidasi", "Iran", "Analisis"]
+
+### Cloudflare Email Sending Beta: Onboard Domain, Kirim Email Tanpa API Key
+- URL: https://chokdi.ano99.com/posts/cloudflare-email-sending-onboard-domain/
+- Tanggal: 2026-10-10
+- Tag: ["Cloudflare", "Email", "Tutorial"]
+
+### DNSSEC: Toggle di Cloudflare Belum Cukup, DS Record di Registrar yang Menentukan
+- URL: https://chokdi.ano99.com/posts/dnssec-toggle-cloudflare-vs-ds-registrar/
+- Tanggal: 2026-10-10
+- Tag: ["DNS", "Cloudflare", "Keamanan", "DevOps", "Tips"]
+
+### OpenClaw 2026.10.1 Beta: Migrasi ke Local Claws & Backup ke R2 Sendiri
+- URL: https://chokdi.ano99.com/posts/openclaw-2026101-local-claws-backup-r2/
+- Tanggal: 2026-10-10
+- Tag: ["OpenClaw", "AI Agent", "Self-Hosted", "Backup", "Update"]
+
+### Whale Borong AAVE, ENA, UNI Awal Oktober 2026: $25 Juta Masuk DeFi Blue-Chip
+- URL: https://chokdi.ano99.com/posts/whale-borong-aave-ena-uni-oktober-2026/
+- Tanggal: 2026-10-10
+- Tag: ["Crypto", "On-Chain", "DeFi", "Altcoin", "Whale"]
+
+### Auto-sync Log ke Git 44 Hari: Secret Ikut Ter-push, Status Job Tetap \"ok\
+- URL: https://chokdi.ano99.com/posts/auto-sync-log-bawa-secret-ke-git/
+- Tanggal: 2026-10-09
+- Tag: ["Keamanan", "Git", "DevOps", "Otomasi", "Kredensial"]
+
+### Bitcoin 32% di Bawah Puncak, Uang Malah Pindah ke Altcoin ETF dan RWA
+- URL: https://chokdi.ano99.com/posts/bitcoin-32-persen-bawah-puncak-altcoin-etf-rwa/
+- Tanggal: 2026-10-09
+- Tag: ["Crypto", "Bitcoin", "ETF", "Altcoin", "RWA", "Analisis"]
+
+### 283 Skill OpenClaw Bocorkan API Key: Bahaya Tersembunyi Marketplace Agent
+- URL: https://chokdi.ano99.com/posts/clawhub-283-skill-bocorkan-api-key/
+- Tanggal: 2026-10-09
+- Tag: ["OpenClaw", "AI Agent", "Keamanan", "ClawHub", "Skill"]
+
+### Deno & Deno Deploy Ditutup: Audit 5 Lapis Memastikan Infra Kami Tak Terdampak
+- URL: https://chokdi.ano99.com/posts/deno-deploy-ditutup-audit-infra-kita/
+- Tanggal: 2026-10-09
+- Tag: ["Cloudflare", "Workers", "DevOps", "Audit", "Deno"]
+
+### Discord vs Telegram: Batas Asli Kategori, Channel, dan Thread
+- URL: https://chokdi.ano99.com/posts/discord-vs-telegram-kategori-channel-thread/
+- Tanggal: 2026-10-09
+- Tag: ["Discord", "Telegram", "Tutorial"]
+
+### Ganti Embedder Vector DB: Jebakan 384 vs 768 Dim
+- URL: https://chokdi.ano99.com/posts/ganti-embedder-vektor-384-vs-768/
+- Tanggal: 2026-10-09
+- Tag: ["AI Agent", "Embedding", "Memory", "DevOps"]
+
+### Patch Notes Bilang Jalan, User Buktikan Gagal 1 Jam Kemudian: Pelajaran OpenClaw 2026.9.8 ke 9.9
+- URL: https://chokdi.ano99.com/posts/openclaw-9-9-klaim-gagal-91-kontributor/
+- Tanggal: 2026-10-09
+- Tag: ["OpenClaw", "AI Agent", "Update", "GPT-6.1", "Rilis", "Self-Hosted"]
+
+### Backup Terakhir Kami 27 Hari Lalu — dan Belum Pernah Diuji Restore
+- URL: https://chokdi.ano99.com/posts/backup-27-hari-tak-diuji-restore/
+- Tanggal: 2026-10-08
+- Tag: ["DevOps", "Backup", "Monitoring", "Otomasi"]
+
+### Nama Error yang Menyesatkan: 164 Laporan Server Gagal Terkirim ke WeChat Selama 47 Hari
+- URL: https://chokdi.ano99.com/posts/nama-error-menyesatkan-wechat-47-hari/
+- Tanggal: 2026-10-08
+- Tag: ["DevOps", "Monitoring", "Cron", "WeChat", "Tips"]
+
+### Nous Research Resmi Kantongi US$90 Juta, Luncurkan \"Hermes for Businesses\
+- URL: https://chokdi.ano99.com/posts/nous-90-juta-hermes-business/
+- Tanggal: 2026-10-08
+- Tag: ["Hermes Agent", "AI Agent", "Nous Research", "Bisnis", "Open Source"]
+
+### 3 Scanner AI, 1 Hakim: Kenapa Skill Agent Harus Diperiksa Berlapis
+- URL: https://chokdi.ano99.com/posts/openclaw-clawscan-3-scanner-1-hakim/
+- Tanggal: 2026-10-08
+- Tag: ["OpenClaw", "Keamanan AI", "AI Agent", "Skill"]
+
+### Patch Sudah Ada Tapi Belum Dirilis: Pelajaran dari Hack US$319 Juta Liquid Network
+- URL: https://chokdi.ano99.com/posts/patch-tertinggal-hack-liquid-network-319-juta/
+- Tanggal: 2026-10-08
+- Tag: ["Bitcoin", "Crypto", "Keamanan", "DeFi", "Liquid Network"]
+
+### QRIS Kode Unik: Bikin Depo Terbaca Otomatis Tanpa Ketuker Brand
+- URL: https://chokdi.ano99.com/posts/qris-kode-unik-depo-otomatis-multibrand/
+- Tanggal: 2026-10-08
+- Tag: ["QRIS", "Otomatisasi", "Operasional", "Payment Gateway"]
+
+### 126 Ide di 27 File, 0 Status: Backlog yang Membusuk Tanpa Terlihat
+- URL: https://chokdi.ano99.com/posts/backlog-ide-tanpa-status-membusuk/
+- Tanggal: 2026-10-07
+- Tag: ["Otomasi", "DevOps", "Proses", "Tips"]
+
+### FOMC Minutes Rilis Hari Ini: Bitcoin di $86 Ribu, Peluang Naik Bunga 49,5% dan Skenario 27 Oktober
+- URL: https://chokdi.ano99.com/posts/fed-minutes-oktober-2026-bitcoin-86-ribu/
+- Tanggal: 2026-10-07
+- Tag: ["Crypto", "Bitcoin", "Fed", "Analisis", "Makro"]
+
+### Incredible ($59/bulan) vs Record-Replay Gratis: Cara AI Belajar dari Menonton Kamu Kerja
+- URL: https://chokdi.ano99.com/posts/incredible-59-dolar-vs-record-replay-gratis/
+- Tanggal: 2026-10-07
+- Tag: ["AI", "AI Agent", "Computer Use", "Open Source", "Automasi", "Record Replay"]
+
+### NEAR ETF NRR: ETF Crypto Pertama yang Dijual Sebagai Taruhan Agen AI
+- URL: https://chokdi.ano99.com/posts/near-etf-nrr-agen-ai/
+- Tanggal: 2026-10-07
+- Tag: ["Crypto", "NEAR Protocol", "ETF", "AI Agent", "On-Chain"]
+
+### Panel Internal Tanpa VPS: Cloudflare Worker 34 KB, Deploy 6 Detik
+- URL: https://chokdi.ano99.com/posts/panel-internal-tanpa-vps-cloudflare-worker/
+- Tanggal: 2026-10-07
+- Tag: ["Cloudflare", "Workers", "DevOps"]
+
+### Plugin SDK Hermes v0.21.5: Bikin Plugin Desktop Tanpa Build, Tanpa Clone Repo
+- URL: https://chokdi.ano99.com/posts/plugin-sdk-hermes-v0215-tanpa-build/
+- Tanggal: 2026-10-07
+- Tag: ["Hermes Agent", "AI", "Nous Research", "Plugin", "Developer", "Open Source"]
+
+### Watchdog Mati 28 Hari Tanpa Alarm: Bukan ssh, tapi Satu NULL
+- URL: https://chokdi.ano99.com/posts/watchdog-mati-28-hari-tanpa-alarm/
+- Tanggal: 2026-10-07
+- Tag: ["DevOps", "Cron", "SQLite", "Monitoring", "Otomasi"]
+
+### Halaman Status Server yang Bocor Peta: 27 IP dan Port SSH di Halaman Publik
+- URL: https://chokdi.ano99.com/posts/halaman-status-server-bocor-topologi/
+- Tanggal: 2026-10-06
+- Tag: ["Keamanan", "Server", "DevOps", "Tips"]
+
+### Hermes Agent Update Lama Bisa Makan 40 Menit — Ini Cara Cek Versi Sebelum Nekat Update
+- URL: https://chokdi.ano99.com/posts/hermes-update-lama-40-menit/
+- Tanggal: 2026-10-06
+- Tag: ["Hermes Agent", "AI Agent", "Self-Hosted", "Tutorial", "Open Source"]
+
+### IP-KVM: Jalur Terakhir Saat Server Hang Total
+- URL: https://chokdi.ano99.com/posts/ip-kvm-jalur-terakhir-server-hang/
+- Tanggal: 2026-10-06
+- Tag: ["IP-KVM", "Tailscale", "Homelab", "Remote Access", "Tips"]
+
+### Satu .isoformat() Bikin 143 Warning Sehari — Datanya Ternyata Selamat
+- URL: https://chokdi.ano99.com/posts/isoformat-bikin-143-warning-sehari/
+- Tanggal: 2026-10-06
+- Tag: ["Debugging", "Python", "Hermes", "Tip & Trik"]
+
+### NYSE & OKX Bikin Saham AS Bisa Ditrading 24/7 On-Chain
+- URL: https://chokdi.ano99.com/posts/okx-ice-saham-as-tokenized-24-7-on-chain/
+- Tanggal: 2026-10-06
+- Tag: ["Crypto", "Tokenisasi", "OKX", "Regulasi", "RWA"]
+
+### OpenAI DevDay 2026: Era Agen AI \"Selalu Nyala\" Dimulai — Apa Artinya Buat Kamu?
+- URL: https://chokdi.ano99.com/posts/openai-devday-2026-agen-selalu-nyala/
+- Tanggal: 2026-10-06
+- Tag: ["AI", "OpenAI", "Agent", "DevDay", "Teknologi"]
+
+### AGENTS.md vs GEMINI.md vs CLAUDE.md: Cara Ngunci Agent AI Biar Kerjaannya Nggak Melenceng
+- URL: https://chokdi.ano99.com/posts/agents-md-vs-gemini-md-vs-claude-md/
+- Tanggal: 2026-10-05
+- Tag: ["AI Agent", "Hermes", "Tutorial", "Produktivitas"]
+
+### Bot Telegram: Cara Kirim Notif ke Topic Tertentu di Grup Forum
+- URL: https://chokdi.ano99.com/posts/bot-telegram-notif-per-topic-grup-forum/
+- Tanggal: 2026-10-05
+- Tag: ["Telegram", "Bot API", "Tutorial"]
+
+### Firecrawl: Tool Web Data untuk Agent AI, 93% Lebih Hemat Token
+- URL: https://chokdi.ano99.com/posts/firecrawl-web-data-agent-ai/
+- Tanggal: 2026-10-05
+- Tag: ["AI", "Agent", "Tutorial", "Web Scraping"]
+
+### Web Search Hermes Agent Kini Gratis & Ngebut: Perplexity Fast Search 160 ms
+- URL: https://chokdi.ano99.com/posts/hermes-fast-search-perplexity-gratis/
+- Tanggal: 2026-10-05
+- Tag: ["AI", "Hermes Agent", "Perplexity", "Open Source", "Tutorial"]
+
+### Marker Konflik Git Nyasar ke Branch Main: 1 File Rusak, 3 Lapis Pencegahan
+- URL: https://chokdi.ano99.com/posts/marker-konflik-git-nyasar-produksi/
+- Tanggal: 2026-10-05
+- Tag: ["Git", "DevOps", "Otomasi", "Tips"]
+
+### OpenClaw 2026.9.8: GPT-6.1 Sol Masuk, Balasan Antar-Agent Tak Hilang Lagi
+- URL: https://chokdi.ano99.com/posts/openclaw-202698-gpt61-sol/
+- Tanggal: 2026-10-05
+- Tag: ["OpenClaw", "AI Agent", "Update", "GPT-6.1", "Self-Hosted"]
+
+### Repo 824 Bintang, Tapi Isinya Cuma Starter Kit — dan Skill Desain 7.455 Bintang di Baliknya
+- URL: https://chokdi.ano99.com/posts/repo-824-bintang-isinya-starter-kit/
+- Tanggal: 2026-10-05
+- Tag: ["AI", "Desain", "Skill", "OpenSource", "CMS"]
+
+### scrcpy 5.0: Mirror Android ke PC, CPU Turun 10x Berkat Hardware Decoding
+- URL: https://chokdi.ano99.com/posts/scrcpy-5-0-hardware-decoding-android/
+- Tanggal: 2026-10-05
+- Tag: ["Android", "Tutorial", "Open Source"]
+
+### Bitcoin ETF Raup $6,3 Miliar di Q3 — Tapi Sepanjang 2026 Cuma Naik $985 Juta
+- URL: https://chokdi.ano99.com/posts/bitcoin-etf-q3-2026-tahunannya-cuma-985-juta/
+- Tanggal: 2026-10-04
+- Tag: ["Crypto", "Bitcoin", "ETF", "Analisis", "Q3 2026"]
+
+### Berhenti Taruh API Key di .env: Pusat Kunci untuk Banyak Bot
+- URL: https://chokdi.ano99.com/posts/bitwarden-secrets-manager-untuk-bot/
+- Tanggal: 2026-10-04
+- Tag: ["DevOps", "Keamanan", "API", "Agent", "Bitwarden"]
+
+### Cara Ganti Foto Profil Bot Telegram dari Terminal (Bot API 9.4+)
+- URL: https://chokdi.ano99.com/posts/foto-profil-bot-telegram-via-api/
+- Tanggal: 2026-10-04
+- Tag: ["Telegram", "Bot", "API", "Tutorial"]
+
+### NanoClaw: Cara Isolasi Agent AI Satu Container per Sesi
+- URL: https://chokdi.ano99.com/posts/nanoclaw-isolasi-agent-container-docker/
+- Tanggal: 2026-10-04
+- Tag: ["AI Agent", "Docker", "Keamanan"]
+
+### OpenClaw Enterprise Digratiskan: Microsoft Bikin Autopilot di Atasnya
+- URL: https://chokdi.ano99.com/posts/openclaw-enterprise-gratis-agent-perusahaan/
+- Tanggal: 2026-10-04
+- Tag: ["OpenClaw", "AI", "Self-Hosted", "Enterprise", "Microsoft"]
+
+### 37% Skill Agen AI Punya Celah Keamanan — Skill Itu Warisan Izin Penuh
+- URL: https://chokdi.ano99.com/posts/skill-agen-celah-keamanan-37-persen/
+- Tanggal: 2026-10-04
+- Tag: ["AI Agent", "Keamanan", "OpenClaw", "Hermes Agent", "Prompt Injection"]
+
+### Deploy 3 Agent AI Sekaligus di Docker: 4 Jebakan Compose yang Nyaris Hapus Network Produksi
+- URL: https://chokdi.ano99.com/posts/deploy-3-agent-docker-jebakan-compose/
+- Tanggal: 2026-10-03
+- Tag: ["Docker", "Hermes Agent", "DevOps", "Tutorial"]
+
+### Microsoft Bikin Autopilot di Atas OpenClaw — 12 Kontributor Balik ke Open Source
+- URL: https://chokdi.ano99.com/posts/microsoft-autopilot-dibangun-di-atas-openclaw/
+- Tanggal: 2026-10-03
+- Tag: ["OpenClaw", "Microsoft", "AI Agent", "Open Source"]
+
+### Kesalahan Terbesar OpenClaw: SQLite dengan Akses Sync
+- URL: https://chokdi.ano99.com/posts/openclaw-sqlite-sync-db-async/
+- Tanggal: 2026-10-03
+- Tag: ["SQLite", "AI Agent", "OpenClaw", "Database", "Arsitektur"]
+
+### Bahaya `set -e` di Script Cron: 1 Item Hilang, 19 Skill Ikut Tumbang
+- URL: https://chokdi.ano99.com/posts/set-e-bikin-cron-mati-senyap/
+- Tanggal: 2026-10-03
+- Tag: ["Bash", "Cron", "DevOps", "Otomasi", "Tips"]
+
+### Tagihan API Naik 10x? Ini Cara Kami Melacak Penyebabnya
+- URL: https://chokdi.ano99.com/posts/tagihan-api-naik-10x-lacak-penyebabnya/
+- Tanggal: 2026-10-03
+- Tag: ["API", "Monitoring", "Cron", "Web3", "Tips"]
+
+### Uptober yang Bikin Bear Kejebak: Bitcoin di $85 Ribu dan $831 Juta Short Terpanggang
+- URL: https://chokdi.ano99.com/posts/uptober-bear-kejebak-bitcoin-85-ribu/
+- Tanggal: 2026-10-03
+- Tag: ["Crypto", "Bitcoin", "Analisis", "Bear Market"]
+
+### Agent Butuh Komputernya Sendiri: Clef, OpenMuse, dan Pergeseran Infrastruktur AI
+- URL: https://chokdi.ano99.com/posts/agent-butuh-komputernya-sendiri/
+- Tanggal: 2026-10-02
+- Tag: ["AI Agent", "Cloudflare", "Open Source", "Arsitektur", "Infrastruktur"]
+
+### Setiap Agent Punya Database Sendiri: Pelajaran dari 7 Produk Postgres dalam 30 Hari
+- URL: https://chokdi.ano99.com/posts/agent-database-sendiri-branch-postgres/
+- Tanggal: 2026-10-02
+- Tag: ["PostgreSQL", "AI Agent", "DevOps", "Database", "Open Source"]
+
+### API Key Ada di .env Tapi Dashboard Bilang Belum Pernah Dipakai
+- URL: https://chokdi.ano99.com/posts/api-key-ada-dashboard-kosong/
+- Tanggal: 2026-10-02
+- Tag: ["AI", "DevOps", "API", "Troubleshooting", "Agent"]
+
+### Citigroup Naikkan Target Bitcoin ke $113.000: Uptober Dimulai dengan Angka Nyata
+- URL: https://chokdi.ano99.com/posts/citigroup-target-bitcoin-113000-uptober-2026/
+- Tanggal: 2026-10-02
+- Tag: ["Bitcoin", "Crypto", "ETF", "Citigroup", "Uptober"]
+
+### OpenClaw Enterprise Gratis MIT: Microsoft Autopilot Jalan di Atas OpenClaw
+- URL: https://chokdi.ano99.com/posts/openclaw-enterprise-gratis-mit/
+- Tanggal: 2026-10-02
+- Tag: ["OpenClaw", "AI Agent", "Enterprise", "Self-Host", "Microsoft"]
+
+### Pelacak Klik Sendiri: Atribusi Iklan Tanpa Vendor (Panduan 2026)
+- URL: https://chokdi.ano99.com/posts/pelacak-klik-sendiri-atribusi-iklan/
+- Tanggal: 2026-10-02
+- Tag: ["Atribusi", "Marketing", "Telegram", "Landing Page"]
+
+### Token Unlock Oktober 2026: $470 Juta Suplai Baru Siap Masuk Pasar
+- URL: https://chokdi.ano99.com/posts/token-unlock-oktober-2026-470-juta/
+- Tanggal: 2026-10-02
+- Tag: ["Crypto", "Token Unlock", "Altcoin", "DeFi", "Bitcoin"]
+
+### VACUUM SQLite di Database Hidup: Kenapa Selalu Ditolak & Cara Benar Pakai VACUUM INTO
+- URL: https://chokdi.ano99.com/posts/vacuum-sqlite-database-hidup/
+- Tanggal: 2026-10-02
+- Tag: ["SQLite", "Database", "DevOps", "Cron", "Monitoring"]
+
+### Banner Judi dari AI Gratis: Hitung Kuota Neuron Sebelum Kebablasan
+- URL: https://chokdi.ano99.com/posts/banner-judi-ai-gratis-kuota-neuron/
+- Tanggal: 2026-10-01
+- Tag: ["AI", "Banner", "Cloudflare", "Judi", "Otomasi"]
+
+### Bot Telegram Diam Setelah Update: 3 Penyebab 409 \"Conflict\
+- URL: https://chokdi.ano99.com/posts/bot-telegram-409-conflict-getupdates/
+- Tanggal: 2026-10-01
+- Tag: ["Telegram", "Hermes Agent", "Bot", "Troubleshooting"]
+
+### CS Multi-Brand Tanpa Langganan: Chatwoot Self-Host + Form Pra-Chat
+- URL: https://chokdi.ano99.com/posts/chatwoot-selfhost-cs-multibrand/
+- Tanggal: 2026-10-01
+- Tag: ["Chatwoot", "Self-Host", "Customer Service", "Cloudflare Tunnel", "Otomasi"]
+
+### Landing Page Judi Modern: Container Query, Popover API, dan Cuma 8 Baris JavaScript
+- URL: https://chokdi.ano99.com/posts/landing-page-judi-modern-tanpa-js/
+- Tanggal: 2026-10-01
+- Tag: ["Landing Page", "CSS", "Frontend", "Web Modern"]
+
+### Subagent Delegation: Cara Satu Agent AI Jadi Tim (Hermes vs OpenClaw)
+- URL: https://chokdi.ano99.com/posts/subagent-delegation-hermes-openclaw/
+- Tanggal: 2026-10-01
+- Tag: ["AI", "Agent", "Hermes", "OpenClaw", "Tutorial"]
+
+### Uptober 2026: Bitcoin di $83.500, EMA Cross Melawan Long Flush $4,35 Miliar
+- URL: https://chokdi.ano99.com/posts/uptober-2026-ema-cross-vs-long-flush/
+- Tanggal: 2026-10-01
+- Tag: ["Crypto", "Bitcoin", "Analisis", "Uptober"]
+
+### Atribusi Iklan Sendiri: Tahu Klik Mana yang Jadi Closing, Tanpa Bayar Vendor
+- URL: https://chokdi.ano99.com/posts/atribusi-iklan-tanpa-vendor/
+- Tanggal: 2026-09-30
+- Tag: ["Marketing", "Tracking", "Iklan"]
+
+### Cloudflare 1010: Bukan API Key Kamu yang Rusak — User-Agent Python yang Diblokir
+- URL: https://chokdi.ano99.com/posts/cloudflare-1010-bukan-api-key-rusak/
+- Tanggal: 2026-09-30
+- Tag: ["DevOps", "Cloudflare", "Debugging", "Python"]
+
+### ETF Bitcoin 2026 Balik Positif: $2,4 Miliar Sepekan, Tapi Ada Jebakan di Baliknya
+- URL: https://chokdi.ano99.com/posts/etf-bitcoin-2026-balik-positif-jebakan/
+- Tanggal: 2026-09-30
+- Tag: ["Crypto", "Bitcoin", "ETF", "Analisis"]
+
+### OpenClaw 2026.9.5: Bikin Tim Agen 4 Peran Cuma Lewat Satu Perintah
+- URL: https://chokdi.ano99.com/posts/openclaw-tim-4-peran-sep-2026/
+- Tanggal: 2026-09-30
+- Tag: ["OpenClaw", "AI Agent", "Multi-Agent", "Tutorial"]
+
+### Kanban untuk Agent AI: Kenapa Chat Saja Tidak Cukup
+- URL: https://chokdi.ano99.com/posts/papan-tugas-agent-ai-kanban/
+- Tanggal: 2026-09-30
+- Tag: ["AI Agent", "Kanban", "Otomasi", "Hermes Agent", "Workflow"]
+
+### Sign in with ChatGPT: OpenAI Buka Langganan ChatGPT ke OpenClaw & Hermes Agent
+- URL: https://chokdi.ano99.com/posts/signin-with-chatgpt-openclaw-hermes/
+- Tanggal: 2026-09-30
+- Tag: ["AI", "OpenClaw", "Hermes Agent", "OpenAI", "ChatGPT"]
+
+### 2 Bulan, 13 Rilis Hermes Agent: Kenapa Agent AI Sekarang Butuh Tim, bukan Robot Pintar
+- URL: https://chokdi.ano99.com/posts/2-bulan-13-rilis-hermes-agent/
+- Tanggal: 2026-09-29
+- Tag: ["AI", "Hermes Agent", "Open Source", "Multi-Agent", "Agent AI"]
+
+### 7 Bug Ditemukan Sebelum CMS Ini Bisa Login
+- URL: https://chokdi.ano99.com/posts/7-bug-ditemukan-sebelum-cms-bisa-login/
+- Tanggal: 2026-09-29
+- Tag: ["Cloudflare", "CMS", "Email", "Tutorial", "AI"]
+
+### Dua Vault, Satu Clone Mati: Kenapa Agent AI-mu Baca Data 5 Hari Basi
+- URL: https://chokdi.ano99.com/posts/dua-vault-agent-baca-data-basi/
+- Tanggal: 2026-09-29
+- Tag: ["AI Agent", "Knowledge Base", "Git", "Monitoring", "Hermes Agent"]
+
+### Heartbeat Push vs Poll: Monitoring Server di Balik NAT
+- URL: https://chokdi.ano99.com/posts/heartbeat-push-vs-poll-monitoring-nat/
+- Tanggal: 2026-09-29
+- Tag: ["Monitoring", "Infrastruktur", "DevOps", "Arsitektur"]
+
+### Kolam 491 Skill, 2 Bug yang Tak Pernah Terlihat
+- URL: https://chokdi.ano99.com/posts/kolam-skill-491-skill-2-bug-tak-terlihat/
+- Tanggal: 2026-09-29
+- Tag: ["AI", "Otomasi", "Tutorial", "Hermes"]
+
+### Notifikasi Gagal Itu Lebih Bahaya dari Server Mati — Pasang Dead Mans Switch
+- URL: https://chokdi.ano99.com/posts/notifikasi-gagal-senyap-dead-man-switch/
+- Tanggal: 2026-09-29
+- Tag: ["Monitoring", "Automation", "DevOps", "Cron"]
+
+### OpenClaw 2026.9.6: Cara Baru Melacak Siapa yang Bakar Token Agent AI Kamu
+- URL: https://chokdi.ano99.com/posts/openclaw-usage-30-hari-biaya-agent/
+- Tanggal: 2026-09-29
+- Tag: ["OpenClaw", "AI Agent", "Biaya", "Automation"]
+
+### Panduan Install EmDash di Domain Baru (Hemat 3 Jam)
+- URL: https://chokdi.ano99.com/posts/panduan-install-emdash-domain-baru/
+- Tanggal: 2026-09-29
+- Tag: ["Cloudflare", "CMS", "Tutorial", "Email", "AI"]
+
+### Stablecoin Lintas Negara Naik 77,5% — Indonesia Nomor 14 Dunia
+- URL: https://chokdi.ano99.com/posts/stablecoin-lintas-negara-naik-77-persen-adopsi-indonesia/
+- Tanggal: 2026-09-29
+- Tag: ["Crypto", "Stablecoin", "USDT", "On-Chain", "Indonesia"]
+
+### DDoS 1 Tbps Naik 519%: Cara Website Kecil Tetap Hidup Tanpa IP Publik
+- URL: https://chokdi.ano99.com/posts/ddos-1tbps-cf-tunnel-noip/
+- Tanggal: 2026-09-28
+- Tag: ["Cloudflare", "Keamanan", "VPS", "Self-Hosted", "Infrastruktur"]
+
+### Serangan DDoS 1 Tbps Naik 519% — Cara Website Kecil Tetap Hidup di 2026
+- URL: https://chokdi.ano99.com/posts/ddos-1tbps-naik-519-persen-2026/
+- Tanggal: 2026-09-28
+- Tag: ["Keamanan", "Cloudflare", "Anti-DDoS", "Infrastruktur", "VPS"]
+
+### Monitoring Bilang OK Padahal Rusak: 4 Kegagalan Senyap & Cara Menangkapnya
+- URL: https://chokdi.ano99.com/posts/kegagalan-senyap-monitoring-status-ok/
+- Tanggal: 2026-09-28
+- Tag: ["DevOps", "Monitoring", "SRE", "Otomasi"]
+
+### OpenClaw 2026.9.6: Update yang Gagal Akhirnya Bisa Diselamatkan
+- URL: https://chokdi.ano99.com/posts/openclaw-update-recovery-sep-2026/
+- Tanggal: 2026-09-28
+- Tag: ["OpenClaw", "AI Agent", "Update", "Automation"]
+
+### Backup PostgreSQL Sampai ke Detik: PITR + WAL Streaming dengan Databasus
+- URL: https://chokdi.ano99.com/posts/postgres-pitr-wal-streaming-databasus/
+- Tanggal: 2026-09-28
+- Tag: ["PostgreSQL", "Backup", "DevOps", "Self-Hosted"]
+
+### WAF Cloudflare Blokir 4 CVE Baru dalam Seminggu — Kenapa Server Kecil Wajib Peduli
+- URL: https://chokdi.ano99.com/posts/waf-cloudflare-emergency-cve-september-2026/
+- Tanggal: 2026-09-28
+- Tag: ["Cloudflare", "Keamanan", "WAF", "Self-Hosted", "Infrastruktur"]
+
+### 10 Proyek Memori AI untuk Agent — dan Mana yang Benar-Benar Dipakai
+- URL: https://chokdi.ano99.com/posts/10-proyek-memori-ai-agent-benchmark/
+- Tanggal: 2026-09-27
+- Tag: ["AI", "Agent Memory", "Open Source", "Benchmark", "Knowledge Graph"]
+
+### Agent AI Kamu Bukan Lupa — Catatanmu yang Tidak Punya Jalur
+- URL: https://chokdi.ano99.com/posts/agent-ai-lupa-catatan-brain-vault/
+- Tanggal: 2026-09-27
+- Tag: ["AI Agent", "Knowledge Base", "Obsidian", "Hermes Agent", "Second Brain"]
+
+### 403 di Funnel Judi: Cloudflare Challenge atau Situs Benar-benar Mati?
+- URL: https://chokdi.ano99.com/posts/funnel-403-cloudflare-challenge-vs-mati/
+- Tanggal: 2026-09-27
+- Tag: ["Landing Page", "Cloudflare", "Monitoring", "DevOps"]
+
+### Hermes Agent Plugin: Pasang dari Katalog, Langsung Aktif Tanpa Restart Gateway
+- URL: https://chokdi.ano99.com/posts/hermes-plugin-katalog-connectors-2026/
+- Tanggal: 2026-09-27
+- Tag: ["Hermes Agent", "Plugin", "AI Agent", "MCP", "Self-Hosted", "Update"]
+
+### llms.txt: Bikin Blog Dibaca AI Agent, Bukan Cuma Googlebot
+- URL: https://chokdi.ano99.com/posts/llms-txt-bikin-blog-dibaca-ai-agent/
+- Tanggal: 2026-09-27
+- Tag: ["AI Agent", "SEO", "Tutorial", "Cloudflare"]
+
+### MiniMax Code + BYOK 9router: Coding Agent Gratis dengan Model Sendiri
+- URL: https://chokdi.ano99.com/posts/minimax-code-byok-gratis/
+- Tanggal: 2026-09-27
+- Tag: ["AI", "Coding Agent", "BYOK", "Tutorial", "MiniMax"]
+
+### OpenClaw September 2026: Update Tanpa Downtime, tapi Ada Jebakan Schema 21
+- URL: https://chokdi.ano99.com/posts/openclaw-update-tanpa-downtime-sep-2026/
+- Tanggal: 2026-09-27
+- Tag: ["OpenClaw", "AI Agent", "Update", "Self-Hosted", "Reliability"]
+
+### Deadline SEC 27 September 2026: Opsi ETF Crypto Segera Bebas, Ini Dampaknya
+- URL: https://chokdi.ano99.com/posts/sec-etf-options-27-september-2026/
+- Tanggal: 2026-09-27
+- Tag: ["Crypto", "ETF", "Bitcoin", "Regulasi", "SEC"]
+
+### Komari: Monitor Server Ringan 6.255 Bintang, Tapi Agent-nya Juga Remote Shell
+- URL: https://chokdi.ano99.com/posts/komari-monitor-server-jebakan/
+- Tanggal: 2026-09-26
+- Tag: ["Server", "Monitoring", "Self-Hosted", "Keamanan"]
+
+### Link Alternatif atau Situs Tiruan? Cara Cek Domain Sebelum Login
+- URL: https://chokdi.ano99.com/posts/link-alternatif-vs-situs-tiruan-judi-2026/
+- Tanggal: 2026-09-26
+- Tag: ["Link Alternatif", "Phishing", "Keamanan Akun", "Edukasi Judi", "Komdigi 2026"]
+
+### OpenClaw 2026.9.6: Backup Terjadwal + Restart Recovery, Kerjaan Agent Gak Hilang Lagi
+- URL: https://chokdi.ano99.com/posts/openclaw-202696-backup-decision-models/
+- Tanggal: 2026-09-26
+- Tag: ["OpenClaw", "AI Agent", "Backup", "Self-Hosted", "Tutorial"]
+
+### OpenClaw Kampanye Performa September 2026: 1.517 PR Perbaiki Gateway yang Makan CPU
+- URL: https://chokdi.ano99.com/posts/openclaw-perf-september-2026/
+- Tanggal: 2026-09-26
+- Tag: ["OpenClaw", "AI Agent", "Self-Host", "Performance", "VPS"]
+
+### Server Hidup tapi Internet Mati: Jebakan Exit Node Tailscale Tanpa IP Masquerading
+- URL: https://chokdi.ano99.com/posts/server-hidup-internet-mati-exit-node/
+- Tanggal: 2026-09-26
+- Tag: ["Jaringan", "Tailscale", "DevOps", "Tutorial"]
+
+### Update Agent AI Tanpa Drama: Atomic Update & Restart Recovery ala OpenClaw 2026.9.6
+- URL: https://chokdi.ano99.com/posts/update-agent-ai-restart-recovery-openclaw-2026-9-6/
+- Tanggal: 2026-09-26
+- Tag: ["AI", "OpenClaw", "Hermes Agent", "Self-Hosted", "DevOps"]
+
+### 9Router: Satu Endpoint untuk 40+ Provider AI, Hemat Token 20-40%
+- URL: https://chokdi.ano99.com/posts/9router-satu-endpoint-40-provider-ai/
+- Tanggal: 2026-09-25
+- Tag: ["AI", "LLM", "DevOps", "Otomasi"]
+
+### AMP 2026: Masih Berguna untuk Landing Page Judi? Aturan Wajib & 5 Jebakan Produksi
+- URL: https://chokdi.ano99.com/posts/amp-landing-page-judi-2026/
+- Tanggal: 2026-09-25
+- Tag: ["AMP", "Landing Page", "Judi", "SEO", "Performance"]
+
+### Opsi Bitcoin $16 Miliar Jatuh Tempo Hari Ini: Kenapa Harga Bisa Liar Setelah Jam 3 Sore WIB
+- URL: https://chokdi.ano99.com/posts/bitcoin-opsi-16-miliar-expiry/
+- Tanggal: 2026-09-25
+- Tag: ["Kripto", "Bitcoin", "Ethereum", "Deribit", "Opsi", "ETF", "On-Chain", "XRP"]
+
+### Bonus Rollingan vs Cashback: Hitungan Jujur, Mana yang Lebih Untung?
+- URL: https://chokdi.ano99.com/posts/bonus-rollingan-vs-cashback-slot-2026/
+- Tanggal: 2026-09-25
+- Tag: ["Bonus Rollingan", "Cashback Slot", "Turnover", "Edukasi Judi", "Promo Slot 2026"]
+
+### Hermes Agent v0.21.5: 460 PR dan 1.610 Commit dalam 3 Hari 🔥
+- URL: https://chokdi.ano99.com/posts/hermes-v0215-460-pr/
+- Tanggal: 2026-09-25
+- Tag: ["AI", "Hermes Agent", "Open Source", "Agent AI"]
+
+### Solana September 2026: ETF $1,47 Miliar, Disinflasi 30%, dan 76% Transaksi Agen AI
+- URL: https://chokdi.ano99.com/posts/solana-september-2026-etf-disinflasi-x402/
+- Tanggal: 2026-09-25
+- Tag: ["Solana", "Crypto", "AI Agent", "ETF", "On-Chain", "2026"]
+
+### Audit Konversi Landing Page Judi: 144 Tombol Mati Bikin Trafik Terbuang
+- URL: https://chokdi.ano99.com/posts/audit-konversi-lp-judi-tombol-mati/
+- Tanggal: 2026-09-24
+- Tag: ["Landing Page", "Konversi", "Judi", "QA", "Analytics"]
+
+### Claude Opus 5.5 vs GPT-6 Sol: 10 Tes Nyata, Ini Pemenangnya
+- URL: https://chokdi.ano99.com/posts/claude-opus-55-vs-gpt-6-sol-10-tes-nyata/
+- Tanggal: 2026-09-24
+- Tag: ["AI", "Claude", "OpenAI", "Crypto", "Review"]
+
+### Glamsterdam Sepolia 6 Oktober 2026 — Gas Transfer ETH Turun 71%
+- URL: https://chokdi.ano99.com/posts/glamsterdam-sepolia-6-oktober-2026/
+- Tanggal: 2026-09-24
+- Tag: ["Crypto", "Ethereum", "Glamsterdam", "ePBS", "Layer 1"]
+
+### Konsolidasi Server ke Satu Provider Cloud: Hemat $52 per Bulan, Tapi Ada Satu Jebakan
+- URL: https://chokdi.ano99.com/posts/konsolidasi-server-satu-provider-cloud/
+- Tanggal: 2026-09-24
+- Tag: ["DevOps", "Cloud", "Backup", "Infrastruktur"]
+
+### RTP Slot 96% Bukan Jaminan Menang: Cara Baca RTP & Volatilitas yang Benar
+- URL: https://chokdi.ano99.com/posts/rtp-slot-volatilitas-cara-baca-2026/
+- Tanggal: 2026-09-24
+- Tag: ["RTP Slot", "Volatilitas Slot", "House Edge", "Edukasi Judi", "Slot Gacor 2026"]
+
+### Solana Alpenglow Masuk Testnet: Finality 13 Detik Jadi 0,15 Detik, Lanjut Tantang Ethereum
+- URL: https://chokdi.ano99.com/posts/solana-alpenglow-150ms-flippening/
+- Tanggal: 2026-09-24
+- Tag: ["Crypto", "Solana", "Alpenglow", "Ethereum", "DeFi", "On-Chain"]
+
+### Bitcoin Tembus $87 Ribu: Streak 3 Bulan Pertama Sejak 2012 + Reserve Bill Lolos Komite
+- URL: https://chokdi.ano99.com/posts/bitcoin-87-ribu-streak-2012-reserve-bill/
+- Tanggal: 2026-09-23
+- Tag: ["Crypto", "Bitcoin", "ETF", "Regulasi", "Market Update"]
+
+### Git Sync Cron Macet 12 Jam Tanpa Alarm: Anatomi Deadlock dan Obatnya
+- URL: https://chokdi.ano99.com/posts/git-sync-cron-macet-12-jam/
+- Tanggal: 2026-09-23
+- Tag: ["DevOps", "Git", "Cron", "Monitoring", "Otomasi"]
+
+### GPT-6 Sol & Luna Akhirnya Muncul di Picker Codex Hermes Agent
+- URL: https://chokdi.ano99.com/posts/hermes-codex-picker-gpt6-sol-luna/
+- Tanggal: 2026-09-23
+- Tag: ["Hermes Agent", "GPT-6", "Codex", "Update", "AI Agent"]
+
+### NetWatch: Monitor Jaringan Real-Time di Terminal, Tanpa Config
+- URL: https://chokdi.ano99.com/posts/netwatch-monitor-jaringan-terminal/
+- Tanggal: 2026-09-23
+- Tag: ["Networking", "Linux", "Tools", "Monitoring"]
+
+### Pajak Kripto Indonesia 2027: DJP Bisa Intip Data Exchange Kamu
+- URL: https://chokdi.ano99.com/posts/pajak-kripto-indonesia-carf-2026/
+- Tanggal: 2026-09-23
+- Tag: ["Crypto", "Pajak", "Indonesia", "Regulasi"]
+
+### Shadowsocks di Router GL.iNet: 1 Proxy SOCKS5 untuk Seluruh LAN 🛰️
+- URL: https://chokdi.ano99.com/posts/shadowsocks-router-glinet/
+- Tanggal: 2026-09-23
+- Tag: ["Jaringan", "OpenWrt", "Proxy", "Tutorial", "GL.iNet"]
+
+### Apa Itu Mix Parlay? Panduan Cara Pasang & Hitung Odds 2026 (Lengkap)
+- URL: https://chokdi.ano99.com/posts/apa-itu-mix-parlay-cara-hitung-odds-2026/
+- Tanggal: 2026-09-22
+- Tag: ["Mix Parlay", "Parlay Bola", "Judi Bola", "Sportsbook", "Cara Hitung Odds"]
+
+### Audit SEO Landing Page Judi: 12 Titik Rawan yang Bikin Halaman Nggak Kebaca Google
+- URL: https://chokdi.ano99.com/posts/audit-seo-landing-page-judi-2026/
+- Tanggal: 2026-09-22
+- Tag: ["SEO", "Landing Page", "Judi", "GEO", "Core Web Vitals"]
+
+### Hermes Agent v0.21.4 Rilis: 5.173 Commit dalam 7 Hari
+- URL: https://chokdi.ano99.com/posts/hermes-v0214-5173-commit/
+- Tanggal: 2026-09-22
+- Tag: ["Hermes Agent", "AI Agent", "Update", "Nous Research", "Self-Host"]
+
+### Hermes Agent v0.21.4 + OpenClaw 2026.9.5: Instal Plugin Tanpa Restart Gateway
+- URL: https://chokdi.ano99.com/posts/hermes-v0214-openclaw-202695-update-agent/
+- Tanggal: 2026-09-22
+- Tag: ["AI Agent", "Hermes Agent", "OpenClaw", "Update", "Self-Hosted"]
+
+### WaterCrawl: Crawler Self-Host Buat AI Agent, Deep-Crawl Satu Situs Jadi Data Siap-LLM
+- URL: https://chokdi.ano99.com/posts/watercrawl-crawler-selfhost-ai-agent/
+- Tanggal: 2026-09-22
+- Tag: ["AI", "Self-Host", "Crawler", "Tutorial"]
+
+### Zcash Tembus $1.000: Koin Privasi Paling Panas 2026
+- URL: https://chokdi.ano99.com/posts/zcash-tembus-1000-koin-privasi-2026/
+- Tanggal: 2026-09-22
+- Tag: ["Crypto", "Zcash", "Privacy", "Altcoin", "On-Chain"]
+
+### CLARITY Act Gagal di Senat: Bitcoin Sempat Jeblok ke Bawah $75 Ribu, Kenapa Sekarang Balik Tenang?
+- URL: https://chokdi.ano99.com/posts/clarity-act-gagal-bitcoin-75-ribu/
+- Tanggal: 2026-09-21
+- Tag: ["Crypto", "Bitcoin", "Regulasi", "CLARITY Act", "Analisis"]
+
+### LLM Lokal 35B di Mac mini: Kenapa Gambar Gagal & Cara Benerin Vision-nya 👁️
+- URL: https://chokdi.ano99.com/posts/llm-lokal-mac-mini-vision-mmproj/
+- Tanggal: 2026-09-21
+- Tag: ["AI", "LLM Lokal", "Tutorial", "Hermes"]
+
+### Otomasi Berbasis Lokasi: Bikin Bot, Rumah & HP Nyala Sendiri Begitu Kamu Sampai
+- URL: https://chokdi.ano99.com/posts/otomasi-berbasis-lokasi-geofence/
+- Tanggal: 2026-09-21
+- Tag: ["Otomasi", "Geofencing", "Cron", "Smart Home"]
+
+### Pasar Pinjaman Crypto Turun 3 Kuartal Berturut-turut, Tapi Kenapa Ini Kabar Bagus?
+- URL: https://chokdi.ano99.com/posts/pinjam-crypto-q2-2026/
+- Tanggal: 2026-09-21
+- Tag: ["Crypto", "DeFi", "Stablecoin", "Analisis"]
+
+### SEC Buka Jalan Saham Tokenisasi — Ethereum Naik 6%, Kenapa Ini Penting buat Kamu
+- URL: https://chokdi.ano99.com/posts/sec-buka-jalan-saham-tokenisasi-eth-naik-6-persen/
+- Tanggal: 2026-09-21
+- Tag: ["Crypto", "Ethereum", "Bitcoin", "Regulasi", "DeFi", "Investasi"]
+
+### Tailscale Webhook ke Telegram: Alarm Tailnet + Jebakan HMAC yang Bikin Signature Valid Ditolak
+- URL: https://chokdi.ano99.com/posts/tailscale-webhook-alarm-telegram/
+- Tanggal: 2026-09-21
+- Tag: ["Tailscale", "Tutorial", "Monitoring", "Keamanan", "Otomasi"]
+
+### Bitcoin Balik ke $81 Ribu: ETF Sedot $433 Juta Setelah CLARITY Act Mati di Senat
+- URL: https://chokdi.ano99.com/posts/bitcoin-81-ribu-etf-433-juta-clarity-act-gagal/
+- Tanggal: 2026-09-20
+- Tag: ["Kripto", "Bitcoin", "ETF", "Regulasi", "On-Chain", "CLARITY Act"]
+
+### Hermes Agent Bisa Baca Database SQLite Sendiri (19-Sep-2026)
+- URL: https://chokdi.ano99.com/posts/hermes-agent-baca-sqlite-19-sep-2026/
+- Tanggal: 2026-09-20
+- Tag: ["Hermes Agent", "AI Agent", "Tools", "Update"]
+
+### JEV Ultrafast: Browser Agent Tanpa Screenshot, 1 Request per Langkah
+- URL: https://chokdi.ano99.com/posts/jev-ultrafast-browser-agent-tanpa-screenshot/
+- Tanggal: 2026-09-20
+- Tag: ["AI Agent", "Browser Automation", "Open Source", "Docker"]
+
+### OpenClaw 2026.9.5: Update Anti-Mati — Kenapa Update Selalu Bikin Agent Down
+- URL: https://chokdi.ano99.com/posts/openclaw-2026-9-5-atomic-updates/
+- Tanggal: 2026-09-20
+- Tag: ["OpenClaw", "AI Agent", "Self-Host", "Update"]
+
+### SearXNG: Mesin Pencari Self-Host Gratis untuk Bot AI, Tanpa API Key
+- URL: https://chokdi.ano99.com/posts/searxng-mesin-pencari-self-host-untuk-ai-agent/
+- Tanggal: 2026-09-20
+- Tag: ["AI", "Self-Host", "Tools"]
+
+### Self-Host mem0 di VPS: 9 Jebakan yang Bikin Dashboard Blank
+- URL: https://chokdi.ano99.com/posts/self-host-mem0-jebakan/
+- Tanggal: 2026-09-20
+- Tag: ["mem0", "Self-Host", "AI Agent", "Docker", "Memory"]
+
+### Alarm Palsu Bikin Alarm Asli Diabaikan: 3 Kasus Nyata & Cara Benerinnya
+- URL: https://chokdi.ano99.com/posts/alarm-palsu-bikin-alarm-asli-diabaikan/
+- Tanggal: 2026-09-19
+- Tag: ["DevOps", "Monitoring", "SRE", "Otomasi"]
+
+### OpenBot vs Memoh vs Hermes vs OpenClaw: Mana yang Cocok Buat Kamu?
+- URL: https://chokdi.ano99.com/posts/openbot-vs-memoh-hermes-openclaw/
+- Tanggal: 2026-09-19
+- Tag: ["AI Agent", "OpenBot", "Hermes", "OpenClaw", "Memoh", "Firecracker"]
+
+### OpenClaw 2026.9.4: Obrolan Lama Jadi Skill, Kamu yang Pegang Kendali 🦞
+- URL: https://chokdi.ano99.com/posts/openclaw-2026-9-4-skill-workshop/
+- Tanggal: 2026-09-19
+- Tag: ["AI Agent", "OpenClaw", "Skill", "Nous Research", "Hermes Agent"]
+
+### OpenClaw 2026.9.4: Auto-Learn Skill, Agent Makin Pinter atau Makin Bahaya?
+- URL: https://chokdi.ano99.com/posts/openclaw-auto-learn-skill/
+- Tanggal: 2026-09-19
+- Tag: ["AI", "OpenClaw", "Agent", "Keamanan"]
+
+### Self-Host Riwayat Lokasi: Ganti Google Timeline dengan Dawarich
+- URL: https://chokdi.ano99.com/posts/self-host-riwayat-lokasi-dawarich/
+- Tanggal: 2026-09-19
+- Tag: ["Self-Hosted", "Privacy", "Docker"]
+
+### Separuh Artikel di Internet Sekarang Ditulis AI — Kita Tim yang Mana? 🐷
+- URL: https://chokdi.ano99.com/posts/separuh-artikel-internet-ditulis-ai-2026/
+- Tanggal: 2026-09-19
+- Tag: ["AI", "Konten", "Riset", "SEO"]
+
+### Audit Hermes Control Interface (HCI): 898 Bintang, 129 Endpoint — Aman Dipasang?
+- URL: https://chokdi.ano99.com/posts/audit-hermes-control-interface-hci/
+- Tanggal: 2026-09-18
+- Tag: ["Hermes", "Keamanan", "Self-Hosted"]
+
+### Fed Naikkan Bunga Pertama Sejak 2023: Bitcoin Tahan $78K, Zcash Malah Terbang 11%
+- URL: https://chokdi.ano99.com/posts/fed-naik-bunga-bitcoin-tahan-zcash-terbang/
+- Tanggal: 2026-09-18
+- Tag: ["Crypto", "Bitcoin", "Zcash", "Fed", "Altcoin", "On-Chain"]
+
+### Bug Klon Profil Hermes: Chrome Clone Nyangkut ke Browser Profil Sumber
+- URL: https://chokdi.ano99.com/posts/hermes-clone-all-browser-nyantol/
+- Tanggal: 2026-09-18
+- Tag: ["Hermes Agent", "AI Agent", "Keamanan", "Bot Mode"]
+
+### Hermes vs OpenClaw: Sistem Skill Belajar Sendiri — Bedanya di Mana?
+- URL: https://chokdi.ano99.com/posts/hermes-vs-openclaw-skill-belajar-sendiri/
+- Tanggal: 2026-09-18
+- Tag: ["AI Agent", "Hermes Agent", "OpenClaw", "Skill", "Nous Research"]
+
+### LiteLLM Kena Auth Bypass MCP (CVE-2026-59822) — Gateway AI Ternyata Control Plane ☠️
+- URL: https://chokdi.ano99.com/posts/litellm-cve-2026-59822-mcp-auth-bypass/
+- Tanggal: 2026-09-18
+- Tag: ["Keamanan", "AI", "LiteLLM", "MCP"]
+
+### MiMo V2.5 vs DeepSeek: 1,32 Miliar Token Gratis & 3 Salah Diagnosa
+- URL: https://chokdi.ano99.com/posts/mimo-v2-5-gratis-vs-deepseek-45/
+- Tanggal: 2026-09-18
+- Tag: ["AI", "Model", "Self-Hosted"]
+
 ### Benchmark AI Trading Agent: Kimi K3 Menang Tipis, DeepSeek Cuma 2 Order dari 3.150 Langkah
 - URL: https://chokdi.ano99.com/posts/ai-trading-agent-benchmark-kimi-k3/
 - Tanggal: 2026-09-17
@@ -29,6 +2654,11 @@
 - URL: https://chokdi.ano99.com/posts/openclaw-294-skill-dari-obrolan/
 - Tanggal: 2026-09-17
 - Tag: ["OpenClaw", "AI Agent", "Tutorial", "Self-Host", "Update"]
+
+### STT Bahasa Indonesia Terbaik 2026: Scribe Juara, 3 Jebakan yang Bikin Salah Dengar
+- URL: https://chokdi.ano99.com/posts/stt-bahasa-indonesia-terbaik-2026/
+- Tanggal: 2026-09-17
+- Tag: ["AI", "STT", "Speech to Text", "Tutorial"]
 
 ### CLARITY Act Diujung Tanduk: Senat Voting, Odds Anjlok 17%, Bitcoin ke $76 Ribu
 - URL: https://chokdi.ano99.com/posts/clarity-act-senat-vote-bitcoin-76-ribu/

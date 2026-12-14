@@ -1,10 +1,19 @@
 #!/usr/bin/env python3
-"""Generate llms.txt + llms-full.txt dari artikel Hugo chokdi-blog."""
+"""Generate llms.txt + llms-full.txt dari artikel Hugo chokdi-blog.
+
+Jalankan dari clone repo:
+
+    python3 gen_llms.py
+
+Path dihitung relatif ke letak script (content/posts + static di dalam repo),
+jadi tidak bergantung pada direktori kerja /opt/data/github-mirror atau /tmp.
+"""
 import os, re, glob, datetime
 
 BASE = "https://chokdi.ano99.com"
-POSTS_DIR = "/opt/data/github-mirror/chokdi-blog/content/posts"
-OUT = "/opt/data/github-mirror/chokdi-blog/static"
+ROOT = os.path.dirname(os.path.abspath(__file__))
+POSTS_DIR = os.path.join(ROOT, "content", "posts")
+OUT = os.path.join(ROOT, "static")
 
 def slug_from_path(p):
     return os.path.basename(p).replace(".md", "")
@@ -20,8 +29,24 @@ def parse_post(p):
                 meta[k.strip()] = v.strip().strip('"')
     return meta
 
+files = sorted(glob.glob(f"{POSTS_DIR}/*.md"))
+if not files:
+    raise SystemExit(f"ERROR: tidak ada post di {POSTS_DIR} — path salah?")
+
+# guard: jangan timpa kalau jumlah post tiba-tiba menyusut
+old_path = os.path.join(OUT, "llms.txt")
+if os.path.exists(old_path):
+    old_entries = sum(
+        1 for l in open(old_path)
+        if l.startswith("- [") and "/posts/" in l
+    )
+    if len(files) < old_entries:
+        raise SystemExit(
+            f"ERROR: post {len(files)} < entri lama {old_entries} — dibatalkan"
+        )
+
 posts = []
-for p in sorted(glob.glob(f"{POSTS_DIR}/*.md")):
+for p in files:
     meta = parse_post(p)
     title = meta.get("title", slug_from_path(p)).replace("'", "")
     slug = slug_from_path(p)
