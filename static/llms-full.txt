@@ -5,10 +5,40 @@
 - Semua artikel berbahasa Indonesia, gaya santai
 - Topik utama: AI agent, Hermes, memory AI, VPS/DevOps, crypto, DDoS
 
+### Asuransi Blackjack: 5,88% Itu Rata-rata, Bukan Angka Tetap
+- URL: https://chokdi.ano99.com/posts/asuransi-blackjack-5-88-persen-rata-rata-bukan-tetap/
+- Tanggal: 2026-12-16
+- Tag: ["Kasino", "Blackjack", "Asuransi", "House Edge", "Matematika Taruhan"]
+
+### Bingo 90: 15 Angka, Rata-rata Full House di Panggilan ke-85
+- URL: https://chokdi.ano99.com/posts/bingo-90-15-angka-full-house-panggilan-85/
+- Tanggal: 2026-12-15
+- Tag: ["Kasino", "Bingo", "Housie", "Matematika Taruhan", "Peluang"]
+
+### Blok Bitcoin Paling Ramai Sejak 2015, Fee-nya Cuma US$78
+- URL: https://chokdi.ano99.com/posts/blok-bitcoin-11423-transaksi-terbanyak-sejak-2015-fee-78-dolar/
+- Tanggal: 2026-12-15
+- Tag: ["Bitcoin", "Crypto", "On-Chain", "Runes", "Mining"]
+
+### Hermes Agent v1.0.4: 5 Tag Stabil dalam 6 Hari, 146 PR, 2 Tes CI Di-waive
+- URL: https://chokdi.ano99.com/posts/hermes-agent-104-146-pr-tes-ci-diwaive/
+- Tanggal: 2026-12-15
+- Tag: ["Hermes Agent", "Nous Research", "Rilis", "AI Agent", "Self-Host", "Update"]
+
 ### llms.txt Blog Ini Basi 89 Hari: 271 dari 796 Artikel
 - URL: https://chokdi.ano99.com/posts/llms-txt-basi-271-artikel-mirror-mati/
 - Tanggal: 2026-12-15
 - Tag: ["llms.txt", "AI Agent", "SEO", "Audit Blog", "Hugo"]
+
+### OpenClaw v2026.12.11: 164 PR, 67 Kontributor, dan `pairing approve` yang Kini Hanya Memberi Akses DM
+- URL: https://chokdi.ano99.com/posts/openclaw-v20261211-164-pr-pairing-approve-owner/
+- Tanggal: 2026-12-15
+- Tag: ["OpenClaw", "AI Agent", "Update", "Keamanan", "Self-Host"]
+
+### Qiu Qiu 4 Kartu: 20.475 Tangan, Peluang 9-9 Cuma 2,95%
+- URL: https://chokdi.ano99.com/posts/qiu-qiu-4-kartu-20475-tangan-peluang-9-9-2-95-persen/
+- Tanggal: 2026-12-15
+- Tag: ["Kasino", "Qiu Qiu", "Domino", "Matematika Taruhan", "Peluang"]
 
 ### Pintu Keluar Ethereum Mengular 26 Hari: 1,44 Juta ETH Antre Pulang, Pintu Masuk Cuma 383 Ribu
 - URL: https://chokdi.ano99.com/posts/antrean-keluar-ethereum-26-hari-glamsterdam/
