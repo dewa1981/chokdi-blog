@@ -35,6 +35,8 @@ Datanya CSV [football-data.co.uk](https://www.football-data.co.uk/englandm.php) 
 
 Sebaran nilainya juga tidak rata. Nilai yang paling sering muncul justru 40 — di 69 laga (18,2%) — lalu 20 (16,3%), 30 (14,7%), 50 (13,9%), dan 60 (10,0%). Artinya hasil paling umum adalah angka yang **kalah** di garis 40,5. Garis yang paling dekat ke 50-50 bukan 40,5, melainkan 35,5 (56,58%).
 
+Catatan hitungan: tabel di atas memakai skema paling sederhana, 10 per kuning + 25 per merah. Karena sebagian kartu merah adalah kuning kedua (resmi 35, bukan 45), rata-rata riilnya sekitar 39,4 dan P(over 40,5) turun tipis ke 37,9% — kesimpulannya tidak berubah.
+
 ## Garis 40,5 sebenarnya garis 45
 
 Karena poin hanya bisa 0, 5, 10, dan seterusnya, "over 40,5" berarti **45 atau lebih**. Konsekuensinya:
