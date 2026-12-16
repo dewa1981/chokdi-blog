@@ -5,6 +5,11 @@
 - Semua artikel berbahasa Indonesia, gaya santai
 - Topik utama: AI agent, Hermes, memory AI, VPS/DevOps, crypto, DDoS
 
+### 21+3: 1 Deck 13,30%, 8 Deck 2,74% — Selisih 4,8×
+- URL: https://chokdi.ano99.com/posts/21-plus-3-blackjack-1-deck-13-30-persen-8-deck-2-74-persen/
+- Tanggal: 2026-12-16
+- Tag: ["Kasino", "Blackjack", "Side Bet", "House Edge", "Matematika Taruhan"]
+
 ### Asuransi Blackjack: 5,88% Itu Rata-rata, Bukan Angka Tetap
 - URL: https://chokdi.ano99.com/posts/asuransi-blackjack-5-88-persen-rata-rata-bukan-tetap/
 - Tanggal: 2026-12-16
@@ -14,6 +19,11 @@
 - URL: https://chokdi.ano99.com/posts/bitcoin-43-646-dolar-106-likuidasi-759-juta/
 - Tanggal: 2026-12-16
 - Tag: ["Bitcoin", "Crypto", "Dolar", "Liquidasi", "Makro"]
+
+### Circle Pasang Tenggat 31 Maret 2027: Semua Kunci USDC Harus Tahan Kuantum
+- URL: https://chokdi.ano99.com/posts/circle-tenggat-31-maret-2027-usdc-tahan-kuantum/
+- Tanggal: 2026-12-16
+- Tag: ["Circle", "USDC", "Quantum", "Crypto", "Blockchain", "Keamanan"]
 
 ### OpenClaw v2026.12.12: 1.278 PR, Idle Compaction Nyalakan Ringkasan Otomatis di 150.000 Token
 - URL: https://chokdi.ano99.com/posts/openclaw-20261212-idle-compaction-1278-pr/
