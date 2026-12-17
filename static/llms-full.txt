@@ -5,6 +5,26 @@
 - Semua artikel berbahasa Indonesia, gaya santai
 - Topik utama: AI agent, Hermes, memory AI, VPS/DevOps, crypto, DDoS
 
+### Bitcoin Jatuh Lebih Keras dari Semua Altcoin — Pertama Kali dalam 3 Tahun
+- URL: https://chokdi.ano99.com/posts/bitcoin-kalah-dari-altcoin-3-tahun/
+- Tanggal: 2026-12-17
+- Tag: ["Bitcoin", "Crypto", "Altcoin", "Quantum", "ETF"]
+
+### Booking Points: Kuning 10, Merah 25 — Garis 40,5 Bukan 50-50
+- URL: https://chokdi.ano99.com/posts/booking-points-garis-405-bukan-50-50/
+- Tanggal: 2026-12-17
+- Tag: ["Sportsbook", "Booking Points", "Kartu", "Peluang", "Taruhan Bola"]
+
+### Buster Blackjack: dealer bust 28,6% tapi house edge 6,21%
+- URL: https://chokdi.ano99.com/posts/buster-blackjack-dealer-bust-28-6-persen-house-edge-6-21-persen/
+- Tanggal: 2026-12-17
+- Tag: ["Kasino", "Blackjack", "Side Bet", "House Edge", "Matematika Taruhan"]
+
+### Hermes Agent v1.0.5: 358 PR dalam 46 Jam, Mesin SSH Bernama Jadi Device Agent
+- URL: https://chokdi.ano99.com/posts/hermes-agent-v105-358-pr-46-jam-ssh-machines/
+- Tanggal: 2026-12-17
+- Tag: ["Hermes Agent", "Nous Research", "Rilis", "AI Agent", "Self-Host", "SSH"]
+
 ### 21+3: 1 Deck 13,30%, 8 Deck 2,74% — Selisih 4,8×
 - URL: https://chokdi.ano99.com/posts/21-plus-3-blackjack-1-deck-13-30-persen-8-deck-2-74-persen/
 - Tanggal: 2026-12-16
