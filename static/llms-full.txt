@@ -5,6 +5,11 @@
 - Semua artikel berbahasa Indonesia, gaya santai
 - Topik utama: AI agent, Hermes, memory AI, VPS/DevOps, crypto, DDoS
 
+### Big Road Baccarat: 35 Kolom per Sepatu, Streak 8 di 1 dari 4
+- URL: https://chokdi.ano99.com/posts/big-road-baccarat-35-kolom-1-dari-4-sepatu-streak-8/
+- Tanggal: 2026-12-17
+- Tag: ["Kasino", "Baccarat", "Big Road", "House Edge", "Matematika Taruhan"]
+
 ### Bitcoin Jatuh Lebih Keras dari Semua Altcoin — Pertama Kali dalam 3 Tahun
 - URL: https://chokdi.ano99.com/posts/bitcoin-kalah-dari-altcoin-3-tahun/
 - Tanggal: 2026-12-17
@@ -24,6 +29,11 @@
 - URL: https://chokdi.ano99.com/posts/hermes-agent-v105-358-pr-46-jam-ssh-machines/
 - Tanggal: 2026-12-17
 - Tag: ["Hermes Agent", "Nous Research", "Rilis", "AI Agent", "Self-Host", "SSH"]
+
+### OpenClaw v2026.12.14: 4 Variabel Yarn di .env Workspace Tak Dibaca Lagi — Pindahkan Sebelum Upgrade
+- URL: https://chokdi.ano99.com/posts/openclaw-20261214-yarn-env-pindah-sebelum-upgrade/
+- Tanggal: 2026-12-17
+- Tag: ["OpenClaw", "AI Agent", "Update", "Keamanan", "Self-Host"]
 
 ### 21+3: 1 Deck 13,30%, 8 Deck 2,74% — Selisih 4,8×
 - URL: https://chokdi.ano99.com/posts/21-plus-3-blackjack-1-deck-13-30-persen-8-deck-2-74-persen/
