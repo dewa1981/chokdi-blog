@@ -10,10 +10,20 @@
 - Tanggal: 2026-12-19
 - Tag: ["Bitcoin", "Crypto", "Bitcoin 2026", "BOJ", "ETF"]
 
+### Bitcoin US$44.900: Alamat Mega Whale Naik dari 81 ke 99
+- URL: https://chokdi.ano99.com/posts/bitcoin-mega-whale-99-alamat-desember-2026/
+- Tanggal: 2026-12-19
+- Tag: ["Bitcoin", "On-Chain", "Whale", "Crypto", "Desember 2026"]
+
 ### Double Chance: 1,30 Butuh 76,9% Menang — EPL 2025/26 Cuma 68,6%
 - URL: https://chokdi.ano99.com/posts/double-chance-130-butuh-769-persen-menang/
 - Tanggal: 2026-12-19
 - Tag: ["Sepak Bola", "Double Chance", "Peluang", "Premier League", "Taruhan"]
+
+### Kocok Kartu: Fisher-Yates Nol Bias, Riffle 7 Kali TVD 0,334
+- URL: https://chokdi.ano99.com/posts/kocok-kartu-fisher-yates-nol-bias-riffle-7-kali-tvd-0-334/
+- Tanggal: 2026-12-19
+- Tag: ["Kasino", "Shuffle", "RNG", "Kartu", "Matematika"]
 
 ### OpenClaw v2026.12.15: 2.931 PR, Side Chat di iPhone, dan Model Lokal dari Settings
 - URL: https://chokdi.ano99.com/posts/openclaw-20261215-2931-pr-side-chat-model-lokal-settings/
