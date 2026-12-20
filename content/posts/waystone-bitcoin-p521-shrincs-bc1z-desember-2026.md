@@ -1,7 +1,7 @@
 ---
 title: "Waystone: Rencana Baru Bitcoin Lawan Ancaman Quantum — P-521, SHRINCS, Alamat bc1z"
 description: "Pieter Wuille dan developer Bitcoin merilis Waystone 17 Desember 2026: tipe output P2MR, tanda tangan P-521/SHRINCS/hybrid, dan Tripwire dicabut setelah ditolak komunitas. Statusnya masih draft — BIP lengkap dijanjikan akhir Januari 2027."
-date: 2026-12-20T17:45:00+07:00
+date: 2026-12-20T17:23:52+07:00
 draft: false
 tags: ["Bitcoin", "Crypto", "Quantum", "Keamanan", "Waystone"]
 ---
