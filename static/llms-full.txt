@@ -15,6 +15,11 @@
 - Tanggal: 2026-12-20
 - Tag: ["Hermes Agent", "Plugin", "AI Agent", "Open Source", "Debugging"]
 
+### Hitung Kartu Hi-Lo: True Count +2 Cuma 19,7% Tangan
+- URL: https://chokdi.ano99.com/posts/hitung-kartu-hi-lo-true-count-2-cuma-19-7-persen-tangan/
+- Tanggal: 2026-12-20
+- Tag: ["Blackjack", "Hitung Kartu", "Hi-Lo", "Peluang", "Kasino"]
+
 ### Lucky 15: 15 Taruhan dari 4 Pilihan, Margin 5% Berlipat Jadi 18,55%
 - URL: https://chokdi.ano99.com/posts/lucky-15-15-taruhan-4-pilihan/
 - Tanggal: 2026-12-20
@@ -24,6 +29,11 @@
 - URL: https://chokdi.ano99.com/posts/openclaw-20261216-239-pr-reset-aman-transkripsi-google/
 - Tanggal: 2026-12-20
 - Tag: ["OpenClaw", "AI Agent", "Update", "Self-Host", "Rilis"]
+
+### Waystone: Rencana Baru Bitcoin Lawan Ancaman Quantum — P-521, SHRINCS, Alamat bc1z
+- URL: https://chokdi.ano99.com/posts/waystone-bitcoin-p521-shrincs-bc1z-desember-2026/
+- Tanggal: 2026-12-20
+- Tag: ["Bitcoin", "Crypto", "Quantum", "Keamanan", "Waystone"]
 
 ### Bitcoin 2026: Tangkap 0% Kenaikan Nasdaq, Telan 98% Kerugiannya — Tahun Terburuk Sejak 2022
 - URL: https://chokdi.ano99.com/posts/bitcoin-2026-tangkap-0-persen-untung-nasdaq-98-persen-rugi/
