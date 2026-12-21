@@ -28,7 +28,7 @@ Semua angka di artikel ini dihitung sendiri dari [football-data.co.uk](https://w
 | +2% sampai +5% | 745 | 16,34% |
 | di atas +5% | 843 | 18,49% |
 
-Pada 49,74% sisi, harga pembukaan lebih tinggi daripada penutupan: kalau kamu ambil di harga pembukaan, kamu sudah unggul harga sebelum kickoff. Pada 46,97% sisi kebalikannya, 3,29% tidak bergerak. Rata-rata CLV keempat ribu sisi +0,05% dengan simpangan baku 7,27% — praktis nol, tanda arah harga pembukaan tidak bisa ditebak.
+Pada 49,74% sisi, harga pembukaan lebih tinggi daripada penutupan: kalau kamu ambil di harga pembukaan, kamu sudah unggul harga sebelum kickoff. Pada 46,97% sisi kebalikannya, 3,29% tidak bergerak. Rata-rata CLV 4.560 sisi itu +0,05% dengan simpangan baku 7,27% — praktis nol, tanda arah harga pembukaan tidak bisa ditebak.
 
 ## Garis bergerak rata-rata 1,97 poin persen
 
@@ -54,9 +54,9 @@ Rata-ratanya 1,97 poin persen, median 1,57. Favorit pembukaan memendek di 44,54%
 
 Pinnacle memangkas margin 0,47 poin persen menjelang kickoff, dari 3,286% ke 2,817%. Inilah alasan harga penutupan dipakai sebagai patokan: semakin dekat kickoff, semakin banyak informasi yang masuk ke harga, sedangkan harga pembukaan masih memuat ketidakpastian.
 
-## Sisi berharga bagus: +4,11% melawan −16,63%
+## Sisi dengan harga lebih bagus: +4,11% melawan −16,63%
 
-Kalau keempat ribu sisi itu dianggap taruhan datar Rp100.000, hasilnya seperti ini.
+Kalau 4.560 sisi itu dianggap taruhan datar Rp100.000, hasilnya seperti ini.
 
 | Kelompok | Sisi | Hit | ROI |
 | --- | --- | --- | --- |
