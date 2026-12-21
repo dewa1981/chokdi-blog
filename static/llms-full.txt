@@ -5,10 +5,25 @@
 - Semua artikel berbahasa Indonesia, gaya santai
 - Topik utama: AI agent, Hermes, memory AI, VPS/DevOps, crypto, DDoS
 
+### CLV: 49,7% Harga Pembukaan Lebih Bagus dari Harga Penutupan
+- URL: https://chokdi.ano99.com/posts/clv-closing-line-value-harga-penutupan-odds/
+- Tanggal: 2026-12-22
+- Tag: ["Bola", "Peluang", "Taruhan", "Analitik", "Premier League"]
+
+### Semua 504 di Zona Cloudflare Jatuh ke Host Pages: 459 Error, Nol di 37 Ribu Request Lain
+- URL: https://chokdi.ano99.com/posts/504-semua-error-jatuh-di-host-pages/
+- Tanggal: 2026-12-21
+- Tag: ["Cloudflare", "Cloudflare Pages", "Debugging", "DNS"]
+
 ### Bitcoin Opsi US$12 Miliar Jatuh Tempo Hari Natal: Max Pain US$62.000, Harga Masih US$46.400
 - URL: https://chokdi.ano99.com/posts/bitcoin-opsi-12-miliar-natal-max-pain-62-ribu/
 - Tanggal: 2026-12-21
 - Tag: ["Bitcoin", "Kripto", "Opsi", "Deribit", "Crypto", "Desember 2026"]
+
+### ETF Bitcoin Kehilangan US$902 Juta Sepekan, ETF Ether Balik Inflow Setelah 11 Pekan
+- URL: https://chokdi.ano99.com/posts/etf-bitcoin-outflow-902-juta-etf-ether-putus-11-pekan-desember-2026/
+- Tanggal: 2026-12-21
+- Tag: ["Bitcoin", "Ethereum", "ETF", "Kripto", "Crypto", "Desember 2026"]
 
 ### Hermes Agent v1.0.8: 416 PR dalam 49 Jam, Project Bisa Dipakai Bersama dan Cron Dapat Jitter
 - URL: https://chokdi.ano99.com/posts/hermes-agent-v108-416-pr-project-bersama-cron-jitter/
