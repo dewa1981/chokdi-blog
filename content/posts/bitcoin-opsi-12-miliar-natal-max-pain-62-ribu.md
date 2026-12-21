@@ -1,7 +1,7 @@
 ---
 title: "Bitcoin Opsi US$12 Miliar Jatuh Tempo Hari Natal: Max Pain US$62.000, Harga Masih US$46.400"
 description: "Opsi Bitcoin sekitar US$12 miliar jatuh tempo 25 Desember 2026 pukul 15:00 WIB. Max pain Deribit US$62.000, Binance US$58.000, OKX US$56.000 — sementara harga spot US$46.400. Angka mana yang benar-benar berguna?"
-date: 2026-12-21T09:40:00+07:00
+date: 2026-12-21T09:25:00+07:00
 draft: false
 tags: ["Bitcoin", "Kripto", "Opsi", "Deribit", "Crypto", "Desember 2026"]
 ---
