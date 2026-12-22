@@ -16,7 +16,7 @@ Di tengah harga Bitcoin yang macet di kisaran US$45.000, satu perusahaan Korea S
 - Bersamaan, Bitmax mengumumkan penempatan saham baru 46 miliar won yang bakal mengubah kendali perusahaan — jadi lonjakan saham tidak semata-mata soal Bitcoin.
 - Alasan resmi: rebound jangka pendek sulit diprediksi, jadi mengubah holding ke USDT disebut lebih menstabilkan keuangan. Perusahaan mengutip Bitcoin yang turun **~51,8% sejak awal tahun**.
 
-Bitmax bukan nama baru di karangan. Dulu dikenal sebagai MAXST (bisnis augmented reality), lalu ikut demam treasury dan sahamnya melesat **420% di semester pertama 2025**. Sekarang, di harga sekitar US$45.500, giliran aset itu dilepas.
+Bitmax bukan nama baru di bursa Korea. Dulu dikenal sebagai MAXST (bisnis augmented reality), lalu ikut demam treasury dan sahamnya melesat **420% di semester pertama 2025**. Sekarang, di harga sekitar US$45.500, giliran aset itu dilepas.
 
 ## 🏃 Bukan cuma Bitmax — siapa lagi yang sudah keluar
 
