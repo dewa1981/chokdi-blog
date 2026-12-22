@@ -1,12 +1,12 @@
 ---
 title: "Middle: 1.519 Laga EPL, Cuma 18 Garis Bergerak 0,5"
-description: "Middle = dua taruhan di dua garis berbeda yang bisa menang dua-duanya. Dari 1.519 laga EPL, 18 garis bergeser 0,5 bola dan tidak satu pun bergeser 1,0."
+description: "Middle = dua taruhan di dua garis berbeda yang bisa menang dua-duanya. Dari 1.519 laga EPL, 18 garis bergeser 0,5 bola atau lebih, nol yang 1,0."
 date: 2026-12-23T00:10:00+07:00
 draft: false
 tags: ["Bola", "Peluang", "Taruhan", "Premier League", "Handicap"]
 ---
 
-Katanya middle itu uang gratis: dua taruhan di sisi berlawanan, di dua garis berbeda, dengan satu rentang skor yang membayar dua-duanya. Yang jarang dihitung: seberapa sering rentang itu ada. Dari 1.519 laga Premier League empat musim, garis handicap cuma 18 kali bergeser 0,5 bola — nol kali bergeser satu bola penuh.
+Katanya middle itu uang gratis: dua taruhan di sisi berlawanan, di dua garis berbeda, dengan satu rentang skor yang membayar dua-duanya. Yang jarang dihitung: seberapa sering rentang itu ada. Dari 1.519 laga Premier League empat musim, garis handicap cuma 18 kali bergeser 0,5 bola atau lebih — dan nol kali bergeser satu bola penuh.
 
 ## Contoh: over 2,5 lawan under 3,5
 
