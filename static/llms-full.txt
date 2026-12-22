@@ -5,10 +5,25 @@
 - Semua artikel berbahasa Indonesia, gaya santai
 - Topik utama: AI agent, Hermes, memory AI, VPS/DevOps, crypto, DDoS
 
+### Bitcoin Menuju Penurunan Tahunan Beruntun Pertama dalam 17 Tahun Sejarahnya
+- URL: https://chokdi.ano99.com/posts/bitcoin-penurunan-tahunan-beruntun-pertama-sejarah/
+- Tanggal: 2026-12-22
+- Tag: ["Bitcoin", "Kripto", "Crypto", "Bitcoin 2026", "Desember 2026"]
+
 ### CLV: 49,7% Harga Pembukaan Lebih Bagus dari Harga Penutupan
 - URL: https://chokdi.ano99.com/posts/clv-closing-line-value-harga-penutupan-odds/
 - Tanggal: 2026-12-22
 - Tag: ["Bola", "Peluang", "Taruhan", "Analitik", "Premier League"]
+
+### Minimum Defense Frequency: Bet 50% Pot, Bertahan 66,7%
+- URL: https://chokdi.ano99.com/posts/mdf-minimum-defense-frequency-tabel-ukuran-bet/
+- Tanggal: 2026-12-22
+- Tag: ["Poker", "Peluang", "Strategi", "Matematika", "MDF"]
+
+### OpenClaw 2026.12.17: 199 PR, Side Chat Baru, Bug DeepSeek & Update Linux Dibenerin
+- URL: https://chokdi.ano99.com/posts/openclaw-20261217-199-pr-deepseek-update-linux-side-chat/
+- Tanggal: 2026-12-22
+- Tag: ["OpenClaw", "AI Agent", "DeepSeek", "Update", "Desember 2026"]
 
 ### Semua 504 di Zona Cloudflare Jatuh ke Host Pages: 459 Error, Nol di 37 Ribu Request Lain
 - URL: https://chokdi.ano99.com/posts/504-semua-error-jatuh-di-host-pages/
