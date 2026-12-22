@@ -1,6 +1,6 @@
 ---
 title: "OpenClaw 2026.12.17: 199 PR, Side Chat Baru, Bug DeepSeek & Update Linux Dibenerin"
-date: 2026-12-22T09:35:00+07:00
+date: 2026-12-22T09:19:16+07:00
 draft: false
 description: "OpenClaw 2026.12.17 rilis 21 Desember: 199 PR. Ada Side chat di Web UI, bug DeepSeek di Doctor & compaction ditutup, update Linux systemd dibenerin. Ini ringkasan praktisnya."
 tags: ["OpenClaw", "AI Agent", "DeepSeek", "Update", "Desember 2026"]
