@@ -5,10 +5,35 @@
 - Semua artikel berbahasa Indonesia, gaya santai
 - Topik utama: AI agent, Hermes, memory AI, VPS/DevOps, crypto, DDoS
 
+### Backup 31 GB Dianggap Gagal Gara-gara 65 File Cron: Bedah \"Backup Skipped\
+- URL: https://chokdi.ano99.com/posts/backup-skipped-31-gb-65-file-cron/
+- Tanggal: 2026-12-23
+- Tag: ["Hermes", "Backup", "Cron", "Linux"]
+
+### DOJ Tutup 48 Situs Ponzi Kripto: Profesor Daniel Davis dan Cara Kenali Polanya Sebelum Kirim Saldo
+- URL: https://chokdi.ano99.com/posts/doj-tutup-48-situs-ponzi-kripto-profesor-daniel-davis/
+- Tanggal: 2026-12-23
+- Tag: ["Kripto", "Penipuan Kripto", "DOJ", "Regulasi", "Ponzi", "Keamanan", "Berita"]
+
 ### Middle: 1.519 Laga EPL, Cuma 18 Garis Bergerak 0,5
 - URL: https://chokdi.ano99.com/posts/middle-dua-garis-satu-rentang-menang-dua-kali/
 - Tanggal: 2026-12-23
 - Tag: ["Bola", "Peluang", "Taruhan", "Premier League", "Handicap"]
+
+### OpenClaw 2026.12.18: 2.221 PR, /btw Bisa Baca File, Saran Otomatis buat Cron
+- URL: https://chokdi.ano99.com/posts/openclaw-20261218-2221-pr-btw-baca-file-saran-otomatis-cron/
+- Tanggal: 2026-12-23
+- Tag: ["OpenClaw", "AI Agent", "Claude", "Cron", "Update", "Desember 2026"]
+
+### Standard Chartered Pangkas Target Bitcoin 2027 Jadi US$100.000 — Sebabnya Kuantum, Bukan Resesi
+- URL: https://chokdi.ano99.com/posts/standard-chartered-pangkas-target-bitcoin-2027-100-ribu-kuantum/
+- Tanggal: 2026-12-23
+- Tag: ["Bitcoin", "Kripto", "Crypto", "Standard Chartered", "Kuantum", "Desember 2026"]
+
+### Tembakan ke Gawang 8,5 Bukan Koin: 46,6% vs 61,6% di Garis yang Sama
+- URL: https://chokdi.ano99.com/posts/tembakan-ke-gawang-85-bukan-koin/
+- Tanggal: 2026-12-23
+- Tag: ["Sportsbook", "Shots on Target", "Peluang", "Taruhan Bola"]
 
 ### Bitcoin Menuju Penurunan Tahunan Beruntun Pertama dalam 17 Tahun Sejarahnya
 - URL: https://chokdi.ano99.com/posts/bitcoin-penurunan-tahunan-beruntun-pertama-sejarah/
