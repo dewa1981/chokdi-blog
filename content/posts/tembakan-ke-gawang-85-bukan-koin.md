@@ -1,5 +1,5 @@
 ---
-title: "Tembakan ke Gawang 8,5 Bukan Koin: 46,6% vs 61,6% di Garis yang Sama"
+title: "Tembakan ke Gawang 8,5 Bukan Koin: 46,6% vs 61,6%"
 description: "Garis 8,5 tembakan ke gawang terlihat 50-50, tapi empat musim EPL memberi 46,58% sampai 61,58%: Poisson cocok, λ-nya yang bergeser dari 8,67 ke 8,86."
 date: 2026-12-23T18:14:00+07:00
 draft: false
