@@ -5,6 +5,11 @@
 - Semua artikel berbahasa Indonesia, gaya santai
 - Topik utama: AI agent, Hermes, memory AI, VPS/DevOps, crypto, DDoS
 
+### Win to Nil: 38,3% Laga, Harga Adil 2,61
+- URL: https://chokdi.ano99.com/posts/win-to-nil-38-persen-harga-adil-261/
+- Tanggal: 2026-12-24
+- Tag: ["Sportsbook", "Win to Nil", "Peluang", "Taruhan Bola"]
+
 ### Backup 31 GB Dianggap Gagal Gara-gara 65 File Cron: Bedah \"Backup Skipped\
 - URL: https://chokdi.ano99.com/posts/backup-skipped-31-gb-65-file-cron/
 - Tanggal: 2026-12-23
@@ -30,7 +35,7 @@
 - Tanggal: 2026-12-23
 - Tag: ["Bitcoin", "Kripto", "Crypto", "Standard Chartered", "Kuantum", "Desember 2026"]
 
-### Tembakan ke Gawang 8,5 Bukan Koin: 46,6% vs 61,6% di Garis yang Sama
+### Tembakan ke Gawang 8,5 Bukan Koin: 46,6% vs 61,6%
 - URL: https://chokdi.ano99.com/posts/tembakan-ke-gawang-85-bukan-koin/
 - Tanggal: 2026-12-23
 - Tag: ["Sportsbook", "Shots on Target", "Peluang", "Taruhan Bola"]
