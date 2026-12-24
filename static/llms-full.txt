@@ -10,10 +10,20 @@
 - Tanggal: 2026-12-24
 - Tag: ["Bitcoin", "Crypto", "Kuantum", "Anthropic", "Claude", "Zcash", "Desember 2026"]
 
+### Hermes Agent v1.1.0: The Marquee Release — Video dari Chat, Plugin SDK Beta, skills.sh Dicabut
+- URL: https://chokdi.ano99.com/posts/hermes-agent-v110-marquee-video-sdk-plugin-skills-sh-dicabut/
+- Tanggal: 2026-12-24
+- Tag: ["Hermes Agent", "Nous Research", "Rilis", "AI Agent", "Keamanan", "Update"]
+
 ### PCE 3,8%: Peluang The Fed Naik Bunga Januari 85%, Bitcoin Mundur dari $49 Ribu
 - URL: https://chokdi.ano99.com/posts/pce-november-3-8-persen-peluang-naik-bunga-85-persen-bitcoin-mundur/
 - Tanggal: 2026-12-24
 - Tag: ["Bitcoin", "Crypto", "PCE", "The Fed", "Inflasi", "Desember 2026"]
+
+### Pencetak Gol Pertama: Buku 130%, Rumus Salah 25%
+- URL: https://chokdi.ano99.com/posts/pencetak-gol-pertama-buku-130-persen/
+- Tanggal: 2026-12-24
+- Tag: ["Sportsbook", "Pencetak Gol Pertama", "Peluang", "Taruhan Bola"]
 
 ### Race to 2 Gol: 30,59% Laga Tanpa Pemenang
 - URL: https://chokdi.ano99.com/posts/race-to-2-gol-tanpa-pemenang/
