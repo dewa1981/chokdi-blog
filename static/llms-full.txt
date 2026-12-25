@@ -5,10 +5,20 @@
 - Semua artikel berbahasa Indonesia, gaya santai
 - Topik utama: AI agent, Hermes, memory AI, VPS/DevOps, crypto, DDoS
 
+### Aave Pasang Rem Otomatis: Plafon Pinjam US$15 Juta per Aset, Isi Ulang 30 Menit
+- URL: https://chokdi.ano99.com/posts/aave-llamaguard-caps-rem-pinjam-15-juta-30-menit/
+- Tanggal: 2026-12-25
+- Tag: ["Aave", "DeFi", "Crypto", "Ethereum", "Keamanan", "LlamaRisk"]
+
 ### Corner Satu Tim: 5,5 Kandang 47,7% vs Tandang 32,8%
 - URL: https://chokdi.ano99.com/posts/corner-satu-tim-55-kandang-vs-tandang/
 - Tanggal: 2026-12-25
 - Tag: ["Sportsbook", "Corner", "Peluang", "Taruhan Bola"]
+
+### 8 ETF Kripto AS Ditutup Januari 2027, 2/3 Bernilai Zombie
+- URL: https://chokdi.ano99.com/posts/etf-kripto-as-ditutup-januari-2027-zombie/
+- Tanggal: 2026-12-25
+- Tag: ["Bitcoin", "Kripto", "ETF", "21Shares", "ProShares", "Crypto", "Desember 2026"]
 
 ### Claude Terbitkan 222 Catatan Kriptografi: Bitcoin Lompat ke US$49 Ribu, Zcash +28%, Dua Celah yang Terlewat
 - URL: https://chokdi.ano99.com/posts/claude-222-catatan-kriptografi-bitcoin-zcash-28-persen/
