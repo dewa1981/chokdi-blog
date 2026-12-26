@@ -5,10 +5,25 @@
 - Semua artikel berbahasa Indonesia, gaya santai
 - Topik utama: AI agent, Hermes, memory AI, VPS/DevOps, crypto, DDoS
 
+### Adu Penalti: Konversi 75% dan Mitos Keunggulan 60:40
+- URL: https://chokdi.ano99.com/posts/adu-penalti-75-persen-60-40-mitos/
+- Tanggal: 2026-12-26
+- Tag: ["Adu Penalti", "Matematika Taruhan", "Sportsbook", "Edukasi Judi"]
+
+### Coinbase Dibobol Lebih dari US$80 Juta Lewat Bug Deposit di Hari Natal
+- URL: https://chokdi.ano99.com/posts/coinbase-exploit-80-juta-bug-deposit-natal-2026/
+- Tanggal: 2026-12-26
+- Tag: ["Coinbase", "Kripto", "Keamanan", "Exploit", "USDC", "Crypto", "Desember 2026"]
+
 ### Each-Way: 10/1 dengan 1/4 Odds Cuma Setara 7,25
 - URL: https://chokdi.ano99.com/posts/each-way-dua-taruhan-harga-asli/
 - Tanggal: 2026-12-26
 - Tag: ["Each-Way", "Taruhan Kuda", "Matematika Taruhan", "Sportsbook", "Edukasi Judi"]
+
+### Hermes Agent v1.1.1: Login Mobile Diperbaiki, 45 PR dalam 24 Jam
+- URL: https://chokdi.ano99.com/posts/hermes-agent-v111-login-mobile-fix-45-pr/
+- Tanggal: 2026-12-26
+- Tag: ["Hermes Agent", "Nous Research", "Rilis", "AI Agent", "Update"]
 
 ### Aave Pasang Rem Otomatis: Plafon Pinjam US$15 Juta per Aset, Isi Ulang 30 Menit
 - URL: https://chokdi.ano99.com/posts/aave-llamaguard-caps-rem-pinjam-15-juta-30-menit/
