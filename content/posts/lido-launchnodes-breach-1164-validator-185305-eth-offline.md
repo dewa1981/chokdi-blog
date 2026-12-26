@@ -1,7 +1,7 @@
 ---
 title: "Operator Lido Launchnodes Kena Breach: 1.164 Validator Keluar, 185.305 ETH (US$289 Juta) Offline"
 description: "Launchnodes, operator validator Lido, menghentikan 1.164 validator Ethereum setelah kompromi infrastruktur. BlockPinned menghitung 185.305 ETH (US$289 juta) sempat offline; Lido bilang dana aman, stETH tidak perlu aksi, APR turun ~9 bps, migrasi 17–20 hari."
-date: 2026-12-27T01:45:00+07:00
+date: 2026-12-27T01:21:06+07:00
 draft: false
 tags: ["Ethereum", "Lido", "stETH", "Kripto", "Keamanan", "Staking", "Desember 2026"]
 ---
