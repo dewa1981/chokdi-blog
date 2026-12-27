@@ -1,7 +1,7 @@
 ---
 title: "Short Interest ETF Bitcoin Cetak Rekor: 79,4 Juta Saham IBIT Dipertaruhkan Turun, Naik 55% dalam 15 Hari"
 description: "Data FINRA per 15 Desember 2026: 79.445.403 saham IBIT di-short, 6,4% saham beredar — rekor sejak ETF BlackRock lahir Januari 2024. JPMorgan sebut positioning CME jatuh paling tajam sepanjang catatan. Tapi di minggu yang sama ETF dapat inflow Natal US$281,7 juta dan Bitcoin balik ke US$50 ribu."
-date: 2026-12-28T01:35:00+07:00
+date: 2026-12-28T00:45:00+07:00
 draft: false
 tags: ["Bitcoin", "Crypto", "ETF", "IBIT", "Short Interest", "JPMorgan"]
 ---
