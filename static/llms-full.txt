@@ -5,6 +5,11 @@
 - Semua artikel berbahasa Indonesia, gaya santai
 - Topik utama: AI agent, Hermes, memory AI, VPS/DevOps, crypto, DDoS
 
+### ETF XRP dan Solana Serap US$1,22 Miliar di 2026, Pemegangnya Tetap Rugi 47–53%
+- URL: https://chokdi.ano99.com/posts/etf-xrp-solana-1-22-miliar-pemegang-rugi-2026/
+- Tanggal: 2026-12-27
+- Tag: ["XRP", "Solana", "ETF", "Kripto", "Crypto", "Desember 2026"]
+
 ### Implied Odds: 9 Outs Cuma Cukup Kalau Lawan Mau Bayar
 - URL: https://chokdi.ano99.com/posts/implied-odds-tagihan-river/
 - Tanggal: 2026-12-27
@@ -14,6 +19,11 @@
 - URL: https://chokdi.ano99.com/posts/lido-launchnodes-breach-1164-validator-185305-eth-offline/
 - Tanggal: 2026-12-27
 - Tag: ["Ethereum", "Lido", "stETH", "Kripto", "Keamanan", "Staking", "Desember 2026"]
+
+### Outright: 12 Harga Juara yang Jumlahnya 129%
+- URL: https://chokdi.ano99.com/posts/outright-12-harga-juara-129-persen/
+- Tanggal: 2026-12-27
+- Tag: ["Outright", "Futures", "Overround", "Matematika Taruhan", "Edukasi Judi"]
 
 ### Proposal EscrowBurn: Bakar 30,8 Miliar XRP di Escrow Ripple, Ditulis AI dan Ditentang Komunitas
 - URL: https://chokdi.ano99.com/posts/proposal-escrowburn-bakar-30-8-miliar-xrp-ripple/
