@@ -5,6 +5,21 @@
 - Semua artikel berbahasa Indonesia, gaya santai
 - Topik utama: AI agent, Hermes, memory AI, VPS/DevOps, crypto, DDoS
 
+### Bitcoin di Bawah US$48 Ribu: Serangan AS ke Kuba dan Mt. Gox
+- URL: https://chokdi.ano99.com/posts/bitcoin-kuba-mt-gox-48-ribu/
+- Tanggal: 2026-12-29
+- Tag: ["Bitcoin", "Kripto", "Mt. Gox", "Geopolitik", "The Fed"]
+
+### Hat-trick: Peluang 3 Gol Satu Pemain dan Harga Adilnya
+- URL: https://chokdi.ano99.com/posts/hattrick-3-gol-dari-odds-anytime/
+- Tanggal: 2026-12-29
+- Tag: ["Sepak Bola", "Hat-trick", "Poisson", "Goalscorer", "Matematika Judi"]
+
+### OpenClaw 2026.12.22: Pengingat Ikut Zona Waktu, Subagent Lanjut Setelah Gateway Restart
+- URL: https://chokdi.ano99.com/posts/openclaw-20261222-pengingat-zona-waktu-subagent-restart/
+- Tanggal: 2026-12-29
+- Tag: ["OpenClaw", "AI Agent", "Rilis", "Otomasi", "Desember 2026"]
+
 ### Rake Poker 5,5%: Pajak Meja yang Membuat Pemain Unggul Rugi
 - URL: https://chokdi.ano99.com/posts/rake-poker-5-5-persen-pajak-meja/
 - Tanggal: 2026-12-29
