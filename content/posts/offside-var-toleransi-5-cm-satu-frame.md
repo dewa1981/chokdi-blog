@@ -1,7 +1,7 @@
 ---
-title: "Offside VAR: Toleransi 5 Cm, Pemain Sprint Bergerak 8,33 Cm per Frame"
+title: "Offside VAR: Toleransi 5 Cm, Pemain Lari 8,33 Cm per Frame"
 date: 2027-01-01T00:12:00+07:00
-description: "Premier League 2024-25: 34 gol dianulir offside, 1 dari 12 laga. Toleransi garis 5 cm lebih tipis dari 8,33 cm gerakan pemain per frame."
+description: "Premier League 2024-25: 34 gol dianulir offside, 1 dari 12 laga. Toleransi garis 5 cm lebih tipis dari 8,33 cm gerakan pemain per frame kamera 100 fps."
 draft: false
 tags: ["Sepak Bola", "VAR", "Matematika Taruhan"]
 ---
