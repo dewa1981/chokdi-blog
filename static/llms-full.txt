@@ -5,6 +5,11 @@
 - Semua artikel berbahasa Indonesia, gaya santai
 - Topik utama: AI agent, Hermes, memory AI, VPS/DevOps, crypto, DDoS
 
+### Offside VAR: Toleransi 5 Cm, Pemain Lari 8,33 Cm per Frame
+- URL: https://chokdi.ano99.com/posts/offside-var-toleransi-5-cm-satu-frame/
+- Tanggal: 2027-01-01
+- Tag: ["Sepak Bola", "VAR", "Matematika Taruhan"]
+
 ### Ganjil-Genap Total Gol: Genap 50,63%, Babak Pertama 53,78%
 - URL: https://chokdi.ano99.com/posts/ganjil-genap-total-gol-genap-5063-persen/
 - Tanggal: 2026-12-31
