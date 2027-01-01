@@ -1,7 +1,7 @@
 ---
 title: "Mulai Hari Ini Bursa Kripto AS Potong 24% Hasil Jual Bitcoin Tanpa Form W-9"
 description: "Keringanan IRS habis 31 Desember 2026. Sejak 1 Januari 2027 broker kripto AS wajib menahan 24% backup withholding dari nilai penjualan bruto — bukan dari untung, dan swap BTC ke ETH pun kena."
-date: 2027-01-01T09:45:00+07:00
+date: 2027-01-01T09:21:54+07:00
 draft: false
 tags: ["Crypto", "Pajak", "IRS", "Bitcoin", "Regulasi AS", "Januari 2027"]
 ---
