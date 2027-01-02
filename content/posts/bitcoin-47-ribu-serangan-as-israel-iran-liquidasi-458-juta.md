@@ -1,7 +1,7 @@
 ---
 title: "Bitcoin Jatuh di Bawah $47.000: Serangan AS–Israel ke Iran Hapus Reli Tahun Baru, $458 Juta Posisi Lenyap"
 description: "Serangan udara AS–Israel ke Iran dini hari 2 Januari (WIB) menghapus reli tahun baru Bitcoin dari $51.636 ke $46.712. Likuidasi 24 jam tembus $458 juta, 86,8% posisi long; ether ikut turun ke $1.529."
-date: 2027-01-02T09:40:00+07:00
+date: 2027-01-02T09:21:52+07:00
 draft: false
 tags: ["Crypto", "Bitcoin", "Iran", "Likuidasi", "Ethereum", "Januari 2027"]
 ---
