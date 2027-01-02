@@ -70,7 +70,7 @@ Dari 5.876 laga ber-pemenang: pemenang 11,68 foul, yang kalah 11,90 — beda 0,2
 
 ## Foul bukan kartu
 
-Total 31.851 kartu kuning dan 1.510 merah di 1.313 laga (16,74%). Rasio 5,84 foul per kartu kuning, dan beda antar-liga lebar: La Liga 5,44, Ligue 1 6,69. Foul dan kartu dihitung terpisah — pemain bisa dikartu tanpa melakukan foul, dan sebagian besar foul tidak berujung kartu (Ivy Bet). TotalOdds menambahkan tiga aturan yang sering dilupakan: offside bukan foul, pelanggaran yang wasit biarkan main advantage lalu dikartu tidak menambah hitungan, fouls committed dan fouls won adalah pasar berbeda, dan angka final ditentukan penyedia data (Opta), bukan hitungan layar.
+Total 31.851 kartu kuning dan 1.510 merah di 1.313 laga (16,74%). Rasio 5,84 foul per kartu kuning, dan beda antar-liga lebar: La Liga 5,44, Ligue 1 6,69. Foul dan kartu dihitung terpisah — pemain bisa dikartu tanpa melakukan foul, dan sebagian besar foul tidak berujung kartu (Ivy Bet). TotalOdds menambahkan empat catatan yang sering dilupakan: offside bukan foul, pelanggaran yang wasit biarkan main advantage lalu dikartu tidak menambah hitungan, fouls committed dan fouls won adalah pasar berbeda, dan angka final ditentukan penyedia data (Opta), bukan hitungan layar.
 
 ## Yang bisa dipakai
 
